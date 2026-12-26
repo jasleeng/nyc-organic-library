@@ -2,7 +2,10 @@
 
 > A neighborhood library for healthy eating and everyday habits — in New York City.
 
-**Status: Coming Soon**
+**Status: Coming Soon** · **Live site:** https://jasleeng.github.io/nyc-organic-library/
+
+The site deploys automatically to GitHub Pages via GitHub Actions
+(`.github/workflows/deploy-pages.yml`) on every push to `main`.
 
 NYC Organic Library is a new community project built around healthy eating,
 doable daily habits, and practical tips you can actually use. We're preparing
@@ -19,6 +22,7 @@ our first location and this site while we get ready to open our doors.
 | `assets/favicon.ico`, `assets/favicon-32.png`, `assets/apple-touch-icon.png` | Raster/browser favicons |
 | `assets/fonts/` | Self-hosted Fraunces + Inter (latin subsets, OFL) |
 | `scripts/make_icons.py` | Regenerates raster favicons from the logo geometry |
+| `.github/workflows/deploy-pages.yml` | GitHub Actions workflow that publishes the site to GitHub Pages |
 | `DESIGN_BRIEF.md` | Brand direction, palette, typography, and copy notes |
 
 ## Preview locally
