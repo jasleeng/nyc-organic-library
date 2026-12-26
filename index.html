@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>NYC Organic Library — Coming Soon</title>
+    <meta
+      name="description"
+      content="NYC Organic Library is your everyday guide to healthy eating and habits that stick — simple seasonal meals, mindful routines, and one practical daily tip. Opening soon in New York City."
+    />
+    <meta name="theme-color" content="#F7F0DF" />
+    <meta property="og:title" content="NYC Organic Library — Coming Soon" />
+    <meta
+      property="og:description"
+      content="Small habits. Nourishing food. Every day. A new neighborhood library for healthy eating and daily habits in New York City — with one practical tip each morning."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="NYC Organic Library" />
+
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <link rel="icon" href="assets/favicon.ico" sizes="any" />
+    <link rel="icon" href="assets/favicon-32.png" type="image/png" sizes="32x32" />
+    <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
+
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main>
+      <section class="hero" aria-labelledby="brand-title">
+        <header class="brand">
+          <img
+            class="brand__mark"
+            src="assets/logo.svg"
+            width="84"
+            height="84"
+            alt=""
+          />
+          <h1 class="brand__wordmark" id="brand-title">
+            <span class="brand__name">NYC Organic</span>
+            <span class="brand__sub">Library</span>
+          </h1>
+        </header>
+
+        <hr class="rule" aria-hidden="true" />
+
+        <p class="tagline">Small habits. <em>Nourishing food.</em> Every day.</p>
+
+        <p class="lede">
+          NYC Organic Library is your everyday guide to healthy eating and habits
+          that actually stick — simple, seasonal meals, mindful routines, and one
+          practical tip each morning. No fads, no guilt: just small, doable
+          choices inspired by books, real food, and New York City life. Join the
+          launch list to get your first daily tip before we open.
+        </p>
+
+        <div class="tips-wrap">
+          <p class="tips-title">A taste of our daily tips</p>
+          <ol class="tips" role="list" aria-label="Example daily tips">
+            <li>
+              <span class="tips__num" aria-hidden="true">01</span>
+              <span>Add one extra handful of greens to lunch — no recipe change required.</span>
+            </li>
+            <li>
+              <span class="tips__num" aria-hidden="true">02</span>
+              <span>Keep a glass of water at your desk and refill it before each meal.</span>
+            </li>
+            <li>
+              <span class="tips__num" aria-hidden="true">03</span>
+              <span>End the evening with a 10-minute kitchen reset for a calmer morning.</span>
+            </li>
+          </ol>
+        </div>
+
+        <form
+          class="signup"
+          id="signup"
+          action="mailto:hello@nycorganiclibrary.org"
+          method="post"
+          enctype="text/plain"
+          data-email="hello@nycorganiclibrary.org"
+        >
+          <div class="signup__row">
+            <label class="visually-hidden" for="signup-email">Email address</label>
+            <input
+              class="signup__input"
+              id="signup-email"
+              name="email"
+              type="email"
+              autocomplete="email"
+              placeholder="you@example.com"
+              aria-describedby="signup-note"
+              required
+            />
+            <button class="signup__button" type="submit">Get My Daily Tip</button>
+          </div>
+          <p class="signup__note" id="signup-note" role="status">
+            One short daily tip each morning, plus opening news. No spam, ever.
+          </p>
+        </form>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>New York City <span class="dot" aria-hidden="true">&middot;</span> Opening soon</p>
+    </footer>
+
+    <script>
+      (function () {
+        var form = document.getElementById("signup");
+        var note = document.getElementById("signup-note");
+        if (!form) return;
+
+        form.addEventListener("submit", function (event) {
+          event.preventDefault();
+          var email = form.elements.email.value.trim();
+          if (!form.checkValidity()) {
+            form.reportValidity();
+            return;
+          }
+          var to = form.getAttribute("data-email");
+          var subject = encodeURIComponent("Add me to the NYC Organic Library daily tip list");
+          var body = encodeURIComponent(
+            "Please add this address to the daily tip list: " + email
+          );
+          note.textContent =
+            "Opening your email app to finish signing up — just press send.";
+          note.setAttribute("data-state", "success");
+          window.location.href =
+            "mailto:" + to + "?subject=" + subject + "&body=" + body;
+        });
+      })();
+    </script>
+  </body>
+</html>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="NYC Organic Library">
+  <title>NYC Organic Library</title>
+  <rect width="64" height="64" rx="14" fill="#F7F0DF"/>
+  <path fill="#22301F" fill-rule="evenodd" d="M10 51V25h14v26H10Z M14 43V35a3 3 0 0 1 6 0v8h-6Z"/>
+  <path fill="#22301F" fill-rule="evenodd" d="M40 51V25h14v26H40Z M44 43V35a3 3 0 0 1 6 0v8h-6Z"/>
+  <path fill="#C05F3C" fill-rule="evenodd" d="M28 51V19l4-10 4 10v32H28Z M29.6 27a2.4 2.4 0 1 0 4.8 0a2.4 2.4 0 1 0-4.8 0Z"/>
+  <rect x="8" y="51" width="48" height="5" rx="1" fill="#22301F"/>
+</svg>
