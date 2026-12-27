@@ -1,0 +1,1101 @@
+# NYC Organic Library — canonical source registry
+# Append-only. IDs are permanent (S-####); never renumber or reuse.
+# Tiers: A primary/official/peer-reviewed; B reputable secondary/expert; C individual/
+# advocacy (attribute only); D social/anecdotal (discovery only, never fact evidence).
+# Batch 2026-12-26-01 — see CHANGES.md and INCORPORATION_DOCTRINE.md.
+
+# ── Guidelines, labels, food safety, wellness evidence ──────────────────────────
+
+- id: S-0001
+  kind: guideline
+  title: "Selecting and Serving Produce Safely"
+  creator: "U.S. Food and Drug Administration (FDA)"
+  url: "https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely"
+  published_on: 2024-03-05
+  accessed_on: 2026-12-26
+  reliability: A
+  summary: "Wash all produce thoroughly under running water before preparing or eating, including home-grown and farmers-market produce; soap, detergent, or commercial produce wash is not recommended; scrub firm produce with a clean brush; dry with a clean cloth or paper towel to further reduce surface bacteria. Wash even if you plan to peel; washing reduces but does not eliminate bacteria."
+  hashtags: []
+  place_scope:
+    borough: any
+    neighborhood: null
+  usable_for: [I-0001]
+  rights: public-domain
+  status: vetted
+  next_review: 2027-12-26
+  inbox_ref: "sources/inbox/2026-12-26--web--guidelines-markets-events-and-spots.md"
+
+- id: S-0002
+  kind: guideline
+  title: "Food Code 2022 (including Annex 3)"
+  creator: "U.S. Food and Drug Administration (FDA)"
+  url: "https://www.fda.gov/media/164194/download?attachment"
+  published_on: 2023-01-18
+  accessed_on: 2026-12-26
+  reliability: A
+  summary: "Annex 3 of the 2022 Food Code notes that some fruits and vegetables are susceptible to infiltration of microorganisms during soaking or submersion and recommends that soaking or submerging produce during cleaning be avoided. This is retail food-establishment guidance, not a home-specific rule."
+  hashtags: []
+  place_scope:
+    borough: any
+    neighborhood: null
+  usable_for: [I-0001]
+  rights: public-domain
+  status: vetted
+  next_review: 2027-12-26
+  inbox_ref: "sources/inbox/2026-12-26--web--guidelines-markets-events-and-spots.md"
+
+- id: S-0003
+  kind: guideline
+  title: "Organic Labeling (USDA organic label claims)"
+  creator: "U.S. Department of Agriculture, Agricultural Marketing Service (USDA AMS)"
+  url: "https://www.ams.usda.gov/rules-regulations/organic/labeling"
+  published_on: null
+  accessed_on: 2026-12-26
+  reliability: A
+  summary: "'100 Percent Organic' means 100% organic ingredients (excluding salt and water); 'Organic' means at least 95% organic ingredients (excluding salt and water), with up to 5% non-organic ingredients; 'Made with Organic ___' means at least 70% organic ingredients (excluding salt and water) and must not include the USDA organic seal anywhere on the package."
+  hashtags: []
+  place_scope:
+    borough: any
+    neighborhood: null
+  usable_for: [I-0002, I-0004]
+  rights: public-domain
+  status: vetted
+  next_review: 2027-12-26
+  inbox_ref: "sources/inbox/2026-12-26--web--guidelines-markets-events-and-spots.md"
+
+- id: S-0004
+  kind: guideline
+  title: "7 CFR 205.301 — Product composition (USDA organic regulations)"
+  creator: "Electronic Code of Federal Regulations (eCFR)"
+  url: "https://www.ecfr.gov/current/title-7/subtitle-B/chapter-I/subchapter-M/part-205/subpart-D/section-205.301"
+  published_on: null
+  accessed_on: 2026-12-26
+  reliability: A
+  summary: "Sets the composition rules for organic-labeled products: '100% organic' (all organic ingredients, excluding water and salt), 'organic' (at least 95% organically produced ingredients), and 'made with organic [specified ingredients]' (at least 70% organic ingredients, with restrictions including no USDA seal)."
+  hashtags: []
+  place_scope:
+    borough: any
+    neighborhood: null
+  usable_for: [I-0002]
+  rights: public-domain
+  status: vetted
+  next_review: 2027-12-26
+  inbox_ref: "sources/inbox/2026-12-26--web--guidelines-markets-events-and-spots.md"
+
+- id: S-0005
+  kind: guideline
+  title: "7 CFR 205.105 — Allowed and prohibited substances, methods, and ingredients in organic production"
+  creator: "Electronic Code of Federal Regulations (eCFR)"
+  url: "https://www.ecfr.gov/current/title-7/subtitle-B/chapter-I/subchapter-M/part-205/subpart-C/section-205.105"
+  published_on: null
+  accessed_on: 2026-12-26
+  reliability: A
+  summary: "Organic production must use only allowed substances; prohibited substances, including most synthetic pesticides, may not be used. Organic is a production and certification standard, not a guarantee of zero pesticide residues."
+  hashtags: []
+  place_scope:
+    borough: any
+    neighborhood: null
+  usable_for: [I-0004]
+  rights: public-domain
+  status: vetted
+  next_review: 2027-12-26
+  inbox_ref: "sources/inbox/2026-12-26--web--guidelines-markets-events-and-spots.md"
+
+- id: S-0006
+  kind: org
+  title: "PLU Codes (Price Look-Up codes)"
+  creator: "International Federation for Produce Standards (IFPS)"
+  url: "https://www.ifpsglobal.com/plu-codes"
+  published_on: null
+  accessed_on: 2026-12-26
+  reliability: A
+  summary: "IFPS administers the voluntary PLU system: 4-digit codes identify conventional produce, 5-digit codes starting with 9 in the 3000/4000 series identify organic produce, and the 83000/84000 series is reserved for future conventional codes. PLU codes are retail labeling conventions, not certification."
+  hashtags: []
+  place_scope:
+    borough: any
+    neighborhood: null
+  usable_for: [I-0003]
+  rights: quotable-short
+  status: vetted
+  next_review: 2027-12-26
+  inbox_ref: "sources/inbox/2026-12-26--web--guidelines-markets-events-and-spots.md"
+
+- id: S-0007
+  kind: org
+  title: "Fact check: the '8' prefix on a PLU sticker does not mean GMO"
+  creator: "AFP Fact Check"
+  url: "https://factcheck.afp.com/doc.afp.com.338M4L9"
+  published_on: 2023-02-08
+  accessed_on: 2026-12-26
+  reliability: B
+  summary: "AFP Fact Check reports that the claim 'an 8 prefix on produce stickers means genetically modified' is false; the 8 prefix was never used and is reserved for future expansion of the PLU system."
+  hashtags: []
+  place_scope:
+    borough: any
+    neighborhood: null
+  usable_for: [I-0003]
+  rights: quotable-short
+  status: vetted
+  next_review: 2027-12-26
+  inbox_ref: "sources/inbox/2026-12-26--web--guidelines-markets-events-and-spots.md"
+
+- id: S-0008
+  kind: org
+  title: "EWG's 2026 Shopper's Guide to Pesticides in Produce (Dirty Dozen)"
+  creator: "Environmental Working Group (EWG)"
+  url: "https://www.ewg.org/foodnews/dirty-dozen.php"
+  published_on: null
+  accessed_on: 2026-12-26
+  reliability: C
+  summary: "Advocacy ranking of pesticide residues on produce. The 2026 list leads with spinach, kale/collards/mustard greens, and strawberries, followed by grapes, nectarines, peaches, cherries, and apples (as observed on the page; published date was not captured)."
+  hashtags: []
+  place_scope:
+    borough: any
+    neighborhood: null
+  usable_for: [I-0004]
+  rights: quotable-short
+  status: vetted
+  next_review: 2027-12-26
+  inbox_ref: "sources/inbox/2026-12-26--web--guidelines-markets-events-and-spots.md"
+
+- id: S-0009
+  kind: journal
+  title: "A screening-level human health risk assessment of dietary intake of pesticide residues in produce as compared to consumer guide recommendations"
+  creator: "Jacobs N, Kougias DG, Louie F, Roberts B — Critical Reviews in Toxicology 54(4):215–234"
+  url: "https://pubmed.ncbi.nlm.nih.gov/38626048/"
+  published_on: 2024-04-16
+  accessed_on: 2026-12-26
+  reliability: A
+  summary: "Screening-level risk assessment applying EPA dietary health-based guidance values to the pesticides tracked on EWG's 2022 Dirty Dozen list, using USDA Pesticide Data Program residue data. Estimated daily exposure was below guidance values for all scenarios for adults and children; authors say amounts needed to exceed them far exceed typical intake and call for future acute and cumulative exposure research. Authors are affiliated with risk-assessment consulting firms."
+  hashtags: []
+  place_scope:
+    borough: any
+    neighborhood: null
+  usable_for: [I-0004]
+  rights: quotable-short
+  status: vetted
+  next_review: 2027-12-26
+  inbox_ref: "sources/inbox/2026-12-26--web--guidelines-markets-events-and-spots.md"
+
+- id: S-0010
+  kind: journal
+  title: "Reducing pesticide residues on produce: a scoping review of household produce washing methods"
+  creator: "de Montagnac D, Subramaniam V, Naidenko OV, Temkin AM — Frontiers in Environmental Health (CC BY 4.0)"
+  url: "https://www.frontiersin.org/journals/environmental-health/articles/10.3389/fenvh.2026.1768399/full"
+  published_on: 2026-04-30
+  accessed_on: 2026-12-26
+  reliability: A
+  summary: "Scoping review of 47 peer-reviewed studies (23 produce items, 79 pesticides). Median residue reduction was 30.2% for tap-water rinsing, 33.7% for water soaking, 50.9% for baking soda soaking, and 54.2% for vinegar/acetic acid soaking. Authors note high solution concentrations commonly studied may limit generalizability to typical household use; all authors are affiliated with the Environmental Working Group."
+  hashtags: []
+  place_scope:
+    borough: any
+    neighborhood: null
+  usable_for: [I-0001]
+  rights: licensed
+  status: vetted
+  next_review: 2027-12-26
+  inbox_ref: "sources/inbox/2026-12-26--web--guidelines-markets-events-and-spots.md"
+
+- id: S-0011
+  kind: journal
+  title: "Similar weight loss with low-energy food combining or balanced diets"
+  creator: "Golay A et al. — International Journal of Obesity 24(4):492–496"
+  url: "https://pubmed.ncbi.nlm.nih.gov/10805507/"
+  published_on: 2000-04-01
+  accessed_on: 2026-12-26
+  reliability: A
+  summary: "Randomized trial of 54 obese patients over 6 weeks in an in-hospital setting, comparing a food-combining (dissociated) diet with a balanced diet, both about 1,100 kcal/day. Weight loss did not differ significantly between groups (6.2 vs 7.5 kg)."
+  hashtags: []
+  place_scope:
+    borough: any
+    neighborhood: null
+  usable_for: [I-0005]
+  rights: quotable-short
+  status: vetted
+  next_review: 2028-12-26
+  inbox_ref: "sources/inbox/2026-12-26--web--guidelines-markets-events-and-spots.md"
+
+- id: S-0012
+  kind: blog
+  title: "What health is it to combine carbs, fat and protein each meal?"
+  creator: "The University of Queensland, School of Human Movement and Nutrition Sciences"
+  url: "https://hmns.uq.edu.au/article/2019/01/what-health-it-bad-combine-carbs-fat-and-protein-each-meal"
+  published_on: 2019-01-31
+  accessed_on: 2026-12-26
+  reliability: B
+  summary: "University article noting that food-combining diets lack evidence of benefit; it cites weight studies (including Golay 2000 and Damayanti 2013) that found no extra benefit when calories were matched."
+  hashtags: []
+  place_scope:
+    borough: any
+    neighborhood: null
+  usable_for: [I-0005]
+  rights: quotable-short
+  status: vetted
+  next_review: 2028-12-26
+  inbox_ref: "sources/inbox/2026-12-26--web--guidelines-markets-events-and-spots.md"
+
+- id: S-0013
+  kind: blog
+  title: "Q. I am a vegetarian. Is it necessary for me to eat certain foods together in order to ensure I get appropriate protein?"
+  creator: "Tufts Health & Nutrition Letter (Maya Zamek, Tufts Human Nutrition Research Center on Aging)"
+  url: "https://www.nutritionletter.tufts.edu/?p=1946"
+  published_on: 2019-01-15
+  accessed_on: 2026-12-26
+  reliability: B
+  summary: "Published January 15, 2019 (updated March 11, 2020). Answers that strict protein combining at each meal is not necessary for vegetarians: eating a variety of foods and meeting energy needs supplies the essential amino acids over the day; cites the 2009 American Dietetic Association position paper on vegetarian diets."
+  hashtags: []
+  place_scope:
+    borough: any
+    neighborhood: null
+  usable_for: [I-0005]
+  rights: quotable-short
+  status: vetted
+  next_review: 2028-12-26
+  inbox_ref: "sources/inbox/2026-12-26--web--guidelines-markets-events-and-spots.md"
+
+- id: S-0014
+  kind: journal
+  title: "Nutrient timing revisited: is there a post-exercise anabolic window?"
+  creator: "Aragon AA, Schoenfeld BJ — Journal of the International Society of Sports Nutrition 10:5"
+  url: "https://pubmed.ncbi.nlm.nih.gov/23360586/"
+  published_on: 2013-01-29
+  accessed_on: 2026-12-26
+  reliability: A
+  summary: "Review finding that the importance and even existence of a narrow post-exercise 'anabolic window' varies with context; recent evidence challenges the classical view, and total daily nutrient intake matters more than precise timing for most people."
+  hashtags: []
+  place_scope:
+    borough: any
+    neighborhood: null
+  usable_for: [I-0009]
+  rights: quotable-short
+  status: vetted
+  next_review: 2028-12-26
+  inbox_ref: "sources/inbox/2026-12-26--web--guidelines-markets-events-and-spots.md"
+
+- id: S-0015
+  kind: journal
+  title: "International Society of Sports Nutrition Position Stand: protein and exercise"
+  creator: "Jäger R et al. — Journal of the International Society of Sports Nutrition 14:20"
+  url: "https://pubmed.ncbi.nlm.nih.gov/28642676/"
+  published_on: 2017-06-20
+  accessed_on: 2026-12-26
+  reliability: A
+  summary: "Position stand for healthy exercising individuals: daily protein of 1.4–2.0 g/kg is sufficient for most; general per-serving guidance is 0.25 g/kg (about 20–40 g) distributed every 3–4 hours; protein before or after resistance exercise is effective, and the anabolic effect of exercise lasts at least 24 hours."
+  hashtags: []
+  place_scope:
+    borough: any
+    neighborhood: null
+  usable_for: [I-0009]
+  rights: quotable-short
+  status: vetted
+  next_review: 2028-12-26
+  inbox_ref: "sources/inbox/2026-12-26--web--guidelines-markets-events-and-spots.md"
+
+- id: S-0016
+  kind: org
+  title: "Report Sets Dietary Intake Levels for Water, Salt, and Potassium To Maintain Health and Reduce Chronic Disease Risk"
+  creator: "Institute of Medicine of the National Academies (news release, February 11, 2004)"
+  url: "https://www.nationalacademies.org/news/2004/02/report-sets-dietary-intake-levels-for-water-salt-and-potassium-to-maintain-health-and-reduce-chronic-disease-risk"
+  published_on: 2004-02-11
+  accessed_on: 2026-12-26
+  reliability: A
+  summary: "News release accompanying the 2004 Institute of Medicine report: the vast majority of healthy people adequately meet daily hydration needs by letting thirst be their guide. The report set Adequate Intake levels for total water (including food and beverages) at about 3.7 L/day for men and 2.7 L/day for women, noting most people meet needs through thirst and normal meals."
+  hashtags: []
+  place_scope:
+    borough: any
+    neighborhood: null
+  usable_for: [I-0007]
+  rights: quotable-short
+  status: vetted
+  next_review: 2028-12-26
+  inbox_ref: "sources/inbox/2026-12-26--web--guidelines-markets-events-and-spots.md"
+
+- id: S-0017
+  kind: org
+  title: "Dietary Reference Intakes for Energy, Carbohydrate, Fiber, Fat, Fatty Acids, Cholesterol, Protein, and Amino Acids — Chapter 7: Dietary, Functional, and Total Fiber"
+  creator: "Institute of Medicine of the National Academies (National Academies Press)"
+  url: "https://www.nationalacademies.org/read/10490/chapter/9"
+  published_on: 2005-01-01
+  accessed_on: 2026-12-26
+  reliability: A
+  summary: "Sets the Adequate Intake for total fiber at 38 g/day for men and 25 g/day for women aged 19–50, and 30 and 21 g/day for adults 51 and older, based on 14 g per 1,000 kcal."
+  hashtags: []
+  place_scope:
+    borough: any
+    neighborhood: null
+  usable_for: [I-0006]
+  rights: quotable-short
+  status: vetted
+  next_review: 2028-12-26
+  inbox_ref: "sources/inbox/2026-12-26--web--guidelines-markets-events-and-spots.md"
+
+- id: S-0018
+  kind: journal
+  title: "Advice to walk after meals is more effective for lowering postprandial glycaemia in type 2 diabetes mellitus than advice that does not specify timing: a randomised crossover study"
+  creator: "Reynolds AN, Mann JI, Williams S, Venn BJ — Diabetologia 59(12):2572–2578"
+  url: "https://pubmed.ncbi.nlm.nih.gov/27747394/"
+  published_on: 2016-12-01
+  accessed_on: 2026-12-26
+  reliability: A
+  summary: "Randomized crossover study of 41 adults with type 2 diabetes, comparing 2-week advice to walk 30 minutes daily with advice to walk 10 minutes after each main meal. Post-meal walking lowered post-meal glucose (incremental area under the curve ratio 0.88, 95% CI 0.78–0.99), with the largest effect after the evening meal (0.78, 95% CI 0.67–0.91)."
+  hashtags: []
+  place_scope:
+    borough: any
+    neighborhood: null
+  usable_for: [I-0008]
+  rights: quotable-short
+  status: vetted
+  next_review: 2028-12-26
+  inbox_ref: "sources/inbox/2026-12-26--web--guidelines-markets-events-and-spots.md"
+
+# ── GrowNYC Greenmarkets and market logistics ───────────────────────────────────
+
+- id: S-0019
+  kind: org
+  title: "Union Square Greenmarket"
+  creator: "GrowNYC"
+  url: "https://grownyc.org/locations/union-square-greenmarket/"
+  published_on: null
+  accessed_on: 2026-12-26
+  reliability: A
+  summary: "Year-round Mon/Wed/Fri/Sat 8 a.m.–6 p.m.; E 17th St between Broadway & Park Ave S plus Union Square W between 17th & 15th Sts; food-scrap collection same days 8 a.m.–5 p.m.; SNAP/EBT and Summer EBT shoppers spend $2 to get a bonus $2 Health Buck, up to $10/day. Saturday producer list includes certified-organic Norwich Meadows Farm, Hudson Valley Organic, Hawthorne Valley Farm, and Lucky Dog Organic. Holiday notice: closed Dec 25 and Jan 1, food scrap canceled Jan 1."
+  hashtags: []
+  place_scope:
+    borough: Manhattan
+    neighborhood: "Union Square"
+  usable_for: [I-0010, I-0011, I-0012]
+  rights: quotable-short
+  status: vetted
+  next_review: 2027-03-26
+  inbox_ref: "sources/inbox/2026-12-26--web--guidelines-markets-events-and-spots.md"
+
+- id: S-0020
+  kind: org
+  title: "Grand Army Plaza Greenmarket"
+  creator: "GrowNYC"
+  url: "https://grownyc.org/locations/grand-army-plaza-greenmarket/"
+  published_on: null
+  accessed_on: 2026-12-26
+  reliability: A
+  summary: "Year-round Saturdays 8 a.m.–4 p.m. at Prospect Park West & Flatbush Ave. The producer list includes Evolutionary Organics (Certified Naturally Grown vegetables, not USDA Organic) and notes absences for several vendors; clothing collection Saturdays 8 a.m.–2 p.m."
+  hashtags: []
+  place_scope:
+    borough: Brooklyn
+    neighborhood: "Grand Army Plaza / Prospect Heights"
+  usable_for: [I-0015]
+  rights: quotable-short
+  status: vetted
+  next_review: 2027-03-26
+  inbox_ref: "sources/inbox/2026-12-26--web--guidelines-markets-events-and-spots.md"
+
+- id: S-0021
+  kind: org
+  title: "Tompkins Square Greenmarket"
+  creator: "GrowNYC"
+  url: "https://grownyc.org/locations/tompkins-square-greenmarket/"
+  published_on: null
+  accessed_on: 2026-12-26
+  reliability: A
+  summary: "Year-round Sundays 9 a.m.–4 p.m. at Avenue A & E 7th St; compost collection Sundays 9 a.m.–5 p.m.; clothing collection 9 a.m.–1 p.m.; listed organic vendor Norwich Meadows Farm (certified organic vegetables)."
+  hashtags: []
+  place_scope:
+    borough: Manhattan
+    neighborhood: "East Village"
+  usable_for: [I-0011, I-0017]
+  rights: quotable-short
+  status: vetted
+  next_review: 2027-03-26
+  inbox_ref: "sources/inbox/2026-12-26--web--guidelines-markets-events-and-spots.md"
+
+- id: S-0022
+  kind: org
+  title: "Tucker Square Greenmarket"
+  creator: "GrowNYC"
+  url: "https://grownyc.org/locations/tucker-square-greenmarket/"
+  published_on: null
+  accessed_on: 2026-12-26
+  reliability: A
+  summary: "Year-round Thursdays and Saturdays 8 a.m.–4 p.m. at W 66th St & Columbus Ave. The producer list includes Prospect Hill Orchards with some certified-organic fruit; a closure alert was posted for Dec 24, 2026."
+  hashtags: []
+  place_scope:
+    borough: Manhattan
+    neighborhood: "Upper West Side / Lincoln Square"
+  usable_for: [I-0013]
+  rights: quotable-short
+  status: vetted
+  next_review: 2027-03-26
+  inbox_ref: "sources/inbox/2026-12-26--web--guidelines-markets-events-and-spots.md"
+
+- id: S-0023
+  kind: org
+  title: "McCarren Park Greenmarket"
+  creator: "GrowNYC"
+  url: "https://grownyc.org/locations/mccarren-park-greenmarket/"
+  published_on: null
+  accessed_on: 2026-12-26
+  reliability: A
+  summary: "Year-round Saturdays 8 a.m.–3 p.m. at Union Ave between Driggs Ave & N 12th St; compost collection Saturdays 8 a.m.–1:30 p.m.; listed certified-organic vendors Garden of Eve and Lucky Dog Organic."
+  hashtags: []
+  place_scope:
+    borough: Brooklyn
+    neighborhood: "Williamsburg / Greenpoint"
+  usable_for: [I-0011, I-0014]
+  rights: quotable-short
+  status: vetted
+  next_review: 2027-03-26
+  inbox_ref: "sources/inbox/2026-12-26--web--guidelines-markets-events-and-spots.md"
+
+- id: S-0024
+  kind: org
+  title: "Forest Hills Greenmarket"
+  creator: "GrowNYC"
+  url: "https://grownyc.org/locations/forest-hills-greenmarket/"
+  published_on: null
+  accessed_on: 2026-12-26
+  reliability: A
+  summary: "Year-round Sundays 8 a.m.–2 p.m. at Queens Blvd & 70th Ave by MacDonald Park; food-scrap collection Sundays 8 a.m.–2 p.m.; listed certified-organic vendor Garden of Eve. Official alert: food-scrap collection canceled Dec 27, 2026."
+  hashtags: []
+  place_scope:
+    borough: Queens
+    neighborhood: "Forest Hills"
+  usable_for: [I-0011, I-0016]
+  rights: quotable-short
+  status: vetted
+  next_review: 2027-03-26
+  inbox_ref: "sources/inbox/2026-12-26--web--guidelines-markets-events-and-spots.md"
+
+- id: S-0025
+  kind: org
+  title: "Jackson Heights Greenmarket"
+  creator: "GrowNYC"
+  url: "https://grownyc.org/locations/jackson-heights-greenmarket/"
+  published_on: null
+  accessed_on: 2026-12-26
+  reliability: A
+  summary: "Year-round Sundays 8 a.m.–3 p.m. at 79th St between 34th Ave & Northern Blvd; listed organic/biodynamic vendor Hawthorne Valley Farm (produce, meat, dairy, baked goods, lacto-fermented vegetables)."
+  hashtags: []
+  place_scope:
+    borough: Queens
+    neighborhood: "Jackson Heights"
+  usable_for: [I-0016]
+  rights: quotable-short
+  status: vetted
+  next_review: 2027-03-26
+  inbox_ref: "sources/inbox/2026-12-26--web--guidelines-markets-events-and-spots.md"
+
+- id: S-0026
+  kind: org
+  title: "Fort Greene Greenmarket"
+  creator: "GrowNYC"
+  url: "https://grownyc.org/locations/fort-greene-greenmarket/"
+  published_on: null
+  accessed_on: 2026-12-26
+  reliability: A
+  summary: "Year-round Saturdays 8 a.m.–3 p.m. at Washington Park between DeKalb & Willoughby Aves; compost collection Saturdays 8 a.m.–1:30 p.m.; listed certified-organic vendor Lucky Dog Organic. Dec 26, 2026 notice: market open, food-scrap collection canceled."
+  hashtags: []
+  place_scope:
+    borough: Brooklyn
+    neighborhood: "Fort Greene"
+  usable_for: [I-0011, I-0014]
+  rights: quotable-short
+  status: vetted
+  next_review: 2027-03-26
+  inbox_ref: "sources/inbox/2026-12-26--web--guidelines-markets-events-and-spots.md"
+
+- id: S-0027
+  kind: org
+  title: "St. George Greenmarket"
+  creator: "GrowNYC"
+  url: "https://grownyc.org/locations/st-george-greenmarket/"
+  published_on: null
+  accessed_on: 2026-12-26
+  reliability: A
+  summary: "Year-round Saturdays 8 a.m.–1 p.m. at St Marks Pl & Hyatt St (theater parking lot), Staten Island; closed Dec 26, 2026, returns Jan 2, 2027. Current GrowNYC producer list does not confirm organic certification; a 2024 SILive guide described Rabbits' Run Farm as certified organic (confirm). A 2025 Halal Pastures winter stand is not on the current list."
+  hashtags: []
+  place_scope:
+    borough: Staten Island
+    neighborhood: "St. George"
+  usable_for: [I-0019]
+  rights: quotable-short
+  status: vetted
+  next_review: 2027-03-26
+  inbox_ref: "sources/inbox/2026-12-26--web--guidelines-markets-events-and-spots.md"
+
+- id: S-0028
+  kind: org
+  title: "Bronx Borough Hall Greenmarket"
+  creator: "GrowNYC"
+  url: "https://grownyc.org/locations/bronx-borough-hall-greenmarket/"
+  published_on: null
+  accessed_on: 2026-12-26
+  reliability: A
+  summary: "Seasonal market on Tuesdays 8 a.m.–4 p.m. at Grand Concourse & E 161st St (Joyce Kilmer Park); the 2026 season ran June 2–November 24 and the market is closed for winter; 2027 dates were not yet announced. Listed certified-organic vendor Liberty Farms."
+  hashtags: []
+  place_scope:
+    borough: Bronx
+    neighborhood: "Concourse"
+  usable_for: [I-0020]
+  rights: quotable-short
+  status: vetted
+  next_review: 2027-03-26
+  inbox_ref: "sources/inbox/2026-12-26--web--guidelines-markets-events-and-spots.md"
+
+- id: S-0029
+  kind: org
+  title: "Abingdon Square Greenmarket"
+  creator: "GrowNYC"
+  url: "https://grownyc.org/locations/abingdon-square-greenmarket/"
+  published_on: null
+  accessed_on: 2026-12-26
+  reliability: A
+  summary: "Year-round Saturdays 8 a.m.–2 p.m. at Hudson St & 8th Ave; producer list includes Norwich Meadows Farm and Prospect Hill Orchards (some certified organic)."
+  hashtags: []
+  place_scope:
+    borough: Manhattan
+    neighborhood: "West Village"
+  usable_for: [I-0018]
+  rights: quotable-short
+  status: vetted
+  next_review: 2027-03-26
+  inbox_ref: "sources/inbox/2026-12-26--web--guidelines-markets-events-and-spots.md"
+
+- id: S-0030
+  kind: blog
+  title: "Greenmarket Holiday Schedule"
+  creator: "GrowNYC Blog"
+  url: "https://grownyc.org/blog/greenmarket-holiday-schedule/"
+  published_on: 2026-12-10
+  accessed_on: 2026-12-26
+  reliability: A
+  summary: "GrowNYC's 2026 holiday schedule notices for Greenmarkets, including holiday closures and canceled food-scrap collections. Market-specific closure lines vary; the Union Square notice says closed only Dec 25 and Jan 1."
+  hashtags: []
+  place_scope:
+    borough: any
+    neighborhood: null
+  usable_for: [I-0012]
+  rights: quotable-short
+  status: vetted
+  next_review: 2027-01-15
+  inbox_ref: "sources/inbox/2026-12-26--web--guidelines-markets-events-and-spots.md"
+
+- id: S-0031
+  kind: org
+  title: "NYC Farmers Market Map 2026"
+  creator: "New York City Department of Health and Mental Hygiene (DOHMH)"
+  url: "https://www.nyc.gov/assets/doh/downloads/pdf/cdp/farmers-markets-map.pdf"
+  published_on: 2026-04-30
+  accessed_on: 2026-12-26
+  reliability: A
+  summary: "Citywide farmers-market map PDF. Automated download returned 403; search snippets show Queens and Bronx markets (Corona, Cunningham Park, Edgemere, Elmhurst Hospital, Far Rockaway Farm Stand, Flushing, Harvest Home Co-op City, Hunts Point, Jacobi, Mt. Eden, North Central Bronx). Not yet verified page by page."
+  hashtags: []
+  place_scope:
+    borough: any
+    neighborhood: null
+  usable_for: []
+  rights: quotable-short
+  status: captured
+  next_review: 2027-01-31
+  inbox_ref: "sources/inbox/2026-12-26--web--guidelines-markets-events-and-spots.md"
+
+# ── Events (verified on organizer pages, 2026-12-26) ────────────────────────────
+
+- id: S-0032
+  kind: event-listing
+  title: "Sound Bath w/ Sara Auster (Eventbrite)"
+  creator: "Eventbrite listing — Lower Eastside Girls Club Planetarium"
+  url: "https://www.eventbrite.com/e/sound-bath-w-sara-auster-tickets-2006881105410"
+  published_on: null
+  accessed_on: 2026-12-26
+  reliability: A
+  summary: "Friday, January 8, 2027, 5:30–6:30 p.m., at Lower Eastside Girls Club Planetarium, 402 E 8th St, Manhattan. Free with optional donation ($5–15 suggested); RSVP required; no entry after 5:35 p.m."
+  hashtags: []
+  place_scope:
+    borough: Manhattan
+    neighborhood: "Lower East Side / East Village"
+  usable_for: [I-0021]
+  rights: quotable-short
+  status: vetted
+  next_review: 2027-01-08
+  inbox_ref: "sources/inbox/2026-12-26--web--guidelines-markets-events-and-spots.md"
+
+- id: S-0033
+  kind: event-listing
+  title: "Forest Bathing at Wave Hill"
+  creator: "Wave Hill"
+  url: "https://www.wavehill.org/calendar/forest-bathing-2027"
+  published_on: null
+  accessed_on: 2026-12-26
+  reliability: A
+  summary: "Saturday, January 9, 2027, noon–2 p.m., on the grounds, Wave Hill, 4900 Independence Ave, Bronx. Free; grounds admission free; registration required online or by calling 718.549.3200 x251; adults only; space limited; severe weather cancels."
+  hashtags: []
+  place_scope:
+    borough: Bronx
+    neighborhood: "Riverdale"
+  usable_for: [I-0022]
+  rights: quotable-short
+  status: vetted
+  next_review: 2027-01-09
+  inbox_ref: "sources/inbox/2026-12-26--web--guidelines-markets-events-and-spots.md"
+
+- id: S-0034
+  kind: event-listing
+  title: "Community Winter Yoga at Wave Hill"
+  creator: "Wave Hill"
+  url: "https://www.wavehill.org/calendar/community-winter-yoga"
+  published_on: null
+  accessed_on: 2026-12-26
+  reliability: A
+  summary: "Sunday, January 10, 2027, 11:30 a.m.–12:30 p.m., in Armor Hall, Wave Hill, 4900 Independence Ave, Bronx. Free; grounds admission free; no registration required; all levels."
+  hashtags: []
+  place_scope:
+    borough: Bronx
+    neighborhood: "Riverdale"
+  usable_for: [I-0022]
+  rights: quotable-short
+  status: vetted
+  next_review: 2027-01-10
+  inbox_ref: "sources/inbox/2026-12-26--web--guidelines-markets-events-and-spots.md"
+
+- id: S-0035
+  kind: event-listing
+  title: "Birding: Owls — NYC Parks"
+  creator: "New York City Department of Parks & Recreation"
+  url: "https://www.nycgovparks.org/events/2027/02/07/birding-owls"
+  published_on: null
+  accessed_on: 2026-12-26
+  reliability: A
+  summary: "Sunday, February 7, 2027, 11 a.m.–12 p.m., at Section 2 Orchard Beach, Pelham Bay Park, Bronx. Free; no registration required; all skill levels."
+  hashtags: []
+  place_scope:
+    borough: Bronx
+    neighborhood: "Pelham Bay"
+  usable_for: [I-0023]
+  rights: quotable-short
+  status: vetted
+  next_review: 2027-02-07
+  inbox_ref: "sources/inbox/2026-12-26--web--guidelines-markets-events-and-spots.md"
+
+- id: S-0036
+  kind: event-listing
+  title: "Hibernation Staycation — NYC Parks"
+  creator: "New York City Department of Parks & Recreation"
+  url: "https://www.nycgovparks.org/events/2027/02/13/hibernation-staycation"
+  published_on: null
+  accessed_on: 2026-12-26
+  reliability: A
+  summary: "Saturday, February 13, 2027, 1–2 p.m., at Crotona Nature Center, Crotona Park (Crotona Park East & Charlotte St), Bronx. Free; no registration required."
+  hashtags: []
+  place_scope:
+    borough: Bronx
+    neighborhood: "Crotona"
+  usable_for: [I-0023]
+  rights: quotable-short
+  status: vetted
+  next_review: 2027-02-13
+  inbox_ref: "sources/inbox/2026-12-26--web--guidelines-markets-events-and-spots.md"
+
+# ── Eating spots (official venue pages, checked 2026-12-26) ─────────────────────
+
+- id: S-0037
+  kind: venue-site
+  title: "Le Botaniste — SoHo location and menu"
+  creator: "Le Botaniste"
+  url: "https://lebotaniste.us/locations/soho"
+  published_on: null
+  accessed_on: 2026-12-26
+  reliability: A
+  summary: "127 Grand St, SoHo. Counter-service, plant-based restaurant open daily 11 a.m.–9 p.m.; current official menu says '100% Organic' and tags organic items; bowls about $15.95–$16.95. Small multi-location chain; earlier coverage said '99% organic.'"
+  hashtags: []
+  place_scope:
+    borough: Manhattan
+    neighborhood: "SoHo"
+  usable_for: [I-0024]
+  rights: quotable-short
+  status: vetted
+  next_review: 2027-03-26
+  inbox_ref: "sources/inbox/2026-12-26--web--guidelines-markets-events-and-spots.md"
+
+- id: S-0038
+  kind: venue-site
+  title: "Springbone — Our Story"
+  creator: "Springbone"
+  url: "https://springbone.com/our-story/"
+  published_on: null
+  accessed_on: 2026-12-26
+  reliability: A
+  summary: "Company page says its food excludes seed oils, refined sugar, and gluten and uses grass-fed meat and organic vegetables. Greenwich Village outpost at 90 W 3rd St; bowls about $13.95–$18.95 on the official ordering page. Multi-location local chain."
+  hashtags: []
+  place_scope:
+    borough: Manhattan
+    neighborhood: "Greenwich Village"
+  usable_for: [I-0025]
+  rights: quotable-short
+  status: vetted
+  next_review: 2027-03-26
+  inbox_ref: "sources/inbox/2026-12-26--web--guidelines-markets-events-and-spots.md"
+
+- id: S-0039
+  kind: venue-site
+  title: "Souen — contact and hours"
+  creator: "Souen"
+  url: "https://souen.net/contact.html"
+  published_on: null
+  accessed_on: 2026-12-26
+  reliability: A
+  summary: "326 E 6th St, East Village. Macrobiotic Japanese-style restaurant serving grain, vegetable, noodle, and fish dishes since 1971; official site says natural organic food, excludes meat and dairy, serves fish; lists daily hours 1–9:30 p.m. Third-party menus and hours differ; prices around $13.50–$18 on third-party menus."
+  hashtags: []
+  place_scope:
+    borough: Manhattan
+    neighborhood: "East Village"
+  usable_for: [I-0026]
+  rights: quotable-short
+  status: vetted
+  next_review: 2027-03-26
+  inbox_ref: "sources/inbox/2026-12-26--web--guidelines-markets-events-and-spots.md"
+
+- id: S-0040
+  kind: venue-site
+  title: "Lighthouse BK — About"
+  creator: "Lighthouse BK"
+  url: "https://www.lighthousebk.com/about"
+  published_on: null
+  accessed_on: 2026-12-26
+  reliability: A
+  summary: "145 Borinquen Pl, Williamsburg. Official about page emphasizes organic produce and farm-to-table sourcing; Mediterranean-leaning menu from mezze to mains, plus meat and fish; hours Mon–Thu 5–10 p.m., Fri 5–11 p.m., Sat 12–11 p.m., Sun 12–10 p.m."
+  hashtags: []
+  place_scope:
+    borough: Brooklyn
+    neighborhood: "Williamsburg"
+  usable_for: [I-0027]
+  rights: quotable-short
+  status: vetted
+  next_review: 2027-03-26
+  inbox_ref: "sources/inbox/2026-12-26--web--guidelines-markets-events-and-spots.md"
+
+- id: S-0041
+  kind: venue-site
+  title: "Bunna Cafe — About Us"
+  creator: "Bunna Cafe"
+  url: "https://www.bunnaethiopia.net/about-us"
+  published_on: null
+  accessed_on: 2026-12-26
+  reliability: A
+  summary: "1084 Flushing Ave, Bushwick. Plant-based Ethiopian restaurant open since 2011, serving shared platters of lentils, greens, chickpeas, stews, and injera. Organic sourcing is not verified on the official site."
+  hashtags: []
+  place_scope:
+    borough: Brooklyn
+    neighborhood: "Bushwick"
+  usable_for: [I-0028]
+  rights: quotable-short
+  status: vetted
+  next_review: 2027-03-26
+  inbox_ref: "sources/inbox/2026-12-26--web--guidelines-markets-events-and-spots.md"
+
+- id: S-0042
+  kind: venue-site
+  title: "Beets and Carrots — official site"
+  creator: "Beets and Carrots"
+  url: "https://beetsandcarrots.com"
+  published_on: null
+  accessed_on: 2026-12-26
+  reliability: A
+  summary: "9905 3rd Ave, Bay Ridge. 19-seat, family-owned, farm-to-table restaurant naming Dutch Meadows Farm; seasonal vegetables, house-made pastas, and a few meat and fish plates. Official site does not post dated prices."
+  hashtags: []
+  place_scope:
+    borough: Brooklyn
+    neighborhood: "Bay Ridge"
+  usable_for: [I-0029]
+  rights: quotable-short
+  status: vetted
+  next_review: 2027-03-26
+  inbox_ref: "sources/inbox/2026-12-26--web--guidelines-markets-events-and-spots.md"
+
+- id: S-0043
+  kind: venue-site
+  title: "Tufino Pizzeria Napoletana — About (Astoria)"
+  creator: "Tufino Pizzeria Napoletana"
+  url: "https://tufinopizzeria.com/astoria-astoria-tufino-pizzeria-napoletana-about"
+  published_on: null
+  accessed_on: 2026-12-26
+  reliability: A
+  summary: "36-08 Ditmars Blvd, Astoria. Family-owned pizzeria baking naturally leavened Neapolitan pies in a wood-fired oven; about page says it uses 'the finest organic ingredients and cheeses available' (broad, not itemized) and offers house-made vegan cheese; vegan/GF swaps about +$3 on delivery menus."
+  hashtags: []
+  place_scope:
+    borough: Queens
+    neighborhood: "Astoria"
+  usable_for: [I-0030]
+  rights: quotable-short
+  status: vetted
+  next_review: 2027-03-26
+  inbox_ref: "sources/inbox/2026-12-26--web--guidelines-markets-events-and-spots.md"
+
+- id: S-0044
+  kind: venue-site
+  title: "Moss Café — official site"
+  creator: "Moss Café"
+  url: "https://www.mosscafeny.com/"
+  published_on: null
+  accessed_on: 2026-12-26
+  reliability: A
+  summary: "3260 Johnson Ave, Riverdale. Kosher dairy café; the official 'Our Farms' page and press emphasize small local farms and organic, seasonal sourcing; closes for Shabbat and Jewish holidays. Third-party hours conflict with the official site."
+  hashtags: []
+  place_scope:
+    borough: Bronx
+    neighborhood: "Riverdale"
+  usable_for: [I-0031]
+  rights: quotable-short
+  status: vetted
+  next_review: 2027-03-26
+  inbox_ref: "sources/inbox/2026-12-26--web--guidelines-markets-events-and-spots.md"
+
+- id: S-0045
+  kind: venue-site
+  title: "Mae Mae Café + Plant Shop — official site"
+  creator: "Mae Mae Café + Plant Shop"
+  url: "https://maemaecafe.com"
+  published_on: null
+  accessed_on: 2026-12-26
+  reliability: A
+  summary: "2417 3rd Ave, Mott Haven. From hospitality group Great Performances (opened 2021); mostly plant-based menu with some meat; produce partly from the group's 60-acre organic farm in Kinderhook, NY. Official hours Mon–Fri 10 a.m.–5 p.m., weekends closed; third-party listings say 8 a.m.–3 p.m."
+  hashtags: []
+  place_scope:
+    borough: Bronx
+    neighborhood: "Mott Haven"
+  usable_for: [I-0032]
+  rights: quotable-short
+  status: vetted
+  next_review: 2027-03-26
+  inbox_ref: "sources/inbox/2026-12-26--web--guidelines-markets-events-and-spots.md"
+
+- id: S-0046
+  kind: venue-site
+  title: "abcV — About"
+  creator: "abcV (Jean-Georges group)"
+  url: "https://www.abcv.nyc/about"
+  published_on: null
+  accessed_on: 2026-12-26
+  reliability: A
+  summary: "38 E 19th St, Flatiron. Full-service, plant-forward restaurant from the Jean-Georges group; official site describes sustainable and organic sourcing and vegetable-driven breakfast, lunch, and dinner; vegetarian and vegan-friendly but not strictly vegan or all-organic."
+  hashtags: []
+  place_scope:
+    borough: Manhattan
+    neighborhood: "Flatiron"
+  usable_for: [I-0033]
+  rights: quotable-short
+  status: vetted
+  next_review: 2027-03-26
+  inbox_ref: "sources/inbox/2026-12-26--web--guidelines-markets-events-and-spots.md"
+
+# ── Healthy-eating guides and monitors (captured; not fact evidence) ────────────
+
+- id: S-0047
+  kind: blog
+  title: "17 Great Places To Eat Something Kind Of Healthy For Dinner"
+  creator: "The Infatuation"
+  url: "https://www.theinfatuation.com/new-york/guides/healthy-restaurants-nyc"
+  published_on: 2025-10-01
+  accessed_on: 2026-12-26
+  reliability: B
+  summary: "Consumer-friendly, neighborhood-tagged healthy-ish dinner guide; page says updated October 1, 2025, and still listed at least two permanently closed spots (Atla, Loring Place) on 2026-12-26. Use for leads only; verify each venue before use."
+  hashtags: []
+  place_scope:
+    borough: any
+    neighborhood: null
+  usable_for: [I-0036]
+  rights: quotable-short
+  status: captured
+  next_review: 2027-03-26
+  inbox_ref: "sources/inbox/2026-12-26--web--guidelines-markets-events-and-spots.md"
+
+- id: S-0048
+  kind: blog
+  title: "The Best Vegetarian Restaurants in New York City"
+  creator: "Eater NY"
+  url: "https://ny.eater.com/maps/best-vegan-and-vegetarian-restaurants-nyc"
+  published_on: 2025-01-09
+  accessed_on: 2026-12-26
+  reliability: B
+  summary: "Newsroom-backed plant-forward map covering vegan and vegetarian openings, closures, and chef-driven concepts; the map says updated January 9, 2025, and is not organic-specific."
+  hashtags: []
+  place_scope:
+    borough: any
+    neighborhood: null
+  usable_for: [I-0036]
+  rights: quotable-short
+  status: captured
+  next_review: 2027-03-26
+  inbox_ref: "sources/inbox/2026-12-26--web--guidelines-markets-events-and-spots.md"
+
+- id: S-0049
+  kind: blog
+  title: "Edible Manhattan / Edible Brooklyn — Restaurants & Bars"
+  creator: "Edible Communities"
+  url: "https://ediblemanhattan.com/restaurants/"
+  published_on: null
+  accessed_on: 2026-12-26
+  reliability: B
+  summary: "Local food publication with restaurant, farm-to-table, and organic sourcing features; active 2026 posts make it useful for chef, farmer, and neighborhood leads. Sister site: ediblebrooklyn.com. Not a dedicated healthy-eating guide."
+  hashtags: []
+  place_scope:
+    borough: any
+    neighborhood: null
+  usable_for: [I-0036]
+  rights: quotable-short
+  status: captured
+  next_review: 2027-03-26
+  inbox_ref: "sources/inbox/2026-12-26--web--guidelines-markets-events-and-spots.md"
+
+# ── TikTok discovery leads (Tier D — discovery only, never fact evidence) ───────
+# Raw capture: sources/inbox/2026-12-26--tiktok--nyc-organic-wellness-sweep.md
+
+- id: S-0050
+  kind: tiktok
+  title: "Spend Saturday morning like a true NYC local — Tucker Square Greenmarket"
+  creator: "@tribebyalina (Tribe by Alina)"
+  url: "https://www.tiktok.com/@tribebyalina/video/7697702947332836639"
+  published_on: null
+  accessed_on: 2026-12-26
+  reliability: D
+  summary: "Caption describes grabbing a tote and walking to Tucker Square Greenmarket near Lincoln Center, open year-round every Saturday 8 a.m.–4 p.m. outside the 66th St subway station, with smaller crowds. Caption copied from hashtag listing card."
+  hashtags: [nycfarmersmarket, nyc, organic]
+  place_scope:
+    borough: Manhattan
+    neighborhood: "Upper West Side / Lincoln Square"
+  usable_for: [I-0013]
+  rights: discovery-only
+  status: captured
+  next_review: 2027-03-26
+  inbox_ref: "sources/inbox/2026-12-26--tiktok--nyc-organic-wellness-sweep.md"
+
+- id: S-0051
+  kind: tiktok
+  title: "Shopping Union Square Greenmarket on a Wednesday"
+  creator: "@thelocavorenyc (The Locavore Guide)"
+  url: "https://www.tiktok.com/@thelocavorenyc/video/7667253171466603806"
+  published_on: null
+  accessed_on: 2026-12-26
+  reliability: D
+  summary: "Caption describes shopping on a Wednesday at Union Square Greenmarket, seeing what is in season, and sharing tips; mentions tomatoes, tofu, and doing much of a shop there. Listing-card caption only."
+  hashtags: [organic, nycfarmersmarket, nyc]
+  place_scope:
+    borough: Manhattan
+    neighborhood: "Union Square"
+  usable_for: [I-0012]
+  rights: discovery-only
+  status: captured
+  next_review: 2027-03-26
+  inbox_ref: "sources/inbox/2026-12-26--tiktok--nyc-organic-wellness-sweep.md"
+
+- id: S-0052
+  kind: tiktok
+  title: "Three Saturday markets around Fort Greene Park"
+  creator: "@thekatieromero (Katie Romero)"
+  url: "https://www.tiktok.com/@thekatieromero/video/7708433109879950622"
+  published_on: null
+  accessed_on: 2026-12-26
+  reliability: D
+  summary: "Caption calls Saturday morning around Fort Greene Park one of the best ways to spend a Saturday, mentioning three markets within walking distance. Specific markets are not named in the caption; GrowNYC verification covered only Fort Greene and McCarren Park."
+  hashtags: [nycfarmersmarket, brooklyn, nyc]
+  place_scope:
+    borough: Brooklyn
+    neighborhood: "Fort Greene"
+  usable_for: [I-0014]
+  rights: discovery-only
+  status: captured
+  next_review: 2027-03-26
+  inbox_ref: "sources/inbox/2026-12-26--tiktok--nyc-organic-wellness-sweep.md"
+
+- id: S-0053
+  kind: tiktok
+  title: "How to shop affordably at the farmers market"
+  creator: "@brickitybrick.cooks (Brick | farmers market girl)"
+  url: "https://www.tiktok.com/@brickitybrick.cooks/video/7682048927406837006"
+  published_on: null
+  accessed_on: 2026-12-26
+  reliability: D
+  summary: "Caption: 'Replying to @sponge how to shop affordabky at the farmers market!' Strong affordability/how-to format signal; the video's specific tips are not captured. Listing-card caption only."
+  hashtags: [nycfarmersmarket, budget, nyc]
+  place_scope:
+    borough: any
+    neighborhood: null
+  usable_for: [I-0010]
+  rights: discovery-only
+  status: captured
+  next_review: 2027-03-26
+  inbox_ref: "sources/inbox/2026-12-26--tiktok--nyc-organic-wellness-sweep.md"
+
+- id: S-0054
+  kind: tiktok
+  title: "Worth the trip to the East Village for organic ingredients"
+  creator: "@lifeandlindsey (LINDSEY)"
+  url: "https://www.tiktok.com/@lifeandlindsey/video/7604655012429516063"
+  published_on: null
+  accessed_on: 2026-12-26
+  reliability: D
+  summary: "Caption praises East Village Organic, saying it is worth the trip and the extra dollars for organic ingredients because the selection is impressive. Venue address, hours, ownership, and organic claims not yet verified on an official site."
+  hashtags: [organic, eastvillage, nyc]
+  place_scope:
+    borough: Manhattan
+    neighborhood: "East Village"
+  usable_for: [I-0034]
+  rights: discovery-only
+  status: captured
+  next_review: 2027-03-26
+  inbox_ref: "sources/inbox/2026-12-26--tiktok--nyc-organic-wellness-sweep.md"
+
+- id: S-0055
+  kind: tiktok
+  title: "Grocery shopping at LifeThyme Market"
+  creator: "@emtosta (emilia tosta)"
+  url: "https://www.tiktok.com/@emtosta/video/7667303256074243359"
+  published_on: null
+  accessed_on: 2026-12-26
+  reliability: D
+  summary: "Caption describes grocery shopping at an organic store in NYC and tags LifeThyme Market in the West Village. Another listing-card sighting mentions its dessert case. Address, hours, and organic claims not yet verified on an official site."
+  hashtags: [groceryshopping, wellness, organic, groceryhaul, newyork]
+  place_scope:
+    borough: Manhattan
+    neighborhood: "West Village"
+  usable_for: [I-0034]
+  rights: discovery-only
+  status: captured
+  next_review: 2027-03-26
+  inbox_ref: "sources/inbox/2026-12-26--tiktok--nyc-organic-wellness-sweep.md"
+
+- id: S-0056
+  kind: tiktok
+  title: "Agavi described as organic, refined-sugar-free, and seed-oil-free"
+  creator: "@iamkinganthony (Iamking)"
+  url: "https://www.tiktok.com/@iamkinganthony/video/7699509271305768205"
+  published_on: null
+  accessed_on: 2026-12-26
+  reliability: D
+  summary: "Caption calls Agavi a new go-to place that is organic, refined-sugar-free, and seed-oil-free. Location, ownership, menu, and any certification are unverified; caption copied from hashtag listing card."
+  hashtags: [organic, nyceats, nyc]
+  place_scope:
+    borough: any
+    neighborhood: null
+  usable_for: [I-0035]
+  rights: discovery-only
+  status: captured
+  next_review: 2027-03-26
+  inbox_ref: "sources/inbox/2026-12-26--tiktok--nyc-organic-wellness-sweep.md"
+
+- id: S-0057
+  kind: tiktok
+  title: "Free PrettyGirlsPilates event in Prospect Park (past event format lead)"
+  creator: "@prettywithlee (Tyiana Lee)"
+  url: "https://www.tiktok.com/@prettywithlee/video/7544797658884345143"
+  published_on: null
+  accessed_on: 2026-12-26
+  reliability: D
+  summary: "Caption describes hosting a free PrettyGirlsPilates event in Prospect Park with a friend, where women showed up for movement, self-care, and community. Event date is not in the caption and is likely past; format lead only."
+  hashtags: [nycwellnessevents, prospectpark, nyc]
+  place_scope:
+    borough: Brooklyn
+    neighborhood: "Prospect Park"
+  usable_for: [I-0037]
+  rights: discovery-only
+  status: captured
+  next_review: 2027-03-26
+  inbox_ref: "sources/inbox/2026-12-26--tiktok--nyc-organic-wellness-sweep.md"

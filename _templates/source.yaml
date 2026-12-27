@@ -1,0 +1,20 @@
+# Append to sources/sources.yaml. Normalize URLs (strip tracking params, trailing slash
+# except root) and check for an existing entry before adding a new one.
+- id: S-0000
+  kind: tiktok                   # tiktok | blog | market-board | org | guideline | journal | venue-site | event-listing
+  title: "Page or post title"
+  creator: "Publisher, creator handle, or organization"
+  url: "https://example.org/source"
+  published_on: null             # YYYY-MM-DD or null if unknown
+  accessed_on: 2026-12-26
+  reliability: D                 # A | B | C | D — D is discovery-only
+  summary: "Our own 1–2 sentence summary of what the source actually says."
+  hashtags: []                   # e.g. [organicnyc, nycfarmersmarket]
+  place_scope:
+    borough: any                 # any | Manhattan | Brooklyn | Queens | Bronx | Staten Island
+    neighborhood: null
+  usable_for: []                 # idea IDs this source informs
+  rights: discovery-only         # discovery-only | quotable-short | licensed | public-domain
+  status: captured               # captured | vetted | stale
+  next_review: 2027-03-26
+  inbox_ref: "sources/inbox/2026-12-26--example.md"

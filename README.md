@@ -22,8 +22,16 @@ our first location and this site while we get ready to open our doors.
 | `assets/favicon.ico`, `assets/favicon-32.png`, `assets/apple-touch-icon.png` | Raster/browser favicons |
 | `assets/fonts/` | Self-hosted Fraunces + Inter (latin subsets, OFL) |
 | `scripts/make_icons.py` | Regenerates raster favicons from the logo geometry |
+| `scripts/audit_content.py` | Validates the content banks (IDs, tiers, cross-refs, freshness) and prints coverage |
 | `.github/workflows/deploy-pages.yml` | GitHub Actions workflow that publishes the site to GitHub Pages |
 | `DESIGN_BRIEF.md` | Brand direction, palette, typography, and copy notes |
+| `INCORPORATION_DOCTRINE.md` | How sources become facts and ideas, and how the banks grow without drifting |
+| `sources/` | Raw dated inbox captures + canonical source registry (`sources.yaml`) |
+| `fact-bank/` | Canonical fact cards (`facts.yaml`), controlled vocabulary and coverage map (`TAGS.md`) |
+| `ideas/` | Canonical idea cards (`ideas.yaml`) — editorial angles tied to facts and places |
+| `starter-pack/` | Launch kit: welcome sequence, issue template, sample issue, voice/safety, placeholder calendar, subject/CTA bank, pre-send checklist |
+| `_templates/` | Copy-paste capture, source, fact, and idea templates |
+| `CHANGES.md` | Append-only log of incorporation batches |
 
 ## Preview locally
 
@@ -38,6 +46,41 @@ To rebuild the raster icons after changing the logo geometry:
 
 ```bash
 python3 scripts/make_icons.py
+```
+
+## Content system (fact bank & starter pack)
+
+The editorial side of NYC Organic Library lives at the repo root, beside the site. It
+is designed to expand every week: capture widely in `sources/inbox/`, publish narrowly
+from vetted facts, and trace every published line back to a source.
+
+```
+issue draft (starter-pack/)
+  -> idea I-####   (ideas/ideas.yaml)
+    -> fact F-#### (fact-bank/facts.yaml)
+      -> source S-#### (sources/sources.yaml)
+```
+
+- **Rules:** read `INCORPORATION_DOCTRINE.md` before adding anything. IDs are
+  permanent and append-only (`S-####`, `F-####`, `I-####`).
+- **Evidence tiers:** A primary/official/peer-reviewed, B reputable secondary/expert
+  consensus, C individual/advocacy (attributed only), D social (discovery only, never
+  fact evidence). TikTok and social leads stay Tier D.
+- **Freshness clocks:** events = event date (re-verify 7 days before send); spots =
+  90 days; markets = season change/max 90 days; labels/how-to = 12 months; nutrition/
+  habits = 24 months; benefit programs = program year/max 12 months. The audit script
+  flags records due for review.
+- **Current state (after batch `2026-12-26-01`):** 57 sources, 45 facts, 37 ideas. The
+  starter pack includes a full sample issue and a placeholder 10-issue calendar
+  (Mon Jan 4–Fri Jan 15, 2027); all dates are placeholders until a launch date and
+  mailing backend are confirmed.
+- **Audit:** run `python3 scripts/audit_content.py --check --as-of 2026-12-26`
+  (requires PyYAML). Use `--as-of 2027-03-01` or `--strict` as time passes.
+
+```bash
+python3 scripts/audit_content.py            # counts + warnings
+python3 scripts/audit_content.py --check    # fail on errors (use before send)
+python3 scripts/audit_content.py --strict   # treat warnings as errors
 ```
 
 ## Notes
@@ -55,9 +98,11 @@ python3 scripts/make_icons.py
 
 ## Roadmap
 
+- [x] Build fact bank, idea bank, source registry, and starter pack
 - [ ] Launch public Coming Soon page
-- [ ] Connect the launch-list form to a mailing-list provider
-- [ ] Publish the first daily tips series
+- [ ] Confirm launch date and connect the launch-list form to a mailing-list provider
+- [ ] Re-verify events (7 days before send) and market pages (send morning)
+- [ ] Publish the first daily tips series (placeholder calendar: Jan 4–15, 2027)
 - [ ] Opening date, hours, and location announcement
 - [ ] Full library site with recipes, habit guides, and tip archive
 

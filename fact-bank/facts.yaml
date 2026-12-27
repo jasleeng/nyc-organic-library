@@ -1,0 +1,824 @@
+# NYC Organic Library — canonical fact bank
+# Append-only. IDs are permanent (F-####); never renumber or reuse.
+# Only vetted / ready / used facts may be stated as fact in a draft.
+# Batch 2026-12-26-01. Controlled vocabulary: fact-bank/TAGS.md.
+
+# ── Produce, food safety & labels ───────────────────────────────────────────────
+
+- id: F-0001
+  claim: "Rinse all fresh produce under running water before preparing or eating it — even if you plan to peel it — and dry it with a clean cloth or paper towel; soap, detergent, and commercial produce wash are not recommended."
+  plain_tip: "Rinse produce under running water, rub gently, scrub firm skins, and dry with a clean towel."
+  type: [produce, how-to]
+  tags: [washing, food-safety, produce-buying]
+  scope:
+    borough: any
+    season: any
+  evidence_tier: A
+  caveats: "Washing reduces but does not eliminate bacteria or pesticide residues. The FDA advises washing produce before peeling or cutting so dirt and bacteria are not transferred from the surface; scrub firm produce such as melons and cucumbers with a clean brush. Pre-washed packaged produce is an exception only if the package says it is ready to eat."
+  source_ids: [S-0001]
+  status: ready
+  verified_on: 2026-12-26
+  review_after: 2027-12-26
+  seen_count: 1
+  used_in: []
+  notes: "Core food-safety fact; supports I-0001 and the sample issue (2027-01-04--rinse-dont-soak)."
+
+- id: F-0002
+  claim: "Annex 3 of the FDA Food Code recommends washing produce under running water and avoiding soaking or submerging it, because soaking can allow microorganisms to be drawn into some fruits and vegetables."
+  plain_tip: "Skip the sink soak: rinse greens and fruit under running water instead of submerging them in a bowl."
+  type: [how-to, produce]
+  tags: [washing, food-safety]
+  scope:
+    borough: any
+    season: any
+  evidence_tier: A
+  caveats: "This is Annex 3 guidance for retail food establishments, not a home-specific regulation; the parallel home habit is a quick rinse under running water. Soaking does not make produce 'cleaner' and is not a substitute for washing under running water."
+  source_ids: [S-0002]
+  status: ready
+  verified_on: 2026-12-26
+  review_after: 2027-12-26
+  seen_count: 1
+  used_in: []
+  notes: "Pairs with F-0001 and F-0003. Resolves the earlier 'bowl-soak greens' idea: do not recommend soaking."
+
+- id: F-0003
+  claim: "A 2026 scoping review of 47 lab studies found that baking soda and vinegar soaks removed more surface pesticide residue on average than plain water (median reductions 50.9% and 54.2% vs. 30.2% for tap-water rinsing), but the authors caution that the high solution concentrations studied may not reflect typical household use."
+  plain_tip: "Rinse under running water first — specialty washes are a lab question, not a kitchen requirement."
+  type: [produce, myth-check]
+  tags: [washing, pesticide-residue, produce-buying]
+  scope:
+    borough: any
+    season: any
+  evidence_tier: A
+  caveats: "All authors are affiliated with the Environmental Working Group, and results come from laboratory studies with varying pesticides, produce, and contact times. The review does not show household washing eliminates pesticide residues, and it does not override FDA food-safety advice against soaking or soap."
+  source_ids: [S-0010]
+  status: ready
+  verified_on: 2026-12-26
+  review_after: 2027-12-26
+  seen_count: 1
+  used_in: []
+  notes: "Use only as a 'keep it simple' caveat in the launch tip; do not turn into a baking-soda soak instruction."
+
+- id: F-0004
+  claim: "USDA organic rules prohibit most synthetic pesticides and restrict production to allowed substances, so 'organic' is a production and certification standard, not a guarantee that produce carries zero pesticide residue."
+  plain_tip: "Choose organic for the farming practices you want to support — and wash it the same way you wash everything else."
+  type: [label, myth-check]
+  tags: [usda-organic, pesticide-residue, organic-label]
+  scope:
+    borough: any
+    season: any
+  evidence_tier: A
+  caveats: "Organic producers may use approved natural substances and some substances on the National List; residues of some pesticides can still be detected on organic produce. Organic certification does not make food-safety washing unnecessary."
+  source_ids: [S-0005]
+  status: ready
+  verified_on: 2026-12-26
+  review_after: 2027-12-26
+  seen_count: 1
+  used_in: []
+  notes: "Counterweight to pesticide fear-mongering; pairs with F-0009 and F-0010 in I-0004."
+
+- id: F-0005
+  claim: "A food labeled 'USDA Organic' must contain at least 95% organically produced ingredients, excluding water and salt, and the remaining ingredients must meet organic rules."
+  plain_tip: "Flip the package: 'USDA Organic' means at least 95% organic ingredients — '100% organic' is the fully organic tier."
+  type: [label]
+  tags: [usda-organic, organic-label, ingredient-list]
+  scope:
+    borough: any
+    season: any
+  evidence_tier: A
+  caveats: "'100% Organic' means 100% organic ingredients (excluding salt and water) and may use the USDA seal. 'Organic' labels mean at least 95% organic content, not necessarily 100%."
+  source_ids: [S-0003, S-0004]
+  status: ready
+  verified_on: 2026-12-26
+  review_after: 2027-12-26
+  seen_count: 1
+  used_in: []
+  notes: "Label decoder; supports I-0002."
+
+- id: F-0006
+  claim: "A product labeled 'made with organic [ingredient or ingredients]' must have at least 70% organically produced ingredients, excluding salt and water, and cannot display the USDA Organic seal."
+  plain_tip: "'Made with organic' means at least 70% organic — and the USDA seal is not allowed on that package."
+  type: [label]
+  tags: [usda-organic, organic-label, ingredient-list]
+  scope:
+    borough: any
+    season: any
+  evidence_tier: A
+  caveats: "These products may not be represented as organic overall; the non-organic portion is subject to detailed rules. '100% organic' and 'organic' are the higher-tier labels."
+  source_ids: [S-0003, S-0004]
+  status: ready
+  verified_on: 2026-12-26
+  review_after: 2027-12-26
+  seen_count: 1
+  used_in: []
+  notes: "Label decoder; supports I-0002."
+
+- id: F-0007
+  claim: "In the voluntary PLU sticker system, a four-digit code identifies conventional produce, while a five-digit code starting with 9 in the 3000/4000 series (such as 94011 for organic bananas) identifies organic produce."
+  plain_tip: "Check the sticker: a five-digit PLU starting with 9 points to organic; four digits is conventional."
+  type: [label, produce]
+  tags: [plu-codes, organic-label, produce-buying]
+  scope:
+    borough: any
+    season: any
+  evidence_tier: A
+  caveats: "PLU codes are not certification and their use is voluntary; organic produce may be sold without a sticker or code. The 83000 and 84000 series are reserved for future conventional codes."
+  source_ids: [S-0006]
+  status: ready
+  verified_on: 2026-12-26
+  review_after: 2027-12-26
+  seen_count: 1
+  used_in: []
+  notes: "Supports I-0003."
+
+- id: F-0008
+  claim: "A five-digit PLU starting with '8' does not mean genetically modified or bioengineered; the prefix was never used and is reserved for future expansion of conventional PLU codes."
+  plain_tip: "If you see a five-digit PLU starting with 8, don't panic — the '8 means GMO' claim is a myth."
+  type: [myth-check, label]
+  tags: [plu-codes, organic-label, ingredient-list]
+  scope:
+    borough: any
+    season: any
+  evidence_tier: B
+  caveats: "PLU coding is separate from GMO/bioengineered food disclosure rules. IFPS reserves the 83000/84000 series for future conventional produce codes."
+  source_ids: [S-0006, S-0007]
+  status: ready
+  verified_on: 2026-12-26
+  review_after: 2027-12-26
+  seen_count: 1
+  used_in: []
+  notes: "Myth-check; supports I-0003."
+
+- id: F-0009
+  claim: "EWG's 2026 Shopper's Guide lists spinach, kale/collards/mustard greens, and strawberries at the top of its Dirty Dozen ranking for pesticide residues, followed by grapes, nectarines, peaches, cherries, and apples."
+  plain_tip: "Eat the greens and wash them under running water — EWG's list is a nudge to rinse, not a reason to skip spinach."
+  type: [produce, myth-check]
+  tags: [dirty-dozen, pesticide-residue, produce-buying]
+  scope:
+    borough: any
+    season: any
+  evidence_tier: C
+  caveats: "EWG is an advocacy organization and its ranking is not a dietary risk assessment; it uses residue-detection metrics rather than health-risk limits. A 2024 peer-reviewed screening assessment found estimated chronic exposure stayed below EPA health-based guidance values. Organic produce can also carry residues. Use the list as a reason to wash all produce, never as a reason to eat fewer fruits and vegetables."
+  source_ids: [S-0008]
+  status: ready
+  verified_on: 2026-12-26
+  review_after: 2027-12-26
+  seen_count: 1
+  used_in: []
+  notes: "Tier C — EWG must be named and attributed in copy, with the risk-assessment counterpoint (F-0010)."
+
+- id: F-0010
+  claim: "A 2024 peer-reviewed screening-level risk assessment estimated that daily dietary exposure to the pesticides tracked on EWG's 2022 Dirty Dozen list was below EPA health-based guidance values for adults and children, and that amounts needed to exceed them far exceed typical intake."
+  plain_tip: "Don't skip the spinach: a 2024 screening assessment found pesticide exposure from these produce items stayed below EPA guidance values."
+  type: [produce, myth-check]
+  tags: [dirty-dozen, pesticide-residue, produce-buying]
+  scope:
+    borough: any
+    season: any
+  evidence_tier: A
+  caveats: "Screening-level assessment covering chronic dietary exposure only; authors call for future research on acute and cumulative exposure and are affiliated with risk-assessment consulting firms. It does not show produce is residue-free; washing is still recommended."
+  source_ids: [S-0009]
+  status: ready
+  verified_on: 2026-12-26
+  review_after: 2027-12-26
+  seen_count: 1
+  used_in: []
+  notes: "Counterpoint to F-0009; keep both in I-0004 so the issue is balanced and cites checkable evidence."
+
+# ── Daily-habit facts ───────────────────────────────────────────────────────────
+
+- id: F-0011
+  claim: "In a 6-week randomized trial of 54 adults, a food-combining diet produced no significantly greater weight loss than a balanced diet with the same calories (about 6.2 vs. 7.5 kg)."
+  plain_tip: "Don't stress about pairing carbs with protein at every meal — eat a balanced plate and let fiber and portions do the work."
+  type: [myth-check, habit]
+  tags: [food-combining, meal-prep, daily-routine]
+  scope:
+    borough: any
+    season: any
+  evidence_tier: A
+  caveats: "Small in-hospital trial of 54 obese adults; it shows no added weight-loss benefit in this setting, not that food combining is proven useless. University of Queensland reviewers note food-combining diets lack scientific support; any benefits are likely from eating fewer calories and more vegetables. Anyone with a digestive condition should ask a clinician before cutting out food groups."
+  source_ids: [S-0011, S-0012]
+  status: ready
+  verified_on: 2026-12-26
+  review_after: 2028-12-26
+  seen_count: 1
+  used_in: []
+  notes: "Label food combining as a traditional practice with limited evidence; no 'detox' framing."
+
+- id: F-0012
+  claim: "Vegetarians do not need to combine specific proteins at each meal if they eat a varied diet and meet their calorie needs; eating a variety of plant proteins over the day supplies the essential amino acids."
+  plain_tip: "Relax about protein pairing at every meal — beans at lunch and grains at dinner both count toward your day."
+  type: [myth-check, habit]
+  tags: [protein, food-combining, daily-routine]
+  scope:
+    borough: any
+    season: any
+  evidence_tier: B
+  caveats: "Applies to varied vegetarian diets with adequate calories. People with higher protein needs (for example during pregnancy, for older adults, or for hard-training athletes) or limited diets may need individualized advice."
+  source_ids: [S-0013]
+  status: ready
+  verified_on: 2026-12-26
+  review_after: 2028-12-26
+  seen_count: 1
+  used_in: []
+  notes: "Tier B university Q&A citing the 2009 ADA vegetarian position paper; keep as consensus advice, not a clinical prescription."
+
+- id: F-0013
+  claim: "For most healthy exercisers, total protein eaten across the day matters more than hitting a narrow post-workout 'anabolic window'; research reviews say protein before or after training can both support muscle adaptation."
+  plain_tip: "Don't panic about protein within 30 minutes of a workout — spread protein across the day and keep the meal after exercise normal."
+  type: [myth-check, habit]
+  tags: [protein, daily-routine]
+  scope:
+    borough: any
+    season: any
+  evidence_tier: A
+  caveats: "The ISSN position stand recommends about 20–40 g of protein per meal for exercising individuals and notes timing may matter more for people who train fasted, train multiple times a day, or have high training loads. This is sports-nutrition guidance, not medical advice."
+  source_ids: [S-0014, S-0015]
+  status: vetted
+  verified_on: 2026-12-26
+  review_after: 2028-12-26
+  seen_count: 1
+  used_in: []
+  notes: "Backlog tip idea I-0009; not in the 14-day launch calendar."
+
+- id: F-0014
+  claim: "The Institute of Medicine set the Adequate Intake for total fiber at 38 grams per day for men and 25 grams per day for women aged 19–50 (30 and 21 grams for adults 51 and older)."
+  plain_tip: "Add one extra handful of greens or beans at lunch — small fiber upgrades stack up."
+  type: [habit]
+  tags: [fiber, daily-routine]
+  scope:
+    borough: any
+    season: any
+  evidence_tier: A
+  caveats: "Adequate Intake is based on 14 grams per 1,000 calories and varies by age, sex, and calorie needs. Increase fiber gradually and drink enough fluids; people with digestive conditions or on fluid-restricted diets should ask a clinician."
+  source_ids: [S-0017]
+  status: ready
+  verified_on: 2026-12-26
+  review_after: 2028-12-26
+  seen_count: 1
+  used_in: []
+  notes: "Supports I-0006; links to the 'extra handful of greens' brand teaser."
+
+- id: F-0015
+  claim: "Most healthy adults can let thirst guide daily water intake; the Institute of Medicine notes most people meet needs through thirst and normal meals, with total water recommendations (including food and beverages) of about 3.7 L/day for men and 2.7 L/day for women."
+  plain_tip: "Keep a glass at your desk and drink when thirsty — no forced gallon jug needed."
+  type: [habit, myth-check]
+  tags: [hydration, daily-routine]
+  scope:
+    borough: any
+    season: any
+  evidence_tier: A
+  caveats: "Needs rise with heat, activity, pregnancy, and illness. People with certain heart or kidney conditions or on medications that affect fluid balance may need to follow a clinician's fluid plan."
+  source_ids: [S-0016]
+  status: ready
+  verified_on: 2026-12-26
+  review_after: 2028-12-26
+  seen_count: 1
+  used_in: []
+  notes: "Supports I-0007; avoids a rigid 'eight glasses' rule."
+
+- id: F-0016
+  claim: "In a randomized crossover study of 41 adults with type 2 diabetes, walking 10 minutes after each main meal lowered post-meal blood glucose more than the same 30 minutes of daily walking done at other times of day."
+  plain_tip: "After lunch, take a 10-minute neighborhood lap before you sit back down."
+  type: [habit]
+  tags: [walking, daily-routine]
+  scope:
+    borough: any
+    season: any
+  evidence_tier: A
+  caveats: "Small crossover study in adults with type 2 diabetes; it measured post-meal glucose, not long-term outcomes or weight loss. The largest effect was after the evening meal. Walking is general wellness advice, not a substitute for prescribed diabetes care; ask a clinician about timing if you take glucose-lowering medication."
+  source_ids: [S-0018]
+  status: ready
+  verified_on: 2026-12-26
+  review_after: 2028-12-26
+  seen_count: 1
+  used_in: []
+  notes: "Supports I-0008; keep claim precise (comparison was 30 min/day either way, not 'extra' walking)."
+
+# ── GrowNYC markets & programs ──────────────────────────────────────────────────
+
+- id: F-0017
+  claim: "Union Square Greenmarket runs year-round on Mondays, Wednesdays, Fridays, and Saturdays from 8 a.m. to 6 p.m. around Union Square in Manhattan, with food-scrap collection on the same days from 8 a.m. to 5 p.m."
+  plain_tip: "Plan a weekday Union Square market run — same farms, more room to browse; it is open Monday, Wednesday, Friday, and Saturday."
+  type: [market, city-life]
+  tags: [greenmarket, farmers-market, market-logistics, winter-market]
+  scope:
+    borough: Manhattan
+    season: any
+  evidence_tier: A
+  caveats: "Per GrowNYC's 2026 holiday notice, the market and food-scrap collection are closed December 25 and January 1. Producer attendance rotates and severe weather can cause early departures."
+  source_ids: [S-0019, S-0030]
+  status: ready
+  verified_on: 2026-12-26
+  review_after: 2027-03-26
+  seen_count: 1
+  used_in: []
+  notes: "Market logistics clock = 90 days. Location: E 17th St between Broadway & Park Ave S plus Union Square W between 17th & 15th Sts."
+
+- id: F-0018
+  claim: "At Union Square Greenmarket, SNAP and EBT shoppers who spend $2 receive a bonus $2 Health Buck, up to $10 per day."
+  plain_tip: "Bring your SNAP/EBT card to the Union Square market tent and turn every $2 into $4 of produce, up to $10 extra a day."
+  type: [market, city-life]
+  tags: [snap-health-bucks, market-logistics, budget, greenmarket]
+  scope:
+    borough: Manhattan
+    season: any
+  evidence_tier: A
+  caveats: "Program details can change by program year; confirm current rules on GrowNYC's EBT/Health Bucks page or at the market information tent before relying on it. The source page states this for Union Square Greenmarket; do not generalize to other markets without checking."
+  source_ids: [S-0019]
+  status: ready
+  verified_on: 2026-12-26
+  review_after: 2027-12-26
+  seen_count: 1
+  used_in: []
+  notes: "Benefit program clock = 12 months / program year. Blended with TikTok affordability lead S-0053 in I-0010."
+
+- id: F-0019
+  claim: "Union Square Greenmarket's Saturday producer list includes certified-organic farms Norwich Meadows Farm, Hudson Valley Organic, Hawthorne Valley Farm, and Lucky Dog Organic."
+  plain_tip: "Check the GrowNYC producer list before you go, then look for certified-organic signs at the stalls."
+  type: [market, city-life]
+  tags: [organic-vendors, greenmarket, farmers-market]
+  scope:
+    borough: Manhattan
+    season: any
+  evidence_tier: A
+  caveats: "Producer schedules rotate week to week and GrowNYC updates the list on market mornings; weekday lineups differ. Confirm on the current producer list before making a trip for a specific farm. Other vendors at the market may be organic but are not listed here."
+  source_ids: [S-0019]
+  status: ready
+  verified_on: 2026-12-26
+  review_after: 2027-03-26
+  seen_count: 1
+  used_in: []
+  notes: "Based on Saturday producer list read on 2026-12-26; do not imply every vendor is organic."
+
+- id: F-0020
+  claim: "Grand Army Plaza Greenmarket in Brooklyn runs year-round on Saturdays from 8 a.m. to 4 p.m. at Prospect Park West and Flatbush Avenue; its listed produce vendor Evolutionary Organics is Certified Naturally Grown, not USDA Organic."
+  plain_tip: "Ask the stall what its certification means — Certified Naturally Grown is a separate peer-review label from USDA Organic."
+  type: [market, city-life, label]
+  tags: [greenmarket, organic-vendors, farmers-market, usda-organic]
+  scope:
+    borough: Brooklyn
+    season: any
+  evidence_tier: A
+  caveats: "Certified Naturally Grown is a separate farmer-led certification with its own standards, not a USDA Organic claim. Vendor attendance varies by week and GrowNYC updates producer lists on market mornings."
+  source_ids: [S-0020]
+  status: ready
+  verified_on: 2026-12-26
+  review_after: 2027-03-26
+  seen_count: 1
+  used_in: []
+  notes: "Label-literacy angle: CNG is not a synonym for USDA Organic. Supports I-0015."
+
+- id: F-0021
+  claim: "Tompkins Square Greenmarket runs year-round on Sundays from 9 a.m. to 4 p.m. at Avenue A and East 7th Street, with compost collection from 9 a.m. to 5 p.m.; its producer list includes certified-organic Norwich Meadows Farm."
+  plain_tip: "Make Sunday a two-stop habit: shop Tompkins Square for greens, then drop off food scraps before heading home."
+  type: [market, city-life]
+  tags: [greenmarket, farmers-market, organic-vendors, compost]
+  scope:
+    borough: Manhattan
+    season: any
+  evidence_tier: A
+  caveats: "Producer lineups rotate; confirm on the current GrowNYC list. Compost collection can be canceled on holiday weekends."
+  source_ids: [S-0021]
+  status: vetted
+  verified_on: 2026-12-26
+  review_after: 2027-03-26
+  seen_count: 1
+  used_in: []
+  notes: "Backlog market guide I-0017."
+
+- id: F-0022
+  claim: "Tucker Square Greenmarket runs year-round on Thursdays and Saturdays from 8 a.m. to 4 p.m. at West 66th Street and Columbus Avenue; its producer list includes Prospect Hill Orchards with some certified-organic fruit."
+  plain_tip: "Ask Prospect Hill Orchards which fruits are certified organic — the GrowNYC list says some, not all, of its fruit qualifies."
+  type: [market, city-life]
+  tags: [greenmarket, organic-vendors, farmers-market]
+  scope:
+    borough: Manhattan
+    season: any
+  evidence_tier: A
+  caveats: "'Some certified organic' means not every item from the farm is organic; ask at the stall which varieties qualify. Holiday alerts can add closures; the official site posted a Dec 24, 2026 closure notice."
+  source_ids: [S-0022]
+  status: ready
+  verified_on: 2026-12-26
+  review_after: 2027-03-26
+  seen_count: 1
+  used_in: []
+  notes: "Anchors TikTok Tucker Square lead S-0050 in GrowNYC facts."
+
+- id: F-0023
+  claim: "McCarren Park Greenmarket runs year-round on Saturdays from 8 a.m. to 3 p.m. at Union Avenue between Driggs Avenue and North 12th Street, with compost collection from 8 a.m. to 1:30 p.m. and certified-organic vendors Garden of Eve and Lucky Dog Organic."
+  plain_tip: "Saturday plan: bring your tote and food scraps to McCarren Park before 1:30 p.m. for compost drop-off."
+  type: [market, city-life]
+  tags: [greenmarket, farmers-market, organic-vendors, compost]
+  scope:
+    borough: Brooklyn
+    season: any
+  evidence_tier: A
+  caveats: "Producer attendance rotates and compost collection is sometimes canceled on holiday weekends; confirm on GrowNYC's market page before hauling scraps."
+  source_ids: [S-0023]
+  status: ready
+  verified_on: 2026-12-26
+  review_after: 2027-03-26
+  seen_count: 1
+  used_in: []
+  notes: "Supports I-0014."
+
+- id: F-0024
+  claim: "Forest Hills Greenmarket runs year-round on Sundays from 8 a.m. to 2 p.m. at Queens Boulevard and 70th Avenue by MacDonald Park, with food-scrap collection from 8 a.m. to 2 p.m. and certified-organic vendor Garden of Eve on its producer list."
+  plain_tip: "In Queens on a Sunday, shop Forest Hills for greens and drop food scraps before 2 p.m."
+  type: [market, city-life]
+  tags: [greenmarket, farmers-market, organic-vendors, compost]
+  scope:
+    borough: Queens
+    season: any
+  evidence_tier: A
+  caveats: "Food-scrap collection can be canceled on holiday weekends (GrowNYC posted a Dec 27, 2026 cancellation). Producer lineups rotate; check the current producer list."
+  source_ids: [S-0024]
+  status: ready
+  verified_on: 2026-12-26
+  review_after: 2027-03-26
+  seen_count: 1
+  used_in: []
+  notes: "Supports I-0016."
+
+- id: F-0025
+  claim: "Jackson Heights Greenmarket runs year-round on Sundays from 8 a.m. to 3 p.m. at 79th Street between 34th Avenue and Northern Boulevard, and lists certified-organic and biodynamic Hawthorne Valley Farm as a vendor."
+  plain_tip: "For a bigger Sunday shop, head to Jackson Heights and visit Hawthorne Valley Farm for organic produce."
+  type: [market, city-life]
+  tags: [greenmarket, farmers-market, organic-vendors]
+  scope:
+    borough: Queens
+    season: any
+  evidence_tier: A
+  caveats: "Producer attendance varies by week; confirm on the current GrowNYC producer list. GrowNYC lists Hawthorne Valley Farm's produce as certified organic and biodynamic."
+  source_ids: [S-0025]
+  status: ready
+  verified_on: 2026-12-26
+  review_after: 2027-03-26
+  seen_count: 1
+  used_in: []
+  notes: "Supports I-0016."
+
+- id: F-0026
+  claim: "Fort Greene Greenmarket runs year-round on Saturdays from 8 a.m. to 3 p.m. at Washington Park between DeKalb and Willoughby Avenues, with compost collection from 8 a.m. to 1:30 p.m. and certified-organic vendor Lucky Dog Organic on its producer list."
+  plain_tip: "Start your Brooklyn Saturday at Fort Greene, drop food scraps by 1:30 p.m., and ask for Lucky Dog Organic's greens."
+  type: [market, city-life]
+  tags: [greenmarket, farmers-market, organic-vendors, compost]
+  scope:
+    borough: Brooklyn
+    season: any
+  evidence_tier: A
+  caveats: "Producer lineups rotate weekly and GrowNYC updates lists on market mornings; food-scrap collection is sometimes canceled (for example Dec 26, 2026)."
+  source_ids: [S-0026]
+  status: ready
+  verified_on: 2026-12-26
+  review_after: 2027-03-26
+  seen_count: 1
+  used_in: []
+  notes: "Supports I-0014."
+
+- id: F-0027
+  claim: "St. George Greenmarket on Staten Island runs year-round on Saturdays from 8 a.m. to 1 p.m. at St. Marks Place and Hyatt Street; it was closed December 26, 2026, and is set to return January 2, 2027."
+  plain_tip: "Set a Saturday reminder for Staten Island's St. George Greenmarket, open 8 a.m. to 1 p.m. — and confirm organic options on site."
+  type: [market, city-life]
+  tags: [greenmarket, farmers-market, market-logistics]
+  scope:
+    borough: Staten Island
+    season: any
+  evidence_tier: A
+  caveats: "GrowNYC's current producer list does not confirm organic certification for St. George vendors; a 2024 SILive guide described Rabbits' Run Farm as certified organic, so verify before promising organic stalls. Halal Pastures' 2025 winter stand is not on the current GrowNYC list."
+  source_ids: [S-0027]
+  status: vetted
+  verified_on: 2026-12-26
+  review_after: 2027-03-26
+  seen_count: 1
+  used_in: []
+  notes: "Staten Island coverage is thin: no spots or events yet. Do not promise organic vendors."
+
+- id: F-0028
+  claim: "Bronx Borough Hall Greenmarket is a seasonal Tuesday market (8 a.m.–4 p.m. at Grand Concourse and East 161st Street) that ran June 2–November 24 in 2026 and is closed for winter, with 2027 dates not yet announced."
+  plain_tip: "Put a spring reminder in your calendar for Bronx Borough Hall Greenmarket; its 2026 season ended November 24 and 2027 dates are not yet posted."
+  type: [market, city-life]
+  tags: [greenmarket, farmers-market, winter-market]
+  scope:
+    borough: Bronx
+    season: winter
+  evidence_tier: A
+  caveats: "2027 opening date and producer lineup were not announced as of December 26, 2026; verify before planning a visit. GrowNYC listed certified-organic vendor Liberty Farms for the 2026 season."
+  source_ids: [S-0028]
+  status: vetted
+  verified_on: 2026-12-26
+  review_after: 2027-03-26
+  seen_count: 1
+  used_in: []
+  notes: "Documents the Bronx winter-season gap; supports spring planning idea I-0020."
+
+- id: F-0029
+  claim: "Abingdon Square Greenmarket runs year-round on Saturdays from 8 a.m. to 2 p.m. at Hudson Street and 8th Avenue, and its producer list includes Norwich Meadows Farm and Prospect Hill Orchards (some certified organic)."
+  plain_tip: "Make Abingdon Square your West Village Saturday stop — small, year-round, and home to Norwich Meadows Farm."
+  type: [market, city-life]
+  tags: [greenmarket, farmers-market, organic-vendors]
+  scope:
+    borough: Manhattan
+    season: any
+  evidence_tier: A
+  caveats: "'Some certified organic' for Prospect Hill Orchards means not all of its fruit qualifies; ask at the stall. Producer attendance rotates; confirm the current list."
+  source_ids: [S-0029]
+  status: vetted
+  verified_on: 2026-12-26
+  review_after: 2027-03-26
+  seen_count: 1
+  used_in: []
+  notes: "Backlog market guide I-0018."
+
+- id: F-0030
+  claim: "GrowNYC runs free food-scrap drop-off at many Greenmarkets during market hours; examples include Union Square (Mon/Wed/Fri/Sat 8 a.m.–5 p.m.), Tompkins Square (Sun 9 a.m.–5 p.m.), Fort Greene and McCarren Park (Sat 8 a.m.–1:30 p.m.), and Forest Hills (Sun 8 a.m.–2 p.m.)."
+  plain_tip: "Freeze food scraps this week, then drop them at a GrowNYC market compost collection on market day."
+  type: [city-life, habit]
+  tags: [compost, market-logistics, daily-routine]
+  scope:
+    borough: any
+    season: any
+  evidence_tier: A
+  caveats: "Drop-off hours differ by market and are sometimes canceled on holiday weekends (for example Forest Hills on Dec 27 and Fort Greene on Dec 26, 2026). Confirm before hauling scraps; this list is not exhaustive."
+  source_ids: [S-0019, S-0021, S-0023, S-0024, S-0026]
+  status: ready
+  verified_on: 2026-12-26
+  review_after: 2027-03-26
+  seen_count: 1
+  used_in: []
+  notes: "Multi-market fact from five GrowNYC pages; supports I-0011 and I-0017."
+
+# ── Events (short clocks) ───────────────────────────────────────────────────────
+
+- id: F-0031
+  claim: "The Lower Eastside Girls Club Planetarium hosts a free Sound Bath with Sara Auster on Friday, January 8, 2027, from 5:30 to 6:30 p.m. at 402 East 8th Street in Manhattan; RSVP is required and no entry after 5:35 p.m."
+  plain_tip: "Make a free sound bath your Friday wind-down: RSVP for January 8 at 5:30 p.m. and arrive before 5:35."
+  type: [city-life, habit]
+  tags: [wellness-event, daily-routine]
+  scope:
+    borough: Manhattan
+    season: winter
+  evidence_tier: A
+  caveats: "Optional donation suggested at $5–15; listing says free with RSVP required. Re-verify event status before traveling."
+  source_ids: [S-0032]
+  status: ready
+  verified_on: 2026-12-26
+  review_after: 2027-01-08
+  seen_count: 1
+  used_in: []
+  notes: "Event clock = event date; re-verify 7 days before send. Supports I-0021."
+
+- id: F-0032
+  claim: "Wave Hill in the Bronx hosts a free Forest Bathing walk on Saturday, January 9, 2027, from noon to 2 p.m.; registration is required, space is limited, and it is adults only."
+  plain_tip: "Register for Wave Hill's free winter Forest Bathing walk on January 9 — two hours, all senses, no experience needed."
+  type: [city-life, habit]
+  tags: [wellness-event, walking]
+  scope:
+    borough: Bronx
+    season: winter
+  evidence_tier: A
+  caveats: "Severe weather cancels. Register online or call 718.549.3200 x251. Grounds admission is free for participants. 'Forest bathing' here is a guided sensory nature walk, not a medical treatment."
+  source_ids: [S-0033]
+  status: ready
+  verified_on: 2026-12-26
+  review_after: 2027-01-09
+  seen_count: 1
+  used_in: []
+  notes: "Event clock. Supports I-0022."
+
+- id: F-0033
+  claim: "Wave Hill hosts free Community Winter Yoga on Sunday, January 10, 2027, from 11:30 a.m. to 12:30 p.m. in Armor Hall; all levels are welcome and no registration is required."
+  plain_tip: "Roll into free Community Winter Yoga at Wave Hill on January 10 at 11:30 a.m. — all levels, no sign-up."
+  type: [city-life, habit]
+  tags: [wellness-event, daily-routine]
+  scope:
+    borough: Bronx
+    season: winter
+  evidence_tier: A
+  caveats: "Check Wave Hill's calendar for weather or schedule changes before traveling; the event is at Armor Hall on the Wave Hill grounds."
+  source_ids: [S-0034]
+  status: ready
+  verified_on: 2026-12-26
+  review_after: 2027-01-10
+  seen_count: 1
+  used_in: []
+  notes: "Event clock. Supports I-0022."
+
+- id: F-0034
+  claim: "NYC Parks hosts a free Birding: Owls walk on Sunday, February 7, 2027, from 11 a.m. to noon at Section 2 Orchard Beach in Pelham Bay Park, Bronx; no registration is required and all skill levels are welcome."
+  plain_tip: "Take a free owl walk at Orchard Beach on February 7 at 11 a.m. — all skill levels, no registration."
+  type: [city-life, habit]
+  tags: [wellness-event, walking]
+  scope:
+    borough: Bronx
+    season: winter
+  evidence_tier: A
+  caveats: "Outdoor event; check NYC Parks for weather updates before traveling."
+  source_ids: [S-0035]
+  status: vetted
+  verified_on: 2026-12-26
+  review_after: 2027-02-07
+  seen_count: 1
+  used_in: []
+  notes: "Backlog February idea I-0023."
+
+- id: F-0035
+  claim: "NYC Parks hosts a free Hibernation Staycation at Crotona Nature Center in Crotona Park, Bronx, on Saturday, February 13, 2027, from 1 to 2 p.m.; no registration is required."
+  plain_tip: "Spend an hour at Crotona Park's nature center on February 13 at 1 p.m. — free, no registration."
+  type: [city-life, habit]
+  tags: [wellness-event]
+  scope:
+    borough: Bronx
+    season: winter
+  evidence_tier: A
+  caveats: "Check NYC Parks for weather or schedule updates before traveling."
+  source_ids: [S-0036]
+  status: vetted
+  verified_on: 2026-12-26
+  review_after: 2027-02-13
+  seen_count: 1
+  used_in: []
+  notes: "Backlog February idea I-0023."
+
+# ── Eating spots (90-day clock) ─────────────────────────────────────────────────
+
+- id: F-0036
+  claim: "Le Botaniste's SoHo location at 127 Grand Street is a counter-service, plant-based restaurant open daily from 11 a.m. to 9 p.m., and its current official menu describes the food as 100% organic."
+  plain_tip: "Try a weekday lunch at Le Botaniste in SoHo — plant-based bowls run about $16, and the menu is labeled organic."
+  type: [city-life]
+  tags: [organic-spot, plant-forward]
+  scope:
+    borough: Manhattan
+    season: any
+  evidence_tier: A
+  caveats: "Le Botaniste is a small multi-location chain, not an independent shop. Earlier coverage cited '99% organic' while the current site says '100% Organic'; menu, hours, and prices change, so confirm before publishing."
+  source_ids: [S-0037]
+  status: ready
+  verified_on: 2026-12-26
+  review_after: 2027-03-26
+  seen_count: 1
+  used_in: []
+  notes: "Spot clock 90 days. Supports I-0024."
+
+- id: F-0037
+  claim: "Springbone's Greenwich Village outpost at 90 West 3rd Street is a counter-service shop whose official 'Our Story' page says its food excludes seed oils, refined sugar, and gluten and uses grass-fed meat and organic vegetables."
+  plain_tip: "Try Springbone near Washington Square for a build-your-own bowl with organic vegetables and grass-fed meat."
+  type: [city-life]
+  tags: [organic-spot, farm-to-table]
+  scope:
+    borough: Manhattan
+    season: any
+  evidence_tier: A
+  caveats: "Springbone is a multi-location local chain; claims come from the company's own page, not third-party certification, and apply to its stated sourcing rather than every ingredient. Bowls were about $14–$19 on the official ordering page (Dec 2026)."
+  source_ids: [S-0038]
+  status: ready
+  verified_on: 2026-12-26
+  review_after: 2027-03-26
+  seen_count: 1
+  used_in: []
+  notes: "Spot clock 90 days. Supports I-0025."
+
+- id: F-0038
+  claim: "Souen in the East Village has served macrobiotic Japanese-style grain, vegetable, noodle, and fish dishes since 1971 and says on its site that it serves natural organic food while excluding meat and dairy."
+  plain_tip: "Stop into Souen on East 6th Street for a macrobiotic plate — call ahead, since listed hours and menus vary by source."
+  type: [city-life]
+  tags: [organic-spot, plant-forward]
+  scope:
+    borough: Manhattan
+    season: any
+  evidence_tier: A
+  caveats: "Organic sourcing is the restaurant's own claim, not third-party certified; third-party menus and hours conflict with the official site, which lists daily 1–9:30 p.m. Macrobiotic eating is a dietary philosophy, not a medical treatment."
+  source_ids: [S-0039]
+  status: ready
+  verified_on: 2026-12-26
+  review_after: 2027-03-26
+  seen_count: 1
+  used_in: []
+  notes: "Spot clock 90 days. Call-ahead caveat is required in copy. Supports I-0026."
+
+- id: F-0039
+  claim: "Lighthouse BK in Williamsburg says its Mediterranean-leaning menu is built on organic produce and farm-to-table sourcing; the menu includes mezze, larger mains, meat, and fish."
+  plain_tip: "Share a few mezze at Lighthouse BK in Williamsburg — an easy way to try its organic-produce cooking."
+  type: [city-life]
+  tags: [organic-spot, farm-to-table]
+  scope:
+    borough: Brooklyn
+    season: any
+  evidence_tier: A
+  caveats: "Organic sourcing is the restaurant's own claim and applies to some menu items, not the whole menu. The restaurant is independent; hours and menu change, so confirm before publishing."
+  source_ids: [S-0040]
+  status: vetted
+  verified_on: 2026-12-26
+  review_after: 2027-03-26
+  seen_count: 1
+  used_in: []
+  notes: "Spot clock 90 days. Backlog spot guide I-0027."
+
+- id: F-0040
+  claim: "Bunna Cafe in Bushwick has served plant-based Ethiopian shared platters of lentils, greens, chickpeas, and injera since 2011."
+  plain_tip: "Gather friends over a shared plant-based platter at Bunna Cafe in Bushwick — lentils, greens, and injera."
+  type: [city-life]
+  tags: [plant-forward]
+  scope:
+    borough: Brooklyn
+    season: any
+  evidence_tier: A
+  caveats: "Organic sourcing is not verified on the official site — describe Bunna as plant-based and vegan-friendly, not organic. Prices seen on delivery platforms (about $19.50 for a combo) may differ in-house."
+  source_ids: [S-0041]
+  status: vetted
+  verified_on: 2026-12-26
+  review_after: 2027-03-26
+  seen_count: 1
+  used_in: []
+  notes: "Do not tag or describe as organic. Backlog spot guide I-0028."
+
+- id: F-0041
+  claim: "Beets and Carrots is a 19-seat, family-owned farm-to-table restaurant in Bay Ridge that names Dutch Meadows Farm as a supplier and offers vegan and vegetarian pastas alongside some meat and fish dishes."
+  plain_tip: "Book the small dining room at Beets and Carrots in Bay Ridge for a farm-to-table dinner with vegan pasta options."
+  type: [city-life]
+  tags: [farm-to-table, plant-forward]
+  scope:
+    borough: Brooklyn
+    season: any
+  evidence_tier: A
+  caveats: "Farm-to-table sourcing is not the same as certified organic, and the menu is not wholly organic or meat-free. Official prices are not posted; third-party menus put pastas around $22–$26 (Dec 2026), so confirm before publishing."
+  source_ids: [S-0042]
+  status: vetted
+  verified_on: 2026-12-26
+  review_after: 2027-03-26
+  seen_count: 1
+  used_in: []
+  notes: "Backlog spot guide I-0029."
+
+- id: F-0042
+  claim: "Tufino Pizzeria Napoletana in Astoria says its wood-fired, naturally leavened Neapolitan pies use 'the finest organic ingredients and cheeses available' and offers vegan and gluten-free options."
+  plain_tip: "Ask Tufino in Astoria which toppings are organic before ordering your wood-fired Margherita."
+  type: [city-life]
+  tags: [organic-spot, farm-to-table]
+  scope:
+    borough: Queens
+    season: any
+  evidence_tier: A
+  caveats: "The organic claim is broad and not itemized; it applies to some ingredients, not the whole menu. A vegan or gluten-free swap was listed at about +$3 on delivery menus (Dec 2026); confirm in-house."
+  source_ids: [S-0043]
+  status: vetted
+  verified_on: 2026-12-26
+  review_after: 2027-03-26
+  seen_count: 1
+  used_in: []
+  notes: "Backlog spot guide I-0030."
+
+- id: F-0043
+  claim: "Moss Café is a kosher dairy café in Riverdale whose official page and press describe small-farm, organic, seasonal sourcing; it closes for Shabbat and Jewish holidays."
+  plain_tip: "Try Moss Café in Riverdale for a kosher dairy, farm-to-table breakfast — call ahead, since listed hours vary."
+  type: [city-life]
+  tags: [organic-spot, farm-to-table]
+  scope:
+    borough: Bronx
+    season: any
+  evidence_tier: A
+  caveats: "Organic sourcing is operator-stated and not itemized or third-party certified. Official and third-party hours conflict; confirm by phone before visiting. Kosher dairy means meat is not served."
+  source_ids: [S-0044]
+  status: vetted
+  verified_on: 2026-12-26
+  review_after: 2027-03-26
+  seen_count: 1
+  used_in: []
+  notes: "Backlog spot guide I-0031."
+
+- id: F-0044
+  claim: "Mae Mae Café + Plant Shop in Mott Haven is a mostly plant-based café from hospitality group Great Performances whose produce comes partly from the group's 60-acre organic farm in Kinderhook, New York."
+  plain_tip: "Ask at Mae Mae in Mott Haven which dishes use produce from Great Performances' Kinderhook organic farm."
+  type: [city-life]
+  tags: [organic-spot, plant-forward]
+  scope:
+    borough: Bronx
+    season: any
+  evidence_tier: A
+  caveats: "Group-owned, not independent; menu includes some meat, so it is not purely plant-based or all-organic. Official hours (Mon–Fri 10 a.m.–5 p.m., weekends closed) conflict with third-party listings — call ahead."
+  source_ids: [S-0045]
+  status: vetted
+  verified_on: 2026-12-26
+  review_after: 2027-03-26
+  seen_count: 1
+  used_in: []
+  notes: "Backlog spot guide I-0032."
+
+- id: F-0045
+  claim: "abcV in Flatiron is a full-service, plant-forward restaurant from the Jean-Georges group whose official site describes sustainable and organic sourcing; it is vegetarian-friendly but not strictly vegan or all-organic."
+  plain_tip: "Book abcV in Flatiron for a vegetable-forward dinner out, and ask which dishes use organic ingredients."
+  type: [city-life]
+  tags: [organic-spot, plant-forward]
+  scope:
+    borough: Manhattan
+    season: any
+  evidence_tier: A
+  caveats: "Owned by the Jean-Georges group, not an independent restaurant. Organic and sustainable sourcing is partial and not itemized; do not describe the restaurant as certified organic. Dinner dishes were $17–$36 and breakfast $7–$27 on official menus (Dec 2026)."
+  source_ids: [S-0046]
+  status: vetted
+  verified_on: 2026-12-26
+  review_after: 2027-03-26
+  seen_count: 1
+  used_in: []
+  notes: "Backlog spot guide I-0033."

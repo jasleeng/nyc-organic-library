@@ -1,0 +1,19 @@
+# Append to fact-bank/facts.yaml. IDs are permanent; never renumber or reuse.
+# Controlled values live in fact-bank/TAGS.md.
+- id: F-0000
+  claim: "One-sentence, defensible claim in plain English."
+  plain_tip: "How a reader uses it today — one practical action, 30 words or fewer."
+  type: [how-to]                 # produce | label | market | habit | how-to | myth-check | city-life
+  tags: [tag-one]
+  scope:
+    borough: any                 # any | Manhattan | Brooklyn | Queens | Bronx | Staten Island
+    season: any                  # any | spring | summer | fall | winter
+  evidence_tier: A               # A | B | C (D never publishes as a fact)
+  caveats: "What the claim does not mean; required for tier C and contested topics."
+  source_ids: [S-0000]           # at least one vetted entry in sources/sources.yaml
+  status: candidate              # candidate | vetted | ready | used | retired
+  verified_on: 2026-12-26
+  review_after: 2027-12-26
+  seen_count: 1
+  used_in: []                    # issue IDs, e.g. [2027-01-05--market-basket]
+  notes: ""

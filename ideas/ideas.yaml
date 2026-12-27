@@ -1,0 +1,751 @@
+# NYC Organic Library — canonical idea bank
+# Append-only. IDs are permanent (I-####); never renumber or reuse.
+# An idea is an editorial angle, not a factual claim. Only ready / scheduled / sent
+# ideas may enter a draft, and each must resolve to at least one vetted+ fact and source.
+# Batch 2026-12-26-01. Placeholder calendar dates: starter-pack/04-launch-calendar-14d.md.
+
+# ── Tip-led ideas (daily-tip, how-to, myth-check) ───────────────────────────────
+
+- id: I-0001
+  title: "Rinse, don't soak"
+  angle: "The 30-second way to wash greens and fruit: cool running water, gentle friction, a clean towel — and no sink soak or soap. A practical launch-week reset that feels doable before coffee."
+  format: daily-tip
+  reader_doable_in: "30 seconds"
+  fact_ids: [F-0001, F-0002, F-0003]
+  source_ids: [S-0001, S-0002, S-0010]
+  place:
+    name: "Any kitchen"
+    borough: any
+    neighborhood: null
+  timing:
+    season: any
+    window: "Evergreen; placeholder launch issue Mon Jan 4, 2027"
+  status: ready
+  priority: 1
+  cta: "Hit reply and tell us: which green is sitting in your fridge right now?"
+  updated: 2026-12-26
+  notes: "Launch issue tip (2027-01-04--rinse-dont-soak). Steps: rinse under running water, rub/scrub, dry with a clean towel. Mention the FDA 'no soap/detergent/wash' rule and do not promise it removes all pesticides. F-0003 is optional background only."
+
+- id: I-0002
+  title: "Flip the package: what 'organic' really means"
+  angle: "Three organic labels, three different promises. Teach readers to check whether a product is '100% organic,' 'organic' (at least 95%), or 'made with organic' (at least 70%, no USDA seal)."
+  format: how-to
+  reader_doable_in: "1 minute at the shelf"
+  fact_ids: [F-0005, F-0006]
+  source_ids: [S-0003, S-0004]
+  place:
+    name: "Any grocery aisle"
+    borough: any
+    neighborhood: null
+  timing:
+    season: any
+    window: "Evergreen; placeholder Tue Jan 5, 2027"
+  status: ready
+  priority: 1
+  cta: "Reply with one label you want decoded — we'll take it to the fact bank."
+  updated: 2026-12-26
+  notes: "Issue 2027-01-05--label-decoder. Pair with event I-0021. Keep copy plain: 95% organic, 70% for 'made with organic,' no seal at 70%."
+
+- id: I-0003
+  title: "The produce sticker doesn't say what you think"
+  angle: "A PLU sticker is a price code, not a purity badge. Decode the 9-prefix organic code, the 4-digit conventional code, and retire the '8 means GMO' myth."
+  format: myth-check
+  reader_doable_in: "1 minute at the produce bin"
+  fact_ids: [F-0007, F-0008]
+  source_ids: [S-0006, S-0007]
+  place:
+    name: "Any produce aisle or market stall"
+    borough: any
+    neighborhood: null
+  timing:
+    season: any
+    window: "Evergreen; placeholder Thu Jan 7, 2027"
+  status: ready
+  priority: 1
+  cta: "Reply with the strangest produce-label advice you've ever heard."
+  updated: 2026-12-26
+  notes: "Issue 2027-01-07--plu-sticker. Pair with market I-0015 (Grand Army Plaza). Stress that PLU codes are voluntary and not certification."
+
+- id: I-0004
+  title: "Eat the spinach. Wash the spinach."
+  angle: "What the Dirty Dozen can and cannot tell you. Attribute EWG's 2026 list, add the peer-reviewed risk-assessment counterpoint, and land on the only behavior that matters: eat more vegetables and wash all of them."
+  format: myth-check
+  reader_doable_in: "3 minutes to read"
+  fact_ids: [F-0009, F-0010, F-0004]
+  source_ids: [S-0008, S-0009, S-0005]
+  place:
+    name: "Any kitchen"
+    borough: any
+    neighborhood: null
+  timing:
+    season: any
+    window: "Evergreen; placeholder Wed Jan 13, 2027"
+  status: ready
+  priority: 1
+  cta: "Reply with your favorite way to cook greens."
+  updated: 2026-12-26
+  notes: "Issue 2027-01-13--eat-the-spinach. Required: name EWG as an advocacy group (Tier C); mention the 2024 screening risk assessment per F-0010; say organic is a production standard, not pesticide-free (F-0004); never imply greens are unsafe to eat. Pair with spot I-0025."
+
+- id: I-0005
+  title: "Carbs and protein together won't sabotage digestion"
+  angle: "A calm myth-check of strict food combining: the weight-loss claim fails in controlled trials, and vegetarians do not need to pair complementary proteins at every meal. A balanced plate is enough."
+  format: myth-check
+  reader_doable_in: "3 minutes to read"
+  fact_ids: [F-0011, F-0012]
+  source_ids: [S-0011, S-0012, S-0013]
+  place:
+    name: "Any kitchen table"
+    borough: any
+    neighborhood: null
+  timing:
+    season: any
+    window: "Evergreen; placeholder Tue Jan 12, 2027"
+  status: ready
+  priority: 1
+  cta: "Ask us one food rule you'd like us to fact-check."
+  updated: 2026-12-26
+  notes: "Issue 2027-01-12--food-combining. Frame food combining as a traditional practice with limited evidence, not a settled rule or a scam. Pair with spot I-0026 (Souen's macrobiotic history), keeping macrobiotic as culture, not medical advice."
+
+- id: I-0006
+  title: "One extra handful of fiber"
+  angle: "Skip the fiber overhaul. One extra handful of greens or beans at lunch is a small, repeatable step toward the roughly 25–38 grams of daily fiber most adults need."
+  format: daily-tip
+  reader_doable_in: "1 minute at lunch"
+  fact_ids: [F-0014]
+  source_ids: [S-0017]
+  place:
+    name: "Any lunch"
+    borough: any
+    neighborhood: null
+  timing:
+    season: any
+    window: "Evergreen; placeholder Fri Jan 8, 2027"
+  status: ready
+  priority: 1
+  cta: "Reply with one fiber-rich food you actually like."
+  updated: 2026-12-26
+  notes: "Issue 2027-01-08--fiber-handful. Ties to the site teaser 'Add one extra handful of greens to lunch.' Mention gradual increases and fluids."
+
+- id: I-0007
+  title: "Thirst is the guide (not eight glasses)"
+  angle: "Release the eight-glasses guilt. Most healthy adults can let thirst lead, with water and normal meals covering the daily need — no forced gallon jug required."
+  format: daily-tip
+  reader_doable_in: "1 minute"
+  fact_ids: [F-0015]
+  source_ids: [S-0016]
+  place:
+    name: "Any desk or kitchen"
+    borough: any
+    neighborhood: null
+  timing:
+    season: any
+    window: "Evergreen; placeholder Mon Jan 11, 2027"
+  status: ready
+  priority: 1
+  cta: "Reply with your desk-water strategy."
+  updated: 2026-12-26
+  notes: "Issue 2027-01-11--thirst-guide. Ties to the site teaser 'Keep a glass of water at your desk.' Add the clinician caveat for fluid-restricted conditions."
+
+- id: I-0008
+  title: "The 10-minute after-meal walk"
+  angle: "A short walk after lunch or dinner is an easy habit with a measurable payoff: in adults with type 2 diabetes, 10 minutes after each main meal lowered post-meal glucose more than walking at other times. Frame it as one small daily habit, not a treatment."
+  format: daily-tip
+  reader_doable_in: "10 minutes"
+  fact_ids: [F-0016]
+  source_ids: [S-0018]
+  place:
+    name: "Any block or park"
+    borough: any
+    neighborhood: null
+  timing:
+    season: any
+    window: "Evergreen; placeholder Wed Jan 6, 2027"
+  status: ready
+  priority: 1
+  cta: "Reply and tell us which meal you'd walk after."
+  updated: 2026-12-26
+  notes: "Issue 2027-01-06--ten-minute-walk. Pair with weekend event idea I-0022. Evidence is from 41 adults with type 2 diabetes in a crossover study; keep caveats."
+
+- id: I-0009
+  title: "Skip the protein panic window"
+  angle: "Your muscles are not a timer. For most healthy exercisers, protein spread across the day matters more than eating it within minutes of finishing a workout."
+  format: myth-check
+  reader_doable_in: "2 minutes to read"
+  fact_ids: [F-0013]
+  source_ids: [S-0014, S-0015]
+  place:
+    name: "Any gym bag or kitchen"
+    borough: any
+    neighborhood: null
+  timing:
+    season: any
+    window: "Evergreen; backlog"
+  status: ready
+  priority: 2
+  cta: "Reply with your post-workout go-to."
+  updated: 2026-12-26
+  notes: "Backlog tip idea; F-0013 is vetted. Note fasted training / multiple daily sessions / high training loads may change timing."
+
+- id: I-0010
+  title: "Market budget, doubled: SNAP Health Bucks at Union Square"
+  angle: "Turn $2 into $4 for produce. A short how-to on using SNAP/EBT at Union Square Greenmarket for up to $10 in bonus Health Bucks a day — turning a TikTok affordability trend into verified, practical steps."
+  format: how-to
+  reader_doable_in: "5 minutes at the market tent"
+  fact_ids: [F-0018, F-0017]
+  source_ids: [S-0019, S-0053]
+  place:
+    name: "Union Square Greenmarket"
+    borough: Manhattan
+    neighborhood: "Union Square"
+  timing:
+    season: any
+    window: "Union Square market days; placeholder Thu Jan 14, 2027"
+  status: ready
+  priority: 1
+  cta: "Reply if you want a one-page market-budget checklist."
+  updated: 2026-12-26
+  notes: "Issue 2027-01-14--market-budget-doubled. Blends TikTok affordability lead S-0053 (Tier D, discovery only) with GrowNYC facts F-0017/F-0018. Scoped to Union Square; verify the program year before sending."
+
+- id: I-0011
+  title: "Freeze it, drop it: a 10-minute compost habit"
+  angle: "Your food scraps are a Saturday errand waiting to happen. Keep a container in the freezer, then drop scraps at a GrowNYC market collection — free, with different hours at each market."
+  format: how-to
+  reader_doable_in: "10 minutes on market day"
+  fact_ids: [F-0030]
+  source_ids: [S-0019, S-0021, S-0023, S-0024, S-0026]
+  place:
+    name: "Any GrowNYC market with food-scrap collection"
+    borough: any
+    neighborhood: null
+  timing:
+    season: winter
+    window: "Placeholder Fri Jan 15, 2027; year-round with holiday pauses"
+  status: ready
+  priority: 1
+  cta: "Reply with your nearest GrowNYC market and we'll check the compost hours."
+  updated: 2026-12-26
+  notes: "Issue 2027-01-15--compost-habit. Pair with market I-0016. Mention holiday-week cancellations; do not overpromise all-market availability."
+
+- id: I-0012
+  title: "Union Square on a weekday: the calmer market loop"
+  angle: "Union Square is not just a Saturday scene. It runs four days a week, year-round, with food-scrap drop-off, SNAP doubling, and certified-organic farms like Norwich Meadows and Hawthorne Valley on the producer list."
+  format: market-guide
+  reader_doable_in: "A lunch-hour loop"
+  fact_ids: [F-0017, F-0019, F-0018]
+  source_ids: [S-0019, S-0030, S-0051]
+  place:
+    name: "Union Square Greenmarket"
+    borough: Manhattan
+    neighborhood: "Union Square"
+  timing:
+    season: winter
+    window: "Mon/Wed/Fri/Sat 8 a.m.–6 p.m.; placeholder Thu Jan 14, 2027"
+  status: ready
+  priority: 1
+  cta: "Reply with the day you'd go and tell us what's in season near you."
+  updated: 2026-12-26
+  notes: "Issue 2027-01-14--market-budget-doubled as the 'One NYC thing.' S-0051 is the TikTok weekday-shopping lead; hours/vendors come from GrowNYC. Saturday vendor list cited with the caveat that weekday lineups differ. Closed Dec 25 and Jan 1."
+
+- id: I-0013
+  title: "Tucker Square: a low-key Thursday or Saturday morning"
+  angle: "A calmer Upper West Side market stop near Lincoln Center, open year-round Thursdays and Saturdays — with Prospect Hill Orchards' some-but-not-all organic fruit as a lesson in asking at the stall."
+  format: market-guide
+  reader_doable_in: "A morning browse"
+  fact_ids: [F-0022]
+  source_ids: [S-0022, S-0050]
+  place:
+    name: "Tucker Square Greenmarket"
+    borough: Manhattan
+    neighborhood: "Upper West Side / Lincoln Center"
+  timing:
+    season: winter
+    window: "Thu & Sat 8 a.m.–4 p.m.; placeholder Mon Jan 4, 2027"
+  status: ready
+  priority: 1
+  cta: "Reply if you go — tell us which stall you'd start with."
+  updated: 2026-12-26
+  notes: "Launch-week 'One NYC thing' (2027-01-04--rinse-dont-soak), previewing Thursday Jan 7. S-0050 is the TikTok lead (listing card said Saturday; GrowNYC confirms Thursday AND Saturday). Say 'some certified organic,' not 'all organic.'"
+
+- id: I-0014
+  title: "Two Brooklyn Saturdays: Fort Greene + McCarren Park"
+  angle: "Two year-round Saturday markets, each with certified-organic vendors and food-scrap drop-off before 1:30 p.m. Pick one or make a morning of it — these are two separate stops, not one walking loop."
+  format: market-guide
+  reader_doable_in: "A Saturday morning"
+  fact_ids: [F-0026, F-0023]
+  source_ids: [S-0026, S-0023, S-0052]
+  place:
+    name: "Fort Greene Greenmarket and McCarren Park Greenmarket"
+    borough: Brooklyn
+    neighborhood: "Fort Greene / Williamsburg"
+  timing:
+    season: winter
+    window: "Saturdays 8 a.m.–3 p.m.; placeholder Fri Jan 8, 2027"
+  status: ready
+  priority: 1
+  cta: "Reply with your Saturday market order."
+  updated: 2026-12-26
+  notes: "Issue 2027-01-08--fiber-handful 'One NYC thing.' TikTok S-0052 mentions three markets within walking distance of Fort Greene Park; we verified two GrowNYC markets (Fort Greene and McCarren Park) and do NOT claim they are walkable from each other. Good correction example for Rule 11."
+
+- id: I-0015
+  title: "Grand Army Plaza: read the label at the stall"
+  angle: "At Brooklyn's Grand Army Plaza market, the produce vendor on the GrowNYC list is Certified Naturally Grown, not USDA Organic. A stall-side lesson in asking what a label actually means."
+  format: market-guide
+  reader_doable_in: "A Saturday morning"
+  fact_ids: [F-0020]
+  source_ids: [S-0020]
+  place:
+    name: "Grand Army Plaza Greenmarket"
+    borough: Brooklyn
+    neighborhood: "Grand Army Plaza / Prospect Heights"
+  timing:
+    season: winter
+    window: "Saturdays 8 a.m.–4 p.m.; placeholder Thu Jan 7, 2027"
+  status: ready
+  priority: 1
+  cta: "Ask a stall what certification they hold — then reply and tell us what you learned."
+  updated: 2026-12-26
+  notes: "Issue 2027-01-07--plu-sticker 'One NYC thing.' Check the current producer list on market morning; vendors rotate. Do not say CNG is inferior — just different."
+
+- id: I-0016
+  title: "Queens on Sunday: Forest Hills or Jackson Heights"
+  angle: "Two year-round Sunday markets in Queens, each with a certified-organic vendor on the GrowNYC list: Garden of Eve at Forest Hills (plus compost drop-off) and Hawthorne Valley Farm at Jackson Heights."
+  format: market-guide
+  reader_doable_in: "A Sunday morning"
+  fact_ids: [F-0024, F-0025]
+  source_ids: [S-0024, S-0025]
+  place:
+    name: "Forest Hills Greenmarket or Jackson Heights Greenmarket"
+    borough: Queens
+    neighborhood: "Forest Hills / Jackson Heights"
+  timing:
+    season: winter
+    window: "Sundays 8 a.m.–2 p.m. or 8 a.m.–3 p.m.; placeholder Fri Jan 15, 2027"
+  status: ready
+  priority: 1
+  cta: "Reply with your borough and we'll map your Sunday market next."
+  updated: 2026-12-26
+  notes: "Issue 2027-01-15--compost-habit 'One NYC thing.' Forest Hills compost runs 8–2; Jackson Heights has no compost listed in our captured source. Check producer lists on the day."
+
+- id: I-0017
+  title: "Tompkins Square: Sunday greens + compost"
+  angle: "An East Village Sunday ritual: shop Tompkins Square for Norwich Meadows greens, then drop food scraps before 5 p.m."
+  format: market-guide
+  reader_doable_in: "A Sunday morning"
+  fact_ids: [F-0021, F-0030]
+  source_ids: [S-0021, S-0019, S-0023, S-0024, S-0026]
+  place:
+    name: "Tompkins Square Greenmarket"
+    borough: Manhattan
+    neighborhood: "East Village"
+  timing:
+    season: winter
+    window: "Sundays 9 a.m.–4 p.m.; backlog"
+  status: ready
+  priority: 2
+  cta: "Reply with your favorite Sunday market routine."
+  updated: 2026-12-26
+  notes: "Backlog market guide; F-0021 is vetted. Confirm current producer list and compost hours."
+
+- id: I-0018
+  title: "Abingdon Square: a West Village Saturday"
+  angle: "A small year-round Saturday market in the West Village with Norwich Meadows Farm and Prospect Hill Orchards (some organic) on the producer list."
+  format: market-guide
+  reader_doable_in: "A Saturday morning"
+  fact_ids: [F-0029]
+  source_ids: [S-0029]
+  place:
+    name: "Abingdon Square Greenmarket"
+    borough: Manhattan
+    neighborhood: "West Village"
+  timing:
+    season: winter
+    window: "Saturdays 8 a.m.–2 p.m.; backlog"
+  status: ready
+  priority: 2
+  cta: "Reply if you'd rather shop small on Saturday."
+  updated: 2026-12-26
+  notes: "Backlog market guide; F-0029 is vetted. 'Some certified organic' nuance for Prospect Hill."
+
+- id: I-0019
+  title: "Staten Island Saturday: St. George Greenmarket"
+  angle: "Staten Island's year-round Saturday market at St. Marks Place and Hyatt Street, 8 a.m.–1 p.m. — a neighborhood anchor, with organic vendor certifications still to be confirmed on site."
+  format: market-guide
+  reader_doable_in: "A Saturday morning"
+  fact_ids: [F-0027]
+  source_ids: [S-0027]
+  place:
+    name: "St. George Greenmarket"
+    borough: Staten Island
+    neighborhood: "St. George"
+  timing:
+    season: winter
+    window: "Saturdays 8 a.m.–1 p.m.; backlog"
+  status: ready
+  priority: 2
+  cta: "Staten Islanders: reply and tell us your favorite island food stop."
+  updated: 2026-12-26
+  notes: "Backlog market guide; F-0027 is vetted. Do not promise organic stalls; 2024 SILive coverage described Rabbits' Run Farm as certified organic but GrowNYC's current list does not. Next sourcing: SI spots + events."
+
+- id: I-0020
+  title: "Bronx Borough Hall: mark the spring reopening"
+  angle: "The Bronx's seasonal Tuesday Greenmarket closed for winter after November 24. A forward-looking guide: what was there in 2026, what to check when 2027 dates land, and why the borough needs year-round options."
+  format: market-guide
+  reader_doable_in: "1 minute to save the date"
+  fact_ids: [F-0028]
+  source_ids: [S-0028]
+  place:
+    name: "Bronx Borough Hall Greenmarket"
+    borough: Bronx
+    neighborhood: "Concourse"
+  timing:
+    season: spring
+    window: "Seasonal; 2026 season Jun 2–Nov 24; 2027 dates TBA"
+  status: developing
+  priority: 2
+  cta: "Reply if you want a note when the 2027 Bronx market dates land."
+  updated: 2026-12-26
+  notes: "F-0028 is vetted but the 2027 season is unannounced; advance once dates post. Pair with sourcing a year-round Bronx market with verified organic vendors."
+
+- id: I-0021
+  title: "Free Friday reset: Sound Bath at the LES Girls Club Planetarium"
+  angle: "A free, hour-long sound bath under a planetarium dome on the Lower East Side — RSVP required, arrive before 5:35 p.m., optional donation. A gentle, no-cost way to close out the week."
+  format: event-roundup
+  reader_doable_in: "RSVP now; 1 hour Friday evening"
+  fact_ids: [F-0031]
+  source_ids: [S-0032]
+  place:
+    name: "Lower Eastside Girls Club Planetarium"
+    borough: Manhattan
+    neighborhood: "Lower East Side / East Village"
+  timing:
+    season: winter
+    window: "Fri Jan 8, 2027, 5:30–6:30 p.m.; placeholder Tue Jan 5, 2027"
+  status: ready
+  priority: 1
+  cta: "RSVP and tell us how you wind down after a loud week."
+  updated: 2026-12-26
+  notes: "Issue 2027-01-05--label-decoder 'One NYC thing.' Re-verify the Eventbrite listing 7 days before send (Rule 8). Don't claim health benefits beyond a quiet, restorative hour."
+
+- id: I-0022
+  title: "A free Bronx weekend: Forest Bathing + Winter Yoga at Wave Hill"
+  angle: "Two free resets at Wave Hill in Riverdale: a guided, adults-only Forest Bathing walk on Saturday (registration required) and all-levels Community Winter Yoga on Sunday (just show up)."
+  format: event-roundup
+  reader_doable_in: "2 hours Saturday or 1 hour Sunday"
+  fact_ids: [F-0032, F-0033]
+  source_ids: [S-0033, S-0034]
+  place:
+    name: "Wave Hill"
+    borough: Bronx
+    neighborhood: "Riverdale"
+  timing:
+    season: winter
+    window: "Sat Jan 9, 2027, noon–2 p.m. (register); Sun Jan 10, 2027, 11:30 a.m.–12:30 p.m. (drop in); placeholder Wed Jan 6, 2027"
+  status: ready
+  priority: 1
+  cta: "Register for forest bathing or just show up for yoga — then tell us which you chose."
+  updated: 2026-12-26
+  notes: "Issue 2027-01-06--ten-minute-walk 'One NYC thing.' Registration for Forest Bathing: wavehill.org or 718.549.3200 x251; adults only; severe weather cancels. Yoga needs no registration. Re-verify both on Wed Jan 6 or earlier."
+
+- id: I-0023
+  title: "February in the Bronx: owls and hibernation"
+  angle: "Two free, no-registration nature hours: an owl walk at Orchard Beach on February 7 and a Hibernation Staycation at Crotona Park on February 13."
+  format: event-roundup
+  reader_doable_in: "1 hour on a winter weekend"
+  fact_ids: [F-0034, F-0035]
+  source_ids: [S-0035, S-0036]
+  place:
+    name: "Pelham Bay Park and Crotona Park"
+    borough: Bronx
+    neighborhood: "Pelham Bay / Crotona"
+  timing:
+    season: winter
+    window: "Sun Feb 7, 2027, 11 a.m.–noon; Sat Feb 13, 2027, 1–2 p.m.; backlog"
+  status: ready
+  priority: 2
+  cta: "Reply if you want a February nature list for your borough."
+  updated: 2026-12-26
+  notes: "Backlog event roundup; re-verify 7 days before any send. Good February gap-filler after the Jan 15 issue."
+
+# ── Eating-spot ideas (spot-guide) ──────────────────────────────────────────────
+
+- id: I-0024
+  title: "SoHo lunch: Le Botaniste's organic claim"
+  angle: "A counter-service, plant-based bowl in SoHo where the current menu says 100% organic. What that claim means — and what it doesn't — at a small multi-location chain."
+  format: spot-guide
+  reader_doable_in: "A lunch break"
+  fact_ids: [F-0036]
+  source_ids: [S-0037]
+  place:
+    name: "Le Botaniste SoHo"
+    borough: Manhattan
+    neighborhood: "SoHo"
+  timing:
+    season: any
+    window: "Open daily 11 a.m.–9 p.m.; placeholder Mon Jan 11, 2027"
+  status: ready
+  priority: 1
+  cta: "Reply if you go — tell us what you ordered."
+  updated: 2026-12-26
+  notes: "Issue 2027-01-11--thirst-guide 'One NYC thing.' Address 127 Grand St; bowls about $16. Mention the earlier '99% organic' coverage vs current '100% Organic' site wording; it's a small chain, not independent. Re-verify menu/hours on send day."
+
+- id: I-0025
+  title: "Springbone: bowls built on what's left out"
+  angle: "A Greenwich Village counter-service spot that says it skips seed oils, refined sugar, and gluten and uses grass-fed meat and organic vegetables. A useful look at what a local chain promises — and how it says it."
+  format: spot-guide
+  reader_doable_in: "A lunch or early dinner"
+  fact_ids: [F-0037]
+  source_ids: [S-0038]
+  place:
+    name: "Springbone Greenwich Village"
+    borough: Manhattan
+    neighborhood: "Greenwich Village"
+  timing:
+    season: any
+    window: "Open daily; hours vary; placeholder Wed Jan 13, 2027"
+  status: ready
+  priority: 1
+  cta: "Reply with the topping you'd add to your bowl."
+  updated: 2026-12-26
+  notes: "Issue 2027-01-13--eat-the-spinach 'One NYC thing.' Operator claims, not third-party certification; bowls about $14–$19 on official ordering page (Dec 2026); 90 W 3rd St. Avoid 'clean' or 'clean-label' as our own descriptor — list the specific exclusions the company states instead."
+
+- id: I-0026
+  title: "Souen: macrobiotic East Village, since 1971"
+  angle: "A 55-year-old East Village restaurant serving Japanese-style macrobiotic plates of grains, vegetables, noodles, and fish. A living piece of food history — order a plate, not a philosophy."
+  format: spot-guide
+  reader_doable_in: "A dinner out"
+  fact_ids: [F-0038]
+  source_ids: [S-0039]
+  place:
+    name: "Souen"
+    borough: Manhattan
+    neighborhood: "East Village"
+  timing:
+    season: any
+    window: "Daily 1–9:30 p.m. per official site; placeholder Tue Jan 12, 2027"
+  status: ready
+  priority: 1
+  cta: "Reply if you've eaten at Souen — what should we order?"
+  updated: 2026-12-26
+  notes: "Issue 2027-01-12--food-combining 'One NYC thing.' 326 E 6th St. Official site says natural organic food (operator claim); no meat/dairy, fish served; hours and prices conflict across third-party sites — keep the 'call ahead' caveat. Macrobiotic = dietary tradition, not treatment."
+
+- id: I-0027
+  title: "Lighthouse BK: organic-leaning mezze in Williamsburg"
+  angle: "An independent Williamsburg neighborhood spot where organic produce is table stakes, not a badge — with $7 mezze beside larger plates and a steak."
+  format: spot-guide
+  reader_doable_in: "An evening out"
+  fact_ids: [F-0039]
+  source_ids: [S-0040]
+  place:
+    name: "Lighthouse BK"
+    borough: Brooklyn
+    neighborhood: "Williamsburg"
+  timing:
+    season: any
+    window: "Mon–Thu 5–10 p.m.; Fri 5–11 p.m.; Sat 12–11 p.m.; Sun 12–10 p.m.; backlog"
+  status: ready
+  priority: 2
+  cta: "Reply with your favorite mezze order."
+  updated: 2026-12-26
+  notes: "Backlog spot guide; F-0039 is vetted. 145 Borinquen Pl. Organic sourcing is operator-stated and partial; prices on official menu: mezze $7, mains $17–$25, steak $53 (Dec 2026)."
+
+- id: I-0028
+  title: "Bunna Cafe: plant-based platters to share in Bushwick"
+  angle: "A Bushwick gathering place since 2011 where the centerpiece is a shared Ethiopian platter of lentils, greens, chickpeas, stews, and injera — entirely plant-based."
+  format: spot-guide
+  reader_doable_in: "A dinner with friends"
+  fact_ids: [F-0040]
+  source_ids: [S-0041]
+  place:
+    name: "Bunna Cafe"
+    borough: Brooklyn
+    neighborhood: "Bushwick"
+  timing:
+    season: any
+    window: "Backlog; confirm hours"
+  status: ready
+  priority: 2
+  cta: "Reply with your go-to Ethiopian dish."
+  updated: 2026-12-26
+  notes: "Backlog spot guide; F-0040 is vetted. 1084 Flushing Ave. NOT verified organic — describe as plant-based and vegan-friendly, never organic. Price signals from delivery platforms need confirmation."
+
+- id: I-0029
+  title: "Beets and Carrots: 19 seats in Bay Ridge"
+  angle: "A tiny family-owned farm-to-table room in Bay Ridge where vegan pastas share the menu with meat and fish, and Dutch Meadows Farm is named as a supplier."
+  format: spot-guide
+  reader_doable_in: "A dinner out"
+  fact_ids: [F-0041]
+  source_ids: [S-0042]
+  place:
+    name: "Beets and Carrots"
+    borough: Brooklyn
+    neighborhood: "Bay Ridge"
+  timing:
+    season: any
+    window: "Backlog; confirm hours and prices"
+  status: developing
+  priority: 3
+  cta: "Reply if you've been — what should we order?"
+  updated: 2026-12-26
+  notes: "Backlog spot guide; F-0041 is vetted. 9905 3rd Ave. Farm-to-table ≠ certified organic; official site doesn't post dated prices (third-party menus put pastas around $22–$26, Dec 2026 — confirm)."
+
+- id: I-0030
+  title: "Tufino: wood-fired pizza with an organic claim in Astoria"
+  angle: "A family-owned Astoria pizzeria with a hand-built wood-fired oven that says it uses organic ingredients and makes its own vegan cheese. Does the organic promise show up in the pie?"
+  format: spot-guide
+  reader_doable_in: "A casual dinner"
+  fact_ids: [F-0042]
+  source_ids: [S-0043]
+  place:
+    name: "Tufino Pizzeria Napoletana"
+    borough: Queens
+    neighborhood: "Astoria"
+  timing:
+    season: any
+    window: "Backlog; confirm which items are organic"
+  status: developing
+  priority: 2
+  cta: "Reply with your Astoria pizza order."
+  updated: 2026-12-26
+  notes: "Backlog spot guide; F-0042 is vetted. 36-08 Ditmars Blvd. Organic claim is broad and not itemized — ask which toppings are organic before publishing specifics. Vegan/GF swap about +$3 on delivery menus."
+
+- id: I-0031
+  title: "Moss Café: kosher dairy farm-to-table in Riverdale"
+  angle: "A Riverdale kosher dairy café where the farm-to-table promise meets a neighborhood living-room role, and where both observant and secular Bronx diners can share a table."
+  format: spot-guide
+  reader_doable_in: "Breakfast or lunch"
+  fact_ids: [F-0043]
+  source_ids: [S-0044]
+  place:
+    name: "Moss Café"
+    borough: Bronx
+    neighborhood: "Riverdale"
+  timing:
+    season: any
+    window: "Backlog; call ahead for hours and holiday closures"
+  status: developing
+  priority: 2
+  cta: "Reply if you know the Bronx farm-to-table scene — where else should we look?"
+  updated: 2026-12-26
+  notes: "Backlog spot guide; F-0043 is vetted. 3260 Johnson Ave. Kosher dairy; organic sourcing operator-stated and not itemized; official vs third-party hours conflict — call ahead. Brand's earlier press says it does a Sunday stand at Wave Hill (May 2026); verify before mentioning."
+
+- id: I-0032
+  title: "Mae Mae Café: a Mott Haven café with an upstate organic farm"
+  angle: "A plant-forward Mott Haven café, bar, and plant shop from hospitality group Great Performances, with some produce coming from the group's 60-acre organic farm in Kinderhook."
+  format: spot-guide
+  reader_doable_in: "A weekday lunch"
+  fact_ids: [F-0044]
+  source_ids: [S-0045]
+  place:
+    name: "Mae Mae Café + Plant Shop"
+    borough: Bronx
+    neighborhood: "Mott Haven"
+  timing:
+    season: any
+    window: "Weekday daytime (official hours); backlog; call ahead"
+  status: developing
+  priority: 2
+  cta: "Reply with your favorite Mott Haven lunch spot."
+  updated: 2026-12-26
+  notes: "Backlog spot guide; F-0044 is vetted. 2417 3rd Ave. Group-owned (not independent), includes some meat, partial organic sourcing; hours conflict (official Mon–Fri 10–5, weekends closed vs third-party 8–3) — call ahead."
+
+- id: I-0033
+  title: "abcV: a plant-forward night out in Flatiron"
+  angle: "How a fine-dining group makes vegetable-first cooking feel like a night out. Plant-forward, organic-leaning, with meat-free options — not a cleanse, not a badge."
+  format: spot-guide
+  reader_doable_in: "A dinner reservation"
+  fact_ids: [F-0045]
+  source_ids: [S-0046]
+  place:
+    name: "abcV"
+    borough: Manhattan
+    neighborhood: "Flatiron"
+  timing:
+    season: any
+    window: "Backlog; dinner reservation recommended"
+  status: developing
+  priority: 3
+  cta: "Reply if you'd spend a special dinner out on vegetables."
+  updated: 2026-12-26
+  notes: "Backlog spot guide; F-0045 is vetted. 38 E 19th St. Jean-Georges group; organic and sustainable sourcing is partial and not itemized; do not call it certified organic. Dinner $17–$36, breakfast $7–$27 on official menus (Dec 2026)."
+
+# ── Discovery seeds (TikTok and guide leads — no facts yet) ─────────────────────
+
+- id: I-0034
+  title: "East Village Organic + LifeThyme: organic grocery crawl lead"
+  angle: "Two organic-minded grocers keep showing up in TikTok captions: East Village Organic and LifeThyme Market in the West Village. A price-and-selection guide — once we verify both stores."
+  format: spot-guide
+  reader_doable_in: "A browsing trip"
+  fact_ids: []
+  source_ids: [S-0054, S-0055]
+  place:
+    name: "East Village Organic and LifeThyme Market (unverified)"
+    borough: Manhattan
+    neighborhood: "East Village / West Village"
+  timing:
+    season: any
+    window: "Seed; verify before drafting"
+  status: seed
+  priority: 3
+  cta: "Reply if you shop at either and tell us what to check on the shelf."
+  updated: 2026-12-26
+  notes: "TikTok-only leads (Tier D). They are in different neighborhoods, so do not sell this as one walkable crawl. Verify official sites, addresses, hours, ownership, price signals, and organic claims before creating any facts."
+
+- id: I-0035
+  title: "Agavi: a new organic spot lead"
+  angle: "A TikTok creator calls Agavi a new go-to for organic, refined-sugar-free, seed-oil-free food. We have a name and a claim — next, the address, menu, and evidence."
+  format: spot-guide
+  reader_doable_in: "A meal out (once verified)"
+  fact_ids: []
+  source_ids: [S-0056]
+  place:
+    name: "Agavi (location to confirm)"
+    borough: any
+    neighborhood: null
+  timing:
+    season: any
+    window: "Seed; location and claims unverified"
+  status: seed
+  priority: 3
+  cta: "Reply if you've been to Agavi — we're checking it out."
+  updated: 2026-12-26
+  notes: "Tier D lead only. TikTok caption claims organic, refined-sugar-free, seed-oil-free; location/borough, ownership, menu, and any certification are unknown. Do not publish until official site + address + organic claim are verified."
+
+- id: I-0036
+  title: "Healthy-ish dinner map refresh: The Infatuation + Eater NY"
+  angle: "A recurring quarterly sweep of the city's healthy-ish and plant-forward restaurant maps, re-checking every listing and promoting only spots with a verified organic or health fit."
+  format: spot-guide
+  reader_doable_in: "10 minutes to browse"
+  fact_ids: []
+  source_ids: [S-0047, S-0048, S-0049]
+  place:
+    name: "New York City (guide sweep)"
+    borough: any
+    neighborhood: null
+  timing:
+    season: any
+    window: "Seed; quarterly guide refresh"
+  status: seed
+  priority: 3
+  cta: "Reply with the healthy-ish spot you'd send a friend to."
+  updated: 2026-12-26
+  notes: "Guide sources S-0047/S-0048/S-0049 are captured, not fact evidence. On 2026-12-26 The Infatuation guide still listed closed spots (Atla, Loring Place); Eater map dates to Jan 2025. Verify each venue's official site before creating a fact card. Edible Manhattan/Brooklyn for feature leads."
+
+- id: I-0037
+  title: "Free summer fitness in Prospect Park (format lead)"
+  angle: "A TikTok shows a free, community-minded Pilates meetup in Prospect Park. Save the format for summer 2027: free outdoor movement series with a built-in social hook."
+  format: event-roundup
+  reader_doable_in: "A summer morning"
+  fact_ids: []
+  source_ids: [S-0057]
+  place:
+    name: "Prospect Park"
+    borough: Brooklyn
+    neighborhood: "Prospect Park"
+  timing:
+    season: summer
+    window: "Summer 2027; check live organizer dates"
+  status: seed
+  priority: 3
+  cta: "Reply if you want a free summer fitness roundup for your borough."
+  updated: 2026-12-26
+  notes: "Tier D format lead from a likely past event; no date or organizer series verified. Pull live summer 2027 listings from NYC Parks / organizers before drafting."

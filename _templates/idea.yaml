@@ -1,0 +1,20 @@
+# Append to ideas/ideas.yaml. An idea is an editorial angle, not a factual claim.
+- id: I-0000
+  title: "Working headline"
+  angle: "The promise of the issue in 1–2 sentences: what the reader will do or see."
+  format: daily-tip              # daily-tip | spot-guide | market-guide | event-roundup | how-to | myth-check
+  reader_doable_in: "10 minutes"
+  fact_ids: []                   # facts this idea leans on (may be empty while developing)
+  source_ids: [S-0000]           # discovery sources for places/events/angles
+  place:
+    name: ""
+    borough: any                 # any | Manhattan | Brooklyn | Queens | Bronx | Staten Island
+    neighborhood: null
+  timing:
+    season: any                  # any | spring | summer | fall | winter
+    window: "Evergreen"          # e.g. "Saturday mornings" or "Jan 1, 2027, 2–4pm"
+  status: seed                   # seed | developing | ready | scheduled | sent | retired
+  priority: 2                    # 1 launch sequence | 2 next | 3 backlog
+  cta: "One reply prompt or next step for the reader."
+  updated: 2026-12-26
+  notes: ""
