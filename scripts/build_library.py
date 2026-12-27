@@ -41,7 +41,7 @@ except ImportError:  # pragma: no cover
 ROOT_DEFAULT = Path(__file__).resolve().parent.parent
 REPO_URL = "https://github.com/jasleeng/nyc-organic-library"
 SITE_URL = "https://jasleeng.github.io/nyc-organic-library/"
-BATCH_LABEL = "2026-12-26-01"
+BATCH_LABEL = "2026-12-26-02"
 
 # ── Controlled vocabulary & display order ──────────────────────────────────────
 
@@ -104,10 +104,11 @@ DOC_GROUPS = [
         "title": "Method & log",
         "docs": [
             ("INCORPORATION_DOCTRINE.md", "Incorporation doctrine", "The 12 rules for growing the banks without drift"),
-            ("CHANGES.md", "Changes log", "Batch 2026-12-26-01: additions, exclusions, gaps"),
+            ("CHANGES.md", "Changes log", "Batch 2026-12-26-02: audit findings, deeper facts, gaps"),
             ("fact-bank/README.md", "Fact bank — guide", "How the fact bank is organized and maintained"),
             ("fact-bank/TAGS.md", "Tags & coverage map", "Controlled vocabulary, coverage counts, known gaps"),
             ("sources/inbox/2026-12-26--web--guidelines-markets-events-and-spots.md", "Inbox · Web sweep", "Raw capture: guidelines, markets, events, spots"),
+            ("sources/inbox/2026-12-26--web--intermediate-advanced-facts.md", "Inbox · Intermediate facts", "Raw capture: labels, storage, food safety, seasonal, nutrition"),
             ("sources/inbox/2026-12-26--tiktok--nyc-organic-wellness-sweep.md", "Inbox · TikTok sweep", "Raw capture: 23 hashtag sightings, Tier D leads"),
         ],
     },
@@ -917,7 +918,7 @@ def render_overview(stats: dict) -> str:
     <div class="ov-grid">
       <section class="ov-card" aria-labelledby="ov-coverage">
         <h2 id="ov-coverage">Where the coverage is</h2>
-        <p>Ideas by borough scope, with ready ideas shown in solid sage and leads in terracotta. Facts scoped <code>any</code> apply citywide (produce, labels, habits).</p>
+        <p>Ideas by borough scope, with ready ideas shown in solid sage and leads in terracotta. Facts scoped <code>any</code> apply citywide (produce, labels, storage, food safety, nutrition, habits, and the citywide Health Bucks program).</p>
         <div class="cov">{"".join(borough_rows)}</div>
         <p class="ov-note">Placeholder calendar NYC-thing slots: Manhattan 6 · Brooklyn 2 · Bronx 1 · Queens 1 · Staten Island 0.</p>
       </section>
@@ -957,7 +958,7 @@ def render_overview(stats: dict) -> str:
         <li><strong>Bronx:</strong> no confirmed year-round Greenmarket with a verified organic vendor; Borough Hall is seasonal (2027 dates TBA).</li>
         <li><strong>Queens:</strong> one ready market guide, one developing spot (Tufino), and no Queens events yet.</li>
         <li><strong>Events after Jan 15:</strong> only the two February Bronx nature events are dated; sweep Feb–Mar 2027 across all five boroughs.</li>
-        <li><strong>Seasonal produce, storage, recipes, prices:</strong> not yet fact sets; SNAP/Health Bucks needs a 2027 program-year recheck.</li>
+        <li><strong>Seasonal produce, storage, recipes, prices:</strong> winter produce, storage, blanching, raw-sprout safety, organic-exemption labels, plant-based B12/iron, and citywide Health Bucks now have facts; spring–fall month-by-month produce, recipes, and price signals remain open. Recheck Health Bucks for the 2027 program year.</li>
         <li><strong>Launch blockers:</strong> launch date and sending backend unconfirmed; the site signup form is still a <code>mailto:</code> placeholder.</li>
       </ul>
       <a class="ov-link" href="#doc=fact-bank/TAGS.md">Full coverage map &amp; numbered backlog <span aria-hidden="true">→</span></a>
@@ -986,7 +987,7 @@ def build_docs(root: Path, known_docs: set[str]) -> tuple[str, str]:
             )
         intro = {
             "starter": "Everything needed to draft and ship the daily-tip email: welcome sequence, issue template, sample issue, voice and safety rules, placeholder calendar, subject/CTA bank, and pre-send checklist. Every date is a placeholder until a launch date and backend are confirmed.",
-            "method": "How the library grows: the incorporation doctrine, the batch change log, the fact-bank guide and coverage map, and the raw inbox captures from batch 2026-12-26-01. Read the doctrine before adding sources, facts, or ideas.",
+            "method": "How the library grows: the incorporation doctrine, the batch change log, the fact-bank guide and coverage map, and the raw inbox captures from batches 2026-12-26-01 and 2026-12-26-02. Read the doctrine before adding sources, facts, or ideas.",
         }[key]
         result[key] = f"""<section class="lib-panel" id="panel-{esc(key)}" role="tabpanel" aria-labelledby="tab-{esc(key)}" tabindex="0" hidden>
   <header class="panel-head">

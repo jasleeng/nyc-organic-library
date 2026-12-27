@@ -2,7 +2,7 @@
 # Append-only. IDs are permanent (I-####); never renumber or reuse.
 # An idea is an editorial angle, not a factual claim. Only ready / scheduled / sent
 # ideas may enter a draft, and each must resolve to at least one vetted+ fact and source.
-# Batch 2026-12-26-01. Placeholder calendar dates: starter-pack/04-launch-calendar-14d.md.
+# Batches 2026-12-26-01 and 2026-12-26-02. Placeholder calendar dates: starter-pack/04-launch-calendar-14d.md.
 
 # ── Tip-led ideas (daily-tip, how-to, myth-check) ───────────────────────────────
 
@@ -749,3 +749,145 @@
   cta: "Reply if you want a free summer fitness roundup for your borough."
   updated: 2026-12-26
   notes: "Tier D format lead from a likely past event; no date or organizer series verified. Pull live summer 2027 listings from NYC Parks / organizers before drafting."
+
+# ── Batch 2026-12-26-02: intermediate and advanced ideas ───────────────────────
+
+- id: I-0038
+  title: "The organic rules below the seal"
+  angle: "Not every organic claim comes with a USDA seal. Walk through the $5,000 small-producer exemption (rules and records still apply) and the under-70% labeling rule (organic ingredients in the ingredient list, percentage on the info panel, no seal) so readers can read the fine print at a farm stand or grocery shelf."
+  format: how-to
+  reader_doable_in: "3 minutes to read a label"
+  fact_ids: [F-0046, F-0047]
+  source_ids: [S-0058, S-0059, S-0060, S-0003]
+  place:
+    name: "Any farm stand or grocery shelf"
+    borough: any
+    neighborhood: null
+  timing:
+    season: any
+    window: "Evergreen; backlog"
+  status: ready
+  priority: 2
+  cta: "Reply with an organic label you've seen that left you wondering."
+  updated: 2026-12-26
+  notes: "Backlog how-to. Use current 7 CFR 205.101 wording ('$5,000 or less') and note the AMS 2015 PDF discrepancy in caveats; exempt sellers cannot call products certified organic or use the USDA seal. Do not imply exempt or under-70% products are lower quality — just different label rules."
+
+- id: I-0039
+  title: "The 40/0/2 kitchen reset"
+  angle: "Three numbers that make the fridge safer: refrigerator at or below 40°F, freezer at 0°F, and no more than two hours for perishable food at room temperature (one hour above 90°F). A five-minute thermometer-and-timer habit."
+  format: daily-tip
+  reader_doable_in: "5 minutes at the fridge"
+  fact_ids: [F-0048]
+  source_ids: [S-0061, S-0062]
+  place:
+    name: "Any kitchen"
+    borough: any
+    neighborhood: null
+  timing:
+    season: any
+    window: "Evergreen; backlog"
+  status: ready
+  priority: 2
+  cta: "Reply with the temperature your fridge is set to — or tell us you're buying a thermometer today."
+  updated: 2026-12-26
+  notes: "Backlog tip. Mention an appliance thermometer in front and a weekly check; note the USDA 41°F produce-storage wording in caveats. Keep the two-hour rule framed as food safety, not food-waste shame."
+
+- id: I-0040
+  title: "Freeze like a pro: blanch first, then ice bath"
+  angle: "A pot of boiling water and a bowl of ice water are the difference between bright frozen greens and mushy ones. Explain why blanching stops enzymes, how under- and over-blanching hurt quality, and how to cool and pack vegetables before freezing."
+  format: how-to
+  reader_doable_in: "15 minutes at the stove"
+  fact_ids: [F-0050]
+  source_ids: [S-0063, S-0064]
+  place:
+    name: "Any kitchen"
+    borough: any
+    neighborhood: null
+  timing:
+    season: any
+    window: "Evergreen; backlog"
+  status: ready
+  priority: 2
+  cta: "Reply with the vegetable you freeze most — we'll send the blanching time."
+  updated: 2026-12-26
+  notes: "Backlog how-to. Include NCHFP examples (green beans 3 min; asparagus 2–4 min by size; collards 3 min, other greens 2 min; broccoli 3 min water or 5 min steam). Warn that underblanching can be worse than none; microwave blanching may not inactivate enzymes. Cool at 60°F or below or ice water."
+
+- id: I-0041
+  title: "Sprouts: the one raw vegetable to cook"
+  angle: "Sprouts are grown warm and humid, and a few bacteria on the seed can multiply even in a clean home jar. Explain who should avoid raw or lightly cooked sprouts, why washing doesn't solve it, and how thorough cooking lowers risk — without calling sprouts 'dirty' or shaming salad eaters."
+  format: myth-check
+  reader_doable_in: "2 minutes to read"
+  fact_ids: [F-0051]
+  source_ids: [S-0065, S-0001, S-0071]
+  place:
+    name: "Any kitchen or deli counter"
+    borough: any
+    neighborhood: null
+  timing:
+    season: any
+    window: "Evergreen; backlog"
+  status: ready
+  priority: 2
+  cta: "Reply with the sprout you usually buy — and how you'd cook it."
+  updated: 2026-12-26
+  notes: "Backlog myth-check. Target the idea that 'home-grown' or 'washed' sprouts are automatically safe; FDA says pathogens can multiply even under sanitary home conditions and are nearly impossible to wash out. Explicitly name higher-risk groups (pregnancy, children under 5, older adults, weakened immune systems) and say to cook sprouts thoroughly. Avoid moral language."
+
+- id: I-0042
+  title: "Winter market basket: what's in season and where it sleeps"
+  angle: "A winter NYC market basket built from apples, beets, cabbage, carrots, garlic, mushrooms, onions, potatoes, sweet potatoes, and winter squash — plus a storage guide: keep bananas, potatoes, sweet potatoes, and dry onions in dry 60–70°F storage, away from ethylene-producing fruit."
+  format: market-guide
+  reader_doable_in: "A winter market loop"
+  fact_ids: [F-0052, F-0049]
+  source_ids: [S-0066, S-0067, S-0062]
+  place:
+    name: "NYC farmers markets"
+    borough: any
+    neighborhood: null
+  timing:
+    season: winter
+    window: "Winter market season; backlog"
+  status: ready
+  priority: 2
+  cta: "Reply with your winter market staple — and where you store it."
+  updated: 2026-12-26
+  notes: "Backlog market guide. Use the NYC DOH winter list + 2026 GrowNYC-linked harvest calendar; note periods are approximate and shift with weather, and availability varies by farm/stall. Storage guidance from USDA FNA: ethylene producers away from sensitive produce; bananas, sweet potatoes, potatoes, dry onions at 60–70°F. Don't overpromise every item at every market."
+
+- id: I-0043
+  title: "Plant-forward plate check: B12 and iron"
+  angle: "Two nutrients worth knowing on a mostly plant-based plate: B12 comes naturally from animal foods, so plant-based eaters need fortified foods or a supplement; plant iron is nonheme and absorbs better alongside vitamin C-rich produce. Food-first guidance with a clear 'ask your clinician' caveat."
+  format: how-to
+  reader_doable_in: "5 minutes to read"
+  fact_ids: [F-0053, F-0054]
+  source_ids: [S-0068, S-0069]
+  place:
+    name: "Any kitchen or grocery aisle"
+    borough: any
+    neighborhood: null
+  timing:
+    season: any
+    window: "Evergreen; backlog"
+  status: ready
+  priority: 2
+  cta: "Reply with your favorite plant-iron pairing — we'll suggest a vitamin C side."
+  updated: 2026-12-26
+  notes: "Backlog how-to. Keep food-first and non-prescriptive: adult B12 2.4 mcg/day and the 50+ fortified/supplement note; iron RDA caveats in F-0054. No dosing advice or deficiency-treatment claims; include clinician caveat for pregnancy/breastfeeding, malabsorption conditions, hemochromatosis, and supplements/medication interactions."
+
+- id: I-0044
+  title: "Health Bucks beyond Union Square: the citywide SNAP match"
+  angle: "A citywide companion to the Union Square issue: explain how $2 Health Bucks coupons work across NYC farmers markets and farm stands, how SNAP shoppers get $2 back for every $2 spent up to $10/day at EBT-accepting markets, and what to confirm at the market tent before shopping."
+  format: how-to
+  reader_doable_in: "5 minutes at the market tent"
+  fact_ids: [F-0055]
+  source_ids: [S-0070]
+  place:
+    name: "NYC farmers markets and farm stands"
+    borough: any
+    neighborhood: null
+  timing:
+    season: any
+    window: "Year-round at EBT-accepting markets; check current program year"
+  status: ready
+  priority: 2
+  cta: "Reply with your nearest EBT-accepting market and we'll help you get started."
+  updated: 2026-12-26
+  notes: "Backlog how-to; citywide complement to I-0010 (Union Square). F-0018 remains Union Square-specific; don't fold GrowNYC's rule into citywide copy without the market check. Recheck the NYC DOH page for the 2027 program year before sending; the 2026 organization application is closed and expected to reopen in spring 2027."

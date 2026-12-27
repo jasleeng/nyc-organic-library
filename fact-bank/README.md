@@ -100,7 +100,7 @@ grep -n -B6 -A12 -E 'washing|food-safety' fact-bank/facts.yaml
 
 ## Coverage gaps
 
-Tracked in `TAGS.md`. Current known gaps after batch `2026-12-26-01`:
+Tracked in `TAGS.md`. Current known gaps after batch `2026-12-26-02`:
 
 - Staten Island has one market guide (St. George) and no eating spots or events; no
   organic vendor is confirmed on the current GrowNYC producer list.
@@ -110,10 +110,11 @@ Tracked in `TAGS.md`. Current known gaps after batch `2026-12-26-01`:
   developing spot (Tufino), and no Queens events.
 - Few free or low-cost wellness events are confirmed beyond the first week of January
   2027 (next dated idea: February 7 and 13 Bronx nature events).
-- Seasonal produce guidance (what is actually in season in NYC, month by month) is not
-  yet a fact set; there are no storage-specific or recipe-level facts yet.
-- SNAP/Health Bucks is verified only for Union Square and needs a 2027 program-year
-  recheck; prices are sparse.
+- Winter produce (F-0052), cold/dry storage (F-0048, F-0049), blanching (F-0050), and
+  raw-sprout safety (F-0051) now exist, but spring/summer/fall month-by-month seasonal
+  produce guidance, recipe-level facts, and price signals are still missing.
+- Union Square (F-0018) and citywide (F-0055) Health Bucks are covered, but the 2027
+  program-year recheck and market-level EBT confirmation remain open; prices are sparse.
 - The NYC DOH Farmers Market Map 2026 (S-0031) is captured only (403 via curl).
 
 See `TAGS.md` for the full coverage map and numbered next-sourcing backlog.

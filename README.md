@@ -82,10 +82,13 @@ issue draft (starter-pack/)
   90 days; markets = season change/max 90 days; labels/how-to = 12 months; nutrition/
   habits = 24 months; benefit programs = program year/max 12 months. The audit script
   flags records due for review.
-- **Current state (after batch `2026-12-26-01`):** 57 sources, 45 facts, 37 ideas. The
-  starter pack includes a full sample issue and a placeholder 10-issue calendar
-  (Mon Jan 4–Fri Jan 15, 2027); all dates are placeholders until a launch date and
-  mailing backend are confirmed.
+- **Current state (after batch `2026-12-26-02`):** 71 sources, 55 facts, 44 ideas. The
+  second batch audited the existing library/build and added intermediate and advanced
+  facts on organic exemptions and <70% labels, cold/dry storage, blanching, sprout
+  safety, winter produce, citywide Health Bucks, and plant-based B12/iron; basic facts
+  F-0001–F-0045 were preserved. The starter pack includes a full sample issue and a
+  placeholder 10-issue calendar (Mon Jan 4–Fri Jan 15, 2027); all dates are placeholders
+  until a launch date and mailing backend are confirmed.
 - **Audit:** run `python3 scripts/audit_content.py --check --as-of 2026-12-26`
   (requires PyYAML). Use `--as-of 2027-03-01` or `--strict` as time passes.
 - **Library view:** `python3 scripts/build_library.py` renders every source, fact,

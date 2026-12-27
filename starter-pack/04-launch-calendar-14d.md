@@ -43,10 +43,10 @@ and `06-pre-send-checklist.md` is complete.
 
 ## Coverage at a glance (placeholder calendar)
 
-- **10 issues** over 10 weekdays; **20 distinct ready ideas** used: 10 tip-led ideas
-  (I-0001, I-0002, I-0003, I-0004, I-0005, I-0006, I-0007, I-0008, I-0010, I-0011) and
-  10 NYC thing ideas (I-0012, I-0013, I-0014, I-0015, I-0016, I-0021, I-0022, I-0024,
-  I-0025, I-0026).
+- **10 issues** over 10 weekdays; **20 distinct ready ideas** used (of 34 ready ideas
+  in the bank after batch `2026-12-26-02`): 10 tip-led ideas (I-0001, I-0002, I-0003,
+  I-0004, I-0005, I-0006, I-0007, I-0008, I-0010, I-0011) and 10 NYC thing ideas
+  (I-0012, I-0013, I-0014, I-0015, I-0016, I-0021, I-0022, I-0024, I-0025, I-0026).
 - **Boroughs in the NYC thing slot (10 rows):** Manhattan 6 (Tucker Square, Sound
   Bath, Le Botaniste, Souen, Springbone, Union Square), Brooklyn 2 (Grand Army Plaza;
   Fort Greene + McCarren), Bronx 1 (Wave Hill), Queens 1 (Forest Hills + Jackson
@@ -77,12 +77,21 @@ and `06-pre-send-checklist.md` is complete.
 | I-0035 Agavi | `seed` | spot-guide | TikTok-only lead (S-0056); location itself unconfirmed. Verify official site before any fact card. |
 | I-0036 Healthy-ish guide refresh | `seed` | spot-guide | Captured guides S-0047–S-0049; The Infatuation still listed closed spots; verify each venue on its own site. |
 | I-0037 Prospect Park summer fitness | `seed` | event-roundup | Tier D format lead (S-0057); pull live summer 2027 organizer listings before drafting. |
+| I-0038 The organic rules below the seal | `ready` | how-to | F-0046, F-0047. Evergreen label explainer; pair with a market or grocery-shelf NYC thing. Use current 7 CFR 205.101 wording and keep the AMS 2015 discrepancy caveat. |
+| I-0039 The 40/0/2 kitchen reset | `ready` | daily-tip | F-0048. Pair with a kitchen/food-safety NYC thing or run as a standalone tip; note the 40°F FDA vs 41°F USDA wording. |
+| I-0040 Freeze like a pro: blanch first, then ice bath | `ready` | how-to | F-0050. Fall/winter kitchen project; include NCHFP times and ice-bath step; needs a paired NYC thing before scheduling. |
+| I-0041 Sprouts: the one raw vegetable to cook | `ready` | myth-check | F-0051. Evergreen food-safety myth-check; name higher-risk groups, say cook sprouts thoroughly, and avoid shame language. Pair with a deli/salad spot or market stall. |
+| I-0042 Winter market basket: what's in season and where it sleeps | `ready` | market-guide | F-0052, F-0049. Winter seasonal guide; pair with a winter market idea; keep harvest-calendar and storage-availability caveats. |
+| I-0043 Plant-forward plate check: B12 and iron | `ready` | how-to | F-0053, F-0054. Evergreen nutrition how-to; keep food-first, no dosing, include the clinician caveat. Pair with a plant-forward spot or market stall. |
+| I-0044 Health Bucks beyond Union Square: the citywide SNAP match | `ready` | how-to | F-0055. Citywide companion to I-0010; recheck the NYC DOH 2027 program year and confirm EBT acceptance at the specific market before sending. |
 
 Also still `vetted` and not in the first two weeks (paired with backlog ideas above):
 **F-0021** (Tompkins Square, I-0017), **F-0027** (St. George, I-0019), **F-0028**
 (Bronx Borough Hall, I-0020), **F-0029** (Abingdon Square, I-0018), **F-0034/F-0035**
 (February events, I-0023), and **F-0039–F-0045** (backlog spots, I-0027–I-0033). They
-are cleared for drafts when their review clocks are current.
+are cleared for drafts when their review clocks are current. Batch `2026-12-26-02`
+facts **F-0046–F-0055** are `ready` (not `vetted`) and back backlog ideas
+**I-0038–I-0044**; they are not scheduled in this placeholder window.
 
 ## Deliberately excluded from this window
 

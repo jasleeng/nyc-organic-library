@@ -6,6 +6,198 @@ loop in `INCORPORATION_DOCTRINE.md` §Rule 9.
 
 ---
 
+## Batch `2026-12-26-02` — Audit and intermediate/advanced fact expansion
+
+- **Date:** 2026-12-26
+- **Collector / editor:** OpenCode (web fetch, search, PDF extraction, audit/build scripts)
+- **Surfaces swept:** Federal guidance and regulations (FDA, USDA AMS, USDA FNA, eCFR,
+  NCHFP/University of Georgia, NIH ODS), NYC DOH program pages and PDFs (Health Bucks,
+  adult nutrition handouts), and GrowNYC-linked seasonal harvest materials.
+- **Raw capture:** `sources/inbox/2026-12-26--web--intermediate-advanced-facts.md`
+  (audit findings, 14 fresh source observations, access notes, not-promoted notes).
+- **Build/docs updated:** `scripts/build_library.py` (batch label, changes-log/inbox
+  doc entries, overview gap list and method intro), `README.md`, `fact-bank/README.md`,
+  `fact-bank/TAGS.md`, `starter-pack/README.md`, and
+  `starter-pack/04-launch-calendar-14d.md` (backlog rows and counts). Generated
+  `library/` rebuilt from the canonical banks; it remains gitignored.
+
+### Audit of the existing library and build
+
+- **Baseline checks:** Before adding anything, re-ran
+  `python3 scripts/audit_content.py --check --strict --as-of 2026-12-26` (**PASS**,
+  0 errors, 0 warnings; 57 sources, 45 facts, 37 ideas) and
+  `python3 scripts/build_library.py --as-of 2026-12-26` (success; 14 docs). Verified
+  generated `library/data.json` matched the YAML banks and that every generated HTML
+  card/doc target existed.
+- **Fact audit (F-0001–F-0045):** No existing fact was found factually wrong, so none
+  was rewritten or retired. **F-0009** lists the first eight items of EWG's 2026 Dirty
+  Dozen rather than all twelve; the claim is incomplete, not false. The full 2026 order
+  adds blackberries, pears, potatoes, and blueberries after the eight already listed.
+  Left F-0009 intact to preserve existing basic facts; the existing caveat/attribution
+  still limits it to EWG's guide.
+- **Discrepancies recorded, not silently resolved:**
+  - **Small-producer exemption:** current 7 CFR 205.101(a) says gross agricultural
+    income from organic sales totaling **"$5,000 or less annually"**; the USDA AMS 2015
+    exemption PDF and AMS labeling page say **"less than $5,000"**. Current 205.101(i)
+    (added by 88 FR 3621, Jan. 19, 2023) requires exempt operations to keep records for
+    at least 3 years, matching the AMS labeling page; the 2015 AMS PDF still says
+    **"no recordkeeping requirements."** F-0046 uses current eCFR wording and records
+    both discrepancies in its caveat.
+  - **Refrigerator temperature:** FDA's consumer storage page says **at or below 40°F
+    (4°C)**; the USDA FNA produce-storage factsheet says **41°F or less** (32–41°F
+    across the appliance). F-0048 uses the FDA consumer figure and notes the USDA range.
+  - **Moved/blocked pages:** the old FDA sprouts page was 404 (used current FDA pages);
+    the dedicated NYC DOH `buying-in-season.pdf` was 404 (used the accessible adult
+    nutrition-handouts compendium); GrowNYC's What's in Season page returned 403 to
+    automated fetch (used the linked 2026 harvest calendar PDF, not the blocked page).
+- **Build/docs staleness:** the hardcoded batch label, changes-log/inbox doc entries,
+  overview "Still to source" gap list, method intro, README/TAGS/fact-bank/starter-pack
+  counts, and calendar backlog were stale after expansion and were updated in this
+  batch.
+
+### Counts after this batch (audit as of 2026-12-26)
+
+| Object | Total | Breakdown |
+| --- | --- | --- |
+| Sources | **71** (`S-0001`–`S-0071`) | Tiers: A 56, B 6, C 1, D 8 · Status: vetted 59, captured 12 · Kinds: guideline 17, org 19, journal 6, venue-site 10, event-listing 5, blog 6, tiktok 8 |
+| Facts | **55** (`F-0001`–`F-0055`) | Tiers: A 52, B 2, C 1 · Status: ready 41, vetted 14 · Types: city-life 29, market 14, habit 14, produce 10, myth-check 9, label 8, how-to 5 |
+| Ideas | **44** (`I-0001`–`I-0044`) | Status: ready 34, developing 6, seed 4 · Formats: spot-guide 13, market-guide 10, how-to 7, daily-tip 5, myth-check 5, event-roundup 4 |
+
+**Audit result:** `python3 scripts/audit_content.py --check --strict --as-of 2026-12-26`
+— **PASS**, 0 errors, 0 warnings, 0 due for review.
+
+### Sources added (14, S-0058–S-0071, all Tier A, vetted)
+
+- **Label rules:**
+  - S-0058 eCFR 7 CFR 205.101 exemptions from certification (public-domain; current
+    through 2026-12-22; includes paragraph (i) 3-year recordkeeping).
+  - S-0059 USDA AMS "What farms and businesses are exempt from organic certification?"
+    (public-domain; 2015 PDF; flagged as outdated on recordkeeping/boundary wording).
+  - S-0060 eCFR 7 CFR 205.305 products with <70% organic ingredients (public-domain).
+- **Storage and food preservation:**
+  - S-0061 FDA "Are You Storing Food Safely?" (public-domain; content current
+    2023-01-18).
+  - S-0062 USDA FNA "Storing Fresh Produce" (public-domain; updated 2024-06-03).
+  - S-0063 NCHFP "Blanching Vegetables" (quotable-short).
+  - S-0064 NCHFP "Blanching Times" (quotable-short; cross-checked against individual
+    Freezing Broccoli page).
+- **Sprout safety:**
+  - S-0065 FDA "People at Risk of Foodborne Illness" (public-domain; current
+    2025-01-16).
+  - S-0071 FDA "Fruits, Veggies and Juices (Food Safety for Moms-to-Be)"
+    (public-domain; current 2024-03-05).
+- **Seasonal produce:**
+  - S-0066 NYC DOH "Nutrition Education Handouts for Adults" including "Save Money by
+    Buying in Season" (quotable-short; PDF created 2019-06-25, modified 2022-08-05).
+  - S-0067 Pride of New York harvest calendar PDF linked by GrowNYC (quotable-short;
+    2026-04-29).
+- **Nutrition:**
+  - S-0068 NIH ODS Vitamin B12 consumer fact sheet (quotable-short; updated
+    2023-12-15; 24-month review).
+  - S-0069 NIH ODS Iron consumer fact sheet (quotable-short; updated 2023-08-17;
+    24-month review).
+- **Benefits:**
+  - S-0070 NYC DOH "Health Bucks" (quotable-short; citywide page, 2026 organization
+    application closed, check spring 2027).
+
+### Facts promoted (F-0046–F-0055, all `ready`, Tier A)
+
+- **F-0046** small-producer organic exemption ($5,000-or-less gross organic sales;
+  production/handling/labeling rules still apply; no seal; records kept 3+ years;
+  current eCFR vs AMS 2015 discrepancy in caveats; 12-month clock).
+- **F-0047** products with <70% organic ingredients may mark organic ingredients in
+  the ingredient statement and show percentage on the information panel, with no USDA
+  or certifier seal (front-label wording caveat; 12-month clock).
+- **F-0048** refrigerator at or below 40°F, freezer 0°F, two-hour rule (one hour above
+  90°F), appliance thermometer/weekly check, USDA 41°F caveat (12-month clock).
+- **F-0049** ethylene producers away from sensitive produce; bananas, sweet potatoes,
+  potatoes, dry onions in dry storage at 60–70°F (12-month clock).
+- **F-0050** blanch almost all vegetables before freezing, times vary by vegetable/size
+  (beans, asparagus, broccoli, greens examples), under/overblanching, steam and
+  microwave caveats, cool at 60°F or below (12-month clock).
+- **F-0051** higher-risk groups avoid raw or lightly cooked sprouts and cook thoroughly;
+  sprout pathogens, home-sprouting and washing caveats, deli/salad check (12-month
+  clock).
+- **F-0052** winter NYC produce list (apples, beets, cabbage, carrots, garlic,
+  mushrooms, onions, potatoes, sweet potatoes, winter squash) plus storage crops into
+  Jan/Feb; seasonal caveats; scope winter (12-month clock).
+- **F-0053** B12 naturally only in animal foods; plant foods none unless fortified;
+  2.4 mcg/day for adults, over-50 fortified/supplement advice, body-stores/delay
+  caveats (24-month clock, review 2028-12-26).
+- **F-0054** plant iron is nonheme and absorbed less readily; vitamin C-rich foods
+  improve absorption; vegetarian needs/iron RDA/calcium/UL/hemochromatosis caveats
+  (24-month clock, review 2028-12-26).
+- **F-0055** citywide Health Bucks $2 coupons at all NYC farmers markets/farm stands,
+  $2 match per $2 SNAP/EBT up to $10/day year-round at EBT-accepting markets;
+  program-year caveat; preserves F-0018 Union Square scope (12-month/program-year clock).
+
+### Ideas advanced (I-0038–I-0044, all `ready`, priority 2, backlog)
+
+- **I-0038** "The organic rules below the seal" → F-0046, F-0047 (how-to, citywide).
+- **I-0039** "The 40/0/2 kitchen reset" → F-0048 (daily-tip, citywide).
+- **I-0040** "Freeze like a pro: blanch first, then ice bath" → F-0050 (how-to,
+  citywide).
+- **I-0041** "Sprouts: the one raw vegetable to cook" → F-0051 (myth-check, citywide).
+- **I-0042** "Winter market basket: what's in season and where it sleeps" → F-0052,
+  F-0049 (market-guide, citywide, winter).
+- **I-0043** "Plant-forward plate check: B12 and iron" → F-0053, F-0054 (how-to,
+  citywide).
+- **I-0044** "Health Bucks beyond Union Square: the citywide SNAP match" → F-0055
+  (how-to, citywide).
+- None is added to the placeholder 10-issue calendar. Ready ideas now total 34; the
+  calendar still uses 20, leaving 14 in the ready backlog (I-0009, I-0017, I-0018,
+  I-0019, I-0023, I-0027, I-0028, I-0038–I-0044).
+
+### Exclusions, flags, and decisions
+
+- **Keep basic facts intact:** F-0001–F-0045 were not rewritten. F-0018 remains
+  Union Square-specific; citywide Health Bucks is a separate fact (F-0055) so the
+  GrowNYC market rule and NYC DOH program page do not blur together.
+- **Vocabulary:** activated reserved tags `storage` and `seasonal`; added
+  `ethylene`, `food-preservation`, `blanching`, `sprouts`, `nutrition`, `plant-based`,
+  `vitamin-b12`, and `iron` to `fact-bank/TAGS.md`.
+- **Not promoted:** no spring/summer/fall seasonal lists yet (only winter); no
+  recipe-level facts, price signals, or supplement dosing; no new tags for unverified
+  concepts. The old FDA sprouts URL and NYC DOH dedicated seasonal PDF were 404 and
+  not logged as sources; GrowNYC's blocked What's in Season page was not cited.
+- **Access/rights:** government and eCFR pages public-domain; NCHFP, USDA AMS PDF,
+  NYC DOH handouts, harvest calendar, and NIH ODS pages quotable-short. Only short
+  paraphrases and quotes in captures/facts.
+
+### Audit and build after changes
+
+- Commands: `python3 scripts/audit_content.py --check --strict --as-of 2026-12-26`
+  and `python3 scripts/build_library.py --as-of 2026-12-26`.
+- Result: **PASS** — 0 errors, 0 warnings, 0 due for review; build succeeds with 71
+  sources, 55 facts, 44 ideas, and the docs library (including the new inbox capture).
+  `library/data.json` matches the canonical YAML banks.
+
+### Gaps found / next sourcing backlog
+
+1. **Month-by-month seasonal produce:** winter now covered (F-0052); build spring,
+   summer, and fall NYC seasonal facts from GrowNYC/NYC DOH and consider a recurring
+   "what's in season now" format.
+2. **Recipes, storage-in-practice, and prices:** storage/blanching basics added;
+   recipe-level facts, market price signals, and a "market basket, cooked tonight"
+   format remain open.
+3. **Health Bucks program year:** citywide (F-0055) and Union Square (F-0018) rules
+   are current as of 2026-12-26, but recheck the 2027 program page and market-level
+   EBT participation before any 2027 send.
+4. **Staten Island:** still only one idea (St. George market) and no spots or events;
+   no organic vendor confirmed.
+5. **Bronx:** no confirmed year-round Greenmarket with a verified organic vendor;
+   Borough Hall 2027 dates TBA; Moss Café/Mae Mae still developing.
+6. **Queens:** one ready market guide (Forest Hills + Jackson Heights), Tufino
+   developing, no Queens events.
+7. **Events after Jan 15:** only the two February Bronx nature events are dated;
+   sweep Feb–Mar 2027 across all five boroughs.
+8. **Market map / guides / leads:** S-0031 NYC DOH Farmers Market Map 2026 remains
+   captured only (403); verify S-0047–S-0049 guide leads and seeds I-0034–I-0037.
+9. **Launch blockers:** launch date and sending backend unconfirmed; site signup form
+   is still a `mailto:` placeholder; events/markets need pre-send rechecks.
+
+---
+
 ## Batch `2026-12-26-01` — Launch foundation: fact bank, idea bank, starter pack
 
 - **Date:** 2026-12-26

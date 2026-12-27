@@ -30,12 +30,14 @@ rules in `../INCORPORATION_DOCTRINE.md`.
   weekends skipped; MLK Day is January 18, after the window).
 - **Format:** one tip-led idea (`daily-tip`, `how-to`, or `myth-check`) + one NYC
   thing idea (`market-guide`, `spot-guide`, or `event-roundup`), 250–400 words.
-- **Ready ideas:** 27 ready, 6 developing, 4 seed in `ideas/ideas.yaml` after batch
-  `2026-12-26-01`. The calendar uses 20 of the 27 ready ideas; the rest sit in the
-  backlog in `04-launch-calendar-14d.md`.
-- **Facts behind the pack:** 45 fact cards (31 ready, 14 vetted) and 57 sources
-  (45 vetted, 12 captured guides/leads; 8 of the captured sources are TikTok Tier D
+- **Ready ideas:** 34 ready, 6 developing, 4 seed in `ideas/ideas.yaml` after batch
+  `2026-12-26-02`. The calendar uses 20 of the 34 ready ideas; the remaining 14 sit in
+  the backlog in `04-launch-calendar-14d.md` (including new I-0038–I-0044).
+- **Facts behind the pack:** 55 fact cards (41 ready, 14 vetted) and 71 sources
+  (59 vetted, 12 captured guides/leads; 8 of the captured sources are TikTok Tier D
   discovery leads). Verified by `python3 scripts/audit_content.py` on 2026-12-26.
+  Batch `2026-12-26-02` added intermediate/advanced facts F-0046–F-0055 (all ready,
+  Tier A) but did not change the placeholder calendar or sample issue.
 
 ## Traceability model
 
@@ -69,6 +71,10 @@ rebuild the affected draft rather than editing the claim in two places.
   the January 8–10 and February 7/13 events; official venue pages for ten spots.
 - All GrowNYC and event details were checked on 2026-12-26; spot pages and prices
   were checked on official sites the same day. Every fact has a `review_after` date.
+- The expanded fact bank adds intermediate/advanced guidance on label exemptions,
+  cold/dry storage, blanching, sprout safety, winter produce, plant-based B12/iron,
+  and citywide Health Bucks, behind ready backlog ideas I-0038–I-0044 (not yet in the
+  calendar).
 
 **Not ready — do not ship without resolving**
 
@@ -78,9 +84,10 @@ rebuild the affected draft rather than editing the claim in two places.
   and on send morning; every market page must be rechecked on send morning (producer
   lists rotate, holiday cancellations happen). `04-launch-calendar-14d.md` lists the
   specific rechecks per issue.
-- **SNAP/Health Bucks rule.** Verified on the Union Square page on 2026-12-26 only;
-  recheck the program year before the January 14 issue and do not generalize the rule
-  to other markets.
+- **SNAP/Health Bucks rule.** Verified on the Union Square GrowNYC page (F-0018) and
+  the NYC DOH citywide Health Bucks page (F-0055) on 2026-12-26; recheck the program
+  year before the January 14 issue and keep the Union Square-specific rule separate
+  from citywide guidance. Confirm market-level EBT participation before generalizing.
 - **Restaurant hours/prices and operator claims.** Several venues have conflicting
   third-party hours (Souen, Moss Café, Mae Mae Café; Beets and Carrots has no dated
   official prices). Keep the "call ahead" caveats and recheck official pages before

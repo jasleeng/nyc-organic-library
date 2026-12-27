@@ -2,7 +2,7 @@
 # Append-only. IDs are permanent (S-####); never renumber or reuse.
 # Tiers: A primary/official/peer-reviewed; B reputable secondary/expert; C individual/
 # advocacy (attribute only); D social/anecdotal (discovery only, never fact evidence).
-# Batch 2026-12-26-01 — see CHANGES.md and INCORPORATION_DOCTRINE.md.
+# Batches 2026-12-26-01 and 2026-12-26-02 — see CHANGES.md and INCORPORATION_DOCTRINE.md.
 
 # ── Guidelines, labels, food safety, wellness evidence ──────────────────────────
 
@@ -1099,3 +1099,271 @@
   status: captured
   next_review: 2027-03-26
   inbox_ref: "sources/inbox/2026-12-26--tiktok--nyc-organic-wellness-sweep.md"
+
+# ── Batch 2026-12-26-02: intermediate and advanced facts ────────────────────────
+
+- id: S-0058
+  kind: guideline
+  title: "7 CFR 205.101 — Exemptions from certification"
+  creator: "Electronic Code of Federal Regulations (eCFR)"
+  url: "https://www.ecfr.gov/current/title-7/subtitle-B/chapter-I/subchapter-M/part-205/subpart-B/section-205.101"
+  published_on: null
+  accessed_on: 2026-12-26
+  reliability: A
+  summary: "Paragraph (a) exempts a production or handling operation that sells agricultural products as organic but whose gross agricultural income from organic sales totals $5,000 or less annually. Exempt operations must still comply with applicable organic production/handling requirements (subpart C), labeling requirements (subpart D), and paragraph (i): records showing organic production/handling and quantities received/shipped/sold, kept at least 3 years. Current as of 2026-12-22; paragraph (i) and the amended exemption language came from 88 FR 3621 (Jan. 19, 2023)."
+  hashtags: []
+  place_scope:
+    borough: any
+    neighborhood: null
+  usable_for: [I-0038]
+  rights: public-domain
+  status: vetted
+  next_review: 2027-12-26
+  inbox_ref: "sources/inbox/2026-12-26--web--intermediate-advanced-facts.md"
+
+- id: S-0059
+  kind: guideline
+  title: "What farms and businesses are exempt from organic certification?"
+  creator: "U.S. Department of Agriculture, Agricultural Marketing Service (USDA AMS)"
+  url: "https://www.ams.usda.gov/sites/default/files/media/2%20Exempt%20Producers%20FINAL%20RGK%20V2.pdf"
+  published_on: null
+  accessed_on: 2026-12-26
+  reliability: A
+  summary: "USDA AMS fact sheet (PDF created 2015-12-04) on the under-$5,000 exemption: farms/businesses with less than $5,000 in gross annual organic sales may represent and sell products as organic; only gross organic sales count; must comply with 7 CFR 205.200–205.299; cannot use the USDA or certifier seal, call products certified organic, or sell them as organic ingredients for another handler's processed products; reaching $5,000 requires stopping organic claims until certified. Says this exemption has no recordkeeping requirement (outdated: current 7 CFR 205.101(i) requires records for 3 years)."
+  hashtags: []
+  place_scope:
+    borough: any
+    neighborhood: null
+  usable_for: [I-0038]
+  rights: public-domain
+  status: vetted
+  next_review: 2027-12-26
+  inbox_ref: "sources/inbox/2026-12-26--web--intermediate-advanced-facts.md"
+
+- id: S-0060
+  kind: guideline
+  title: "7 CFR 205.305 — Multi-ingredient packaged products with less than 70 percent organically produced ingredients"
+  creator: "Electronic Code of Federal Regulations (eCFR)"
+  url: "https://www.ecfr.gov/current/title-7/subtitle-B/chapter-I/subchapter-M/part-205/subpart-D/section-205.305"
+  published_on: null
+  accessed_on: 2026-12-26
+  reliability: A
+  summary: "A product with less than 70% organically produced ingredients may identify organic content only by naming each organic ingredient as 'organic' (or with an asterisk/reference mark) in the ingredient statement and displaying the percentage of organic content on the information panel. It must not display the USDA seal or any certifying agent's seal, logo, or identifying mark. This content has not changed since 2017."
+  hashtags: []
+  place_scope:
+    borough: any
+    neighborhood: null
+  usable_for: [I-0038]
+  rights: public-domain
+  status: vetted
+  next_review: 2027-12-26
+  inbox_ref: "sources/inbox/2026-12-26--web--intermediate-advanced-facts.md"
+
+- id: S-0061
+  kind: guideline
+  title: "Are You Storing Food Safely?"
+  creator: "U.S. Food and Drug Administration (FDA)"
+  url: "https://www.fda.gov/consumers/consumer-updates/are-you-storing-food-safely"
+  published_on: 2023-01-18
+  accessed_on: 2026-12-26
+  reliability: A
+  summary: "FDA consumer storage guidance (content current as of 01/18/2023): keep the refrigerator at or below 40°F (4°C) and the freezer at 0°F (-18°C); check temperatures periodically; appliance thermometers are the best way to know, placed in front and checked at least weekly. The 'two-hour rule' says never leave meat, poultry, seafood, eggs, produce, leftovers, or takeout needing refrigeration at room temperature more than 2 hours — or 1 hour when the air temperature is above 90°F."
+  hashtags: []
+  place_scope:
+    borough: any
+    neighborhood: null
+  usable_for: [I-0039]
+  rights: public-domain
+  status: vetted
+  next_review: 2027-12-26
+  inbox_ref: "sources/inbox/2026-12-26--web--intermediate-advanced-facts.md"
+
+- id: S-0062
+  kind: guideline
+  title: "Storing Fresh Produce"
+  creator: "U.S. Department of Agriculture, Food and Nutrition Administration (FNA)"
+  url: "https://www.fna.usda.gov/fs/produce-safety/storage"
+  published_on: 2024-06-03
+  accessed_on: 2026-12-26
+  reliability: A
+  summary: "USDA produce-storage factsheet (page updated June 03, 2024): refrigerators should maintain 41°F or less, with temperatures ranging from 32°F at the back to 41°F near the door. Fruits generally produce ethylene gas, which fosters ripening but can make most vegetables and a few non-ethylene-producing fruits deteriorate faster; store ethylene-producing fruits as far as possible from ethylene-sensitive produce. Do not refrigerate bananas, sweet potatoes, potatoes, or dry onions; hold them in dry storage at 60–70°F."
+  hashtags: []
+  place_scope:
+    borough: any
+    neighborhood: null
+  usable_for: [I-0039, I-0042]
+  rights: public-domain
+  status: vetted
+  next_review: 2027-12-26
+  inbox_ref: "sources/inbox/2026-12-26--web--intermediate-advanced-facts.md"
+
+- id: S-0063
+  kind: guideline
+  title: "Blanching Vegetables"
+  creator: "National Center for Home Food Preservation (NCHFP), University of Georgia"
+  url: "https://nchfp.uga.edu/how/freeze/general-information-freezing/blanching-vegetables"
+  published_on: null
+  accessed_on: 2026-12-26
+  reliability: A
+  summary: "Blanching (scalding in boiling water or steam briefly) is a must for almost all vegetables to be frozen: it stops enzymes that cause loss of flavor, color, and texture, helps remove dirt and microorganisms, brightens color, slows vitamin loss, and softens vegetables for packing. Time is crucial and varies with vegetable and size; underblanching stimulates enzymes and is worse than none, while overblanching causes loss of flavor, color, vitamins, and minerals. Steam blanching is recommended for a few vegetables and takes about 1½ times longer than water blanching. Microwave blanching may not inactivate enzymes. Cool immediately in cold water 60°F or below or ice water."
+  hashtags: []
+  place_scope:
+    borough: any
+    neighborhood: null
+  usable_for: [I-0040]
+  rights: quotable-short
+  status: vetted
+  next_review: 2027-12-26
+  inbox_ref: "sources/inbox/2026-12-26--web--intermediate-advanced-facts.md"
+
+- id: S-0064
+  kind: guideline
+  title: "Blanching Times"
+  creator: "National Center for Home Food Preservation (NCHFP), University of Georgia"
+  url: "https://nchfp.uga.edu/how/freeze/blanching-times"
+  published_on: null
+  accessed_on: 2026-12-26
+  reliability: A
+  summary: "Recommended blanching-time table (minutes) for freezing vegetables. Examples: asparagus small/medium/large stalks 2/3/4; snap, green, or wax beans 3; lima/butter/pinto beans small/medium/large 2/3/4; broccoli flowerets (1½ inches across) 3 water blanch or 5 steam blanch; shredded cabbage 1½; carrots small 5 or diced/sliced/strips 2; cauliflower flowerets 3; greens collards 3, all other greens 2. Individual vegetable pages (such as Freezing Broccoli) confirm the method split where the table is compressed."
+  hashtags: []
+  place_scope:
+    borough: any
+    neighborhood: null
+  usable_for: [I-0040]
+  rights: quotable-short
+  status: vetted
+  next_review: 2027-12-26
+  inbox_ref: "sources/inbox/2026-12-26--web--intermediate-advanced-facts.md"
+
+- id: S-0065
+  kind: guideline
+  title: "People at Risk of Foodborne Illness"
+  creator: "U.S. Food and Drug Administration (FDA)"
+  url: "https://www.fda.gov/food/consumers/people-risk-foodborne-illness"
+  published_on: 2025-01-16
+  accessed_on: 2026-12-26
+  reliability: A
+  summary: "FDA consumer page (content current as of 01/16/2025) identifies higher-risk groups as pregnant women and their unborn babies, children younger than 5, older adults, and people with weakened immune systems (including cancer, diabetes, HIV/AIDS, organ transplants, and autoimmune diseases). Its 'Foods to Avoid' list includes raw sprouts (alfalfa, bean, or any other sprout), along with raw/undercooked meat, fish, eggs, unpasteurized dairy/juice, and other items."
+  hashtags: []
+  place_scope:
+    borough: any
+    neighborhood: null
+  usable_for: [I-0041]
+  rights: public-domain
+  status: vetted
+  next_review: 2027-12-26
+  inbox_ref: "sources/inbox/2026-12-26--web--intermediate-advanced-facts.md"
+
+- id: S-0066
+  kind: guideline
+  title: "Nutrition Education Handouts for Adults (including 'Save Money by Buying in Season')"
+  creator: "New York City Department of Health and Mental Hygiene (DOHMH)"
+  url: "https://www.nyc.gov/assets/doh/downloads/pdf/cdp/nutrition-education-handouts-adult-workshops-cr.pdf"
+  published_on: 2019-06-25
+  accessed_on: 2026-12-26
+  reliability: A
+  summary: "NYC DOH compendium of 'Easy Ways' adult nutrition handouts (PDF created 2019-06-25, modified 2022-08-05). Its 'Save Money by Buying in Season' handout tells readers to look for fruits and vegetables grown in New York State and lists winter produce as: fruits — apples; vegetables — beets, cabbage, carrots, garlic, mushrooms, onions, potatoes, sweet potatoes, winter squash. The standalone buying-in-season.pdf URL returned 404 on 2026-12-26."
+  hashtags: []
+  place_scope:
+    borough: any
+    neighborhood: null
+  usable_for: [I-0042]
+  rights: quotable-short
+  status: vetted
+  next_review: 2027-12-26
+  inbox_ref: "sources/inbox/2026-12-26--web--intermediate-advanced-facts.md"
+
+- id: S-0067
+  kind: org
+  title: "Harvest Calendar — Pride from A(pples) to Z(ucchini)"
+  creator: "Pride of New York (New York State Department of Agriculture and Markets), linked by GrowNYC"
+  url: "https://d2ixq7o8tltffw.cloudfront.net/wp-content/uploads/2026/04/29153347/HarvestCalendar_English.pdf"
+  published_on: 2026-04-29
+  accessed_on: 2026-12-26
+  reliability: A
+  summary: "Two-page New York State harvest and availability chart (PDF created 2026-04-29) linked from GrowNYC's What's in Season page. Yellow bars show approximate harvest periods and green bars show availability periods by month; availability bars extend into January and/or February for storage crops such as apples, beets, cabbage, carrots, onions, potatoes, and winter squash. Notes that periods are approximate, harvest may start a week to ten days earlier in a warm year, and a cool spring delays maturity."
+  hashtags: []
+  place_scope:
+    borough: any
+    neighborhood: null
+  usable_for: [I-0042]
+  rights: quotable-short
+  status: vetted
+  next_review: 2027-12-26
+  inbox_ref: "sources/inbox/2026-12-26--web--intermediate-advanced-facts.md"
+
+- id: S-0068
+  kind: guideline
+  title: "Vitamin B12 — Fact Sheet for Consumers"
+  creator: "National Institutes of Health, Office of Dietary Supplements (NIH ODS)"
+  url: "https://ods.od.nih.gov/factsheets/VitaminB12-Consumer/"
+  published_on: 2023-12-15
+  accessed_on: 2026-12-26
+  reliability: A
+  summary: "NIH ODS consumer fact sheet (updated December 15, 2023): vitamin B12 is found naturally in animal foods; plant foods have no B12 unless fortified. Average daily recommended amounts are 2.4 mcg for adults, 2.6 mcg for pregnant teens/women, and 2.8 mcg for breastfeeding teens/women. People over 50 should get most of their B12 from fortified foods or supplements; vegetarians and vegans might not get enough. Fortified breakfast cereals and nutritional yeasts are sources; check the Nutrition Facts label for added B12. Body stores are 1,000–2,000 times daily intake, so deficiency symptoms can take years to appear."
+  hashtags: []
+  place_scope:
+    borough: any
+    neighborhood: null
+  usable_for: [I-0043]
+  rights: quotable-short
+  status: vetted
+  next_review: 2028-12-26
+  inbox_ref: "sources/inbox/2026-12-26--web--intermediate-advanced-facts.md"
+
+- id: S-0069
+  kind: guideline
+  title: "Iron — Fact Sheet for Consumers"
+  creator: "National Institutes of Health, Office of Dietary Supplements (NIH ODS)"
+  url: "https://ods.od.nih.gov/factsheets/Iron-Consumer/"
+  published_on: 2023-08-17
+  accessed_on: 2026-12-26
+  reliability: A
+  summary: "NIH ODS consumer fact sheet (updated August 17, 2023): nonheme iron is found in plant foods and fortified products, while meat, seafood, and poultry have both heme and nonheme iron. The body absorbs iron from plant sources better when eaten with meat, poultry, seafood, or vitamin C-rich foods (citrus, strawberries, sweet peppers, tomatoes, broccoli). Vegetarians need almost twice the listed iron. Recommended amounts: adult men 19–50 8 mg, adult women 19–50 18 mg, adults 51+ 8 mg, pregnancy 27 mg. Calcium might interfere with absorption; adult upper limit 45 mg/day from all sources; people with hereditary hemochromatosis should avoid iron and vitamin C supplements."
+  hashtags: []
+  place_scope:
+    borough: any
+    neighborhood: null
+  usable_for: [I-0043]
+  rights: quotable-short
+  status: vetted
+  next_review: 2028-12-26
+  inbox_ref: "sources/inbox/2026-12-26--web--intermediate-advanced-facts.md"
+
+- id: S-0070
+  kind: org
+  title: "Health Bucks"
+  creator: "New York City Department of Health and Mental Hygiene (DOHMH)"
+  url: "https://www.nyc.gov/site/doh/health/health-topics/health-bucks.page"
+  published_on: null
+  accessed_on: 2026-12-26
+  reliability: A
+  summary: "Health Bucks are $2 coupons usable to buy locally grown fresh fruits and vegetables at all NYC farmers markets and farm stands. SNAP recipients get $2 in Health Bucks for every $2 spent at farmers markets and farm stands using SNAP on an EBT card, up to $10 per day; Health Bucks are available year-round at NYC farmers markets and farm stands that accept EBT. Not-for-profit organizations can apply to distribute Health Bucks; the 2026 application is closed and the page says to check back in spring 2027 for 2027."
+  hashtags: []
+  place_scope:
+    borough: any
+    neighborhood: null
+  usable_for: [I-0044]
+  rights: quotable-short
+  status: vetted
+  next_review: 2027-12-26
+  inbox_ref: "sources/inbox/2026-12-26--web--intermediate-advanced-facts.md"
+
+- id: S-0071
+  kind: guideline
+  title: "Fruits, Veggies and Juices (Food Safety for Moms-to-Be)"
+  creator: "U.S. Food and Drug Administration (FDA)"
+  url: "https://www.fda.gov/food/people-risk-foodborne-illness/fruits-veggies-and-juices-food-safety-moms-be"
+  published_on: 2024-03-05
+  accessed_on: 2026-12-26
+  reliability: A
+  summary: "FDA consumer page (content current as of 03/05/2024): bacteria can enter sprout seeds through cracks before sprouting and are nearly impossible to wash out; sprouts grown at home are risky if eaten raw, and pathogens can multiply even under clean conditions. To reduce risk: avoid raw sprouts of any kind (alfalfa, clover, radish, mung bean); cook sprouts thoroughly, which significantly reduces illness risk; check sandwiches and salads for raw sprouts and ask for them to be omitted."
+  hashtags: []
+  place_scope:
+    borough: any
+    neighborhood: null
+  usable_for: [I-0041]
+  rights: public-domain
+  status: vetted
+  next_review: 2027-12-26
+  inbox_ref: "sources/inbox/2026-12-26--web--intermediate-advanced-facts.md"

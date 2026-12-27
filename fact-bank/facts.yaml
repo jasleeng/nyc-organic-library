@@ -1,7 +1,7 @@
 # NYC Organic Library — canonical fact bank
 # Append-only. IDs are permanent (F-####); never renumber or reuse.
 # Only vetted / ready / used facts may be stated as fact in a draft.
-# Batch 2026-12-26-01. Controlled vocabulary: fact-bank/TAGS.md.
+# Batches 2026-12-26-01 and 2026-12-26-02. Controlled vocabulary: fact-bank/TAGS.md.
 
 # ── Produce, food safety & labels ───────────────────────────────────────────────
 
@@ -822,3 +822,185 @@
   seen_count: 1
   used_in: []
   notes: "Backlog spot guide I-0033."
+
+# ── Batch 2026-12-26-02: intermediate and advanced facts ───────────────────────
+
+- id: F-0046
+  claim: "A production or handling operation that sells agricultural products as 'organic' is exempt from USDA organic certification when its gross agricultural income from organic sales totals $5,000 or less annually, but it must still follow the applicable organic production, handling, and labeling rules and keep records for at least three years."
+  plain_tip: "Selling $5,000 or less of organic products a year? You can skip certification, but you still follow organic rules and keep records."
+  type: [label]
+  tags: [usda-organic, organic-label, farmers-market]
+  scope:
+    borough: any
+    season: any
+  evidence_tier: A
+  caveats: "Under 7 CFR 205.101(a), only gross agricultural income from organic sales counts toward the $5,000-or-less limit, and exempt operations must still meet applicable subpart C production/handling and subpart D labeling rules. They cannot use the USDA seal or a certifier seal/logo, call products 'certified organic,' or sell products as organic ingredients to another handler for further processing, and once organic sales exceed the threshold they must stop organic claims until certified. Paragraph (i) (added by 88 FR 3621, Jan. 19, 2023) requires exempt operations to keep records showing organic production/handling and quantities received, shipped, or sold for at least 3 years. The USDA AMS 2015 fact sheet says 'less than $5,000' and 'no recordkeeping requirements,' which conflicts with the current eCFR on both the boundary wording and recordkeeping; the current regulation controls."
+  source_ids: [S-0058, S-0059, S-0003]
+  status: ready
+  verified_on: 2026-12-26
+  review_after: 2027-12-26
+  seen_count: 1
+  used_in: []
+  notes: "Audit finding: current 7 CFR 205.101 (text current through 2026-12-22) controls over the older AMS PDF wording. Supports I-0038; preserves the Union Square-specific F-0018."
+
+- id: F-0047
+  claim: "A packaged food with less than 70% organic ingredients may identify each organic ingredient in the ingredient statement and show the organic percentage on the information panel, but it cannot display the USDA Organic seal or any certifying agent's seal, logo, or identifying mark."
+  plain_tip: "If organic isn't the headline, check the ingredient list for organic items and the information panel for the organic percentage."
+  type: [label]
+  tags: [usda-organic, organic-label, ingredient-list]
+  scope:
+    borough: any
+    season: any
+  evidence_tier: A
+  caveats: "USDA AMS labeling guidance adds that the principal display panel must not include the USDA seal or the word 'organic'; the organic ingredients appear in the ingredient statement and the percentage of organic content on the information panel. Ingredients not listed as organic need not follow USDA organic rules. This is different from 'made with organic...' products (70–95% organic), which may use that phrase on the front label but still cannot use the USDA seal."
+  source_ids: [S-0060, S-0003]
+  status: ready
+  verified_on: 2026-12-26
+  review_after: 2027-12-26
+  seen_count: 1
+  used_in: []
+  notes: "Complements F-0005/F-0006 (95% and 70% labels); supports I-0038."
+
+- id: F-0048
+  claim: "Keep the refrigerator at or below 40°F (4°C) and the freezer at 0°F (-18°C), and never leave perishable food that needs refrigeration at room temperature for more than two hours — or one hour when the air is above 90°F."
+  plain_tip: "Put a thermometer in the fridge and freezer (40°F and 0°F) and set a timer when food sits out."
+  type: [how-to]
+  tags: [food-safety, storage, meal-prep]
+  scope:
+    borough: any
+    season: any
+  evidence_tier: A
+  caveats: "FDA's consumer page sets the refrigerator at or below 40°F (4°C) and freezer at 0°F (-18°C); USDA's produce-storage page says refrigerators should maintain 41°F or less (about 32–41°F depending on location). Use an appliance thermometer in front and check it at least weekly, and don't crowd the refrigerator or freezer so air can circulate. The two-hour rule applies to meat, poultry, seafood, eggs, produce, leftovers, and takeout; FDA says if something needing refrigeration was neglected, it is usually best to throw it out."
+  source_ids: [S-0061, S-0062]
+  status: ready
+  verified_on: 2026-12-26
+  review_after: 2027-12-26
+  seen_count: 1
+  used_in: []
+  notes: "Supports I-0039. USDA FNA uses 41°F; FDA consumer figure is 40°F — both noted in caveats."
+
+- id: F-0049
+  claim: "Store ethylene-producing fruits away from ethylene-sensitive produce, and keep bananas, sweet potatoes, potatoes, and dry onions out of the refrigerator in dry storage at 60–70°F."
+  plain_tip: "Keep bananas, potatoes, sweet potatoes, and dry onions in a cool, dry spot at 60–70°F, away from the fruit bowl."
+  type: [produce]
+  tags: [storage, produce-buying, ethylene]
+  scope:
+    borough: any
+    season: any
+  evidence_tier: A
+  caveats: "USDA says fruits generally produce ethylene gas, which promotes ripening but can also make most vegetables and a few non-ethylene-producing fruits deteriorate faster; keep ethylene producers as far as possible from sensitive produce inside the refrigerator. Bananas, sweet potatoes, potatoes, and dry onions should not be refrigerated and are listed for dry storage at 60–70°F. The factsheet gives general categories rather than a complete fruit-by-fruit chart, and refrigerator temperatures range from about 32°F at the back to 41°F near the door."
+  source_ids: [S-0062]
+  status: ready
+  verified_on: 2026-12-26
+  review_after: 2027-12-26
+  seen_count: 1
+  used_in: []
+  notes: "Supports I-0042; pairs with F-0048 cold-storage temperatures and F-0052 winter produce."
+
+- id: F-0050
+  claim: "Blanching — briefly heating vegetables in boiling water or steam — is recommended before freezing almost all vegetables because it stops enzymes that cause loss of flavor, color, and texture; cool the vegetables promptly in cold water at 60°F or below, then drain and pack."
+  plain_tip: "Before freezing vegetables, blanch for the listed time, plunge into ice water, drain, and pack."
+  type: [how-to, produce]
+  tags: [food-preservation, blanching, storage]
+  scope:
+    borough: any
+    season: any
+  evidence_tier: A
+  caveats: "NCHFP says blanching is a must for almost all vegetables, not literally every vegetable, and times vary by vegetable and piece size — its table lists green/snap beans 3 minutes, asparagus 2–4 minutes by stalk size, broccoli flowerets 3 minutes in boiling water or 5 minutes steam, collard greens 3 minutes and other greens 2 minutes. Underblanching can stimulate enzymes and is worse than no blanching; overblanching causes loss of flavor, color, vitamins, and minerals. Steam blanching takes about 1½ times longer than water blanching, and NCHFP warns microwave blanching may not inactivate enzymes. Cool in cold water at 60°F or below or ice water, then drain well."
+  source_ids: [S-0063, S-0064]
+  status: ready
+  verified_on: 2026-12-26
+  review_after: 2027-12-26
+  seen_count: 1
+  used_in: []
+  notes: "Supports I-0040. Broccoli method split confirmed on NCHFP Freezing Broccoli page; times table from S-0064."
+
+- id: F-0051
+  claim: "People at higher risk of foodborne illness — including pregnant people, children younger than 5, older adults, and people with weakened immune systems — should avoid raw or lightly cooked sprouts and should cook sprouts thoroughly."
+  plain_tip: "If you're pregnant, older, or immunocompromised, skip raw sprouts and cook sprouts thoroughly."
+  type: [produce, how-to]
+  tags: [food-safety, sprouts, produce-buying]
+  scope:
+    borough: any
+    season: any
+  evidence_tier: A
+  caveats: "FDA's advice to avoid raw or lightly cooked sprouts applies to people at higher risk: pregnant women and their unborn babies, children younger than 5, older adults, and people with weakened immune systems (including cancer, diabetes, HIV/AIDS, organ transplants, or autoimmune diseases). Sprouts are grown from seeds or beans in warm, humid conditions where Salmonella, Listeria, and E. coli can multiply; a few bacteria on the seed can grow to high levels even in sanitary home sprouts, and bacteria can be nearly impossible to wash out. Cooking sprouts thoroughly significantly reduces risk. Check sandwiches and salads for raw sprouts and ask for them to be left out; the avoid-raw advice is specifically for higher-risk groups, and FDA notes raw or lightly cooked sprouts can carry pathogens for anyone."
+  source_ids: [S-0065, S-0001, S-0071]
+  status: ready
+  verified_on: 2026-12-26
+  review_after: 2027-12-26
+  seen_count: 1
+  used_in: []
+  notes: "Supports I-0041. Pairs with F-0001/F-0002 washing facts; washing does not remove sprout risk. Old FDA sprouts page was 404; used current pages."
+
+- id: F-0052
+  claim: "New York City nutrition guidance and a GrowNYC-linked harvest calendar point to apples, beets, cabbage, carrots, garlic, mushrooms, onions, potatoes, sweet potatoes, and winter squash as winter produce, and some local storage crops remain available into January or February."
+  plain_tip: "Build a winter market basket from apples, roots, cabbage, mushrooms, onions, potatoes, sweet potatoes, and winter squash."
+  type: [produce]
+  tags: [seasonal, produce-buying, farmers-market, winter-market]
+  scope:
+    borough: any
+    season: winter
+  evidence_tier: A
+  caveats: "The NYC DOH 'Save Money by Buying in Season' handout lists New York State winter produce as apples; beets, cabbage, carrots, garlic, mushrooms, onions, potatoes, sweet potatoes, and winter squash. The GrowNYC-linked 2026 Pride of New York harvest calendar uses approximate harvest and availability bars, with storage crops such as apples, beets, cabbage, carrots, onions, potatoes, and winter squash extending into January and/or February. The calendar notes timing can shift a week to ten days with weather; availability varies by farm, market, storage, and year, so ask at the stall and don't assume every item is local at every market."
+  source_ids: [S-0066, S-0067]
+  status: ready
+  verified_on: 2026-12-26
+  review_after: 2027-12-26
+  seen_count: 1
+  used_in: []
+  notes: "Supports I-0042. Winter subset only; month-by-month seasonal facts remain a backlog item. Dedicated NYC DOH buying-in-season.pdf URL is 404; used compendium PDF S-0066."
+
+- id: F-0053
+  claim: "Vitamin B12 is found naturally only in animal foods, so plant foods contain none unless they are fortified; adults need 2.4 micrograms a day, and people over 50 should get most of their B12 from fortified foods or supplements."
+  plain_tip: "If you eat mostly plants, check labels for B12-fortified foods or ask your clinician about a supplement."
+  type: [habit]
+  tags: [nutrition, plant-based, vitamin-b12]
+  scope:
+    borough: any
+    season: any
+  evidence_tier: A
+  caveats: "NIH ODS says vegetarians and vegans might not get enough B12, and pregnant or breastfeeding people who are strict vegetarians or vegans should pay attention because their babies might not get enough. Recommended daily amounts are 2.4 mcg for adults, 2.6 mcg during pregnancy, and 2.8 mcg while breastfeeding; people over 50 should get most B12 from fortified foods or supplements because they may absorb food-bound B12 poorly. Fortified breakfast cereals and nutritional yeasts are options; check the Nutrition Facts label because manufacturers are not required to list naturally occurring B12. Body stores are 1,000–2,000 times daily intake, so deficiency symptoms can take several years to appear. This is general information, not medical advice; ask a clinician about testing or supplementation, especially with conditions that affect absorption such as celiac disease, Crohn's disease, atrophic gastritis, or pernicious anemia."
+  source_ids: [S-0068]
+  status: ready
+  verified_on: 2026-12-26
+  review_after: 2028-12-26
+  seen_count: 1
+  used_in: []
+  notes: "Supports I-0043. Nutrition/habit fact with 24-month clock; food-first guidance, no dosing."
+
+- id: F-0054
+  claim: "Plant foods provide iron in the nonheme form, which the body absorbs less readily than heme iron from animal foods, and the NIH says eating vitamin C-rich foods such as citrus, strawberries, sweet peppers, tomatoes, or broccoli with plant iron improves absorption."
+  plain_tip: "Pair beans, lentils, or greens with citrus, berries, tomatoes, or peppers to help your body absorb plant iron."
+  type: [habit]
+  tags: [nutrition, plant-based, iron, produce-buying]
+  scope:
+    borough: any
+    season: any
+  evidence_tier: A
+  caveats: "NIH ODS says vegetarians need almost twice the listed iron because nonheme iron is absorbed less well. Recommended intakes are 8 mg/day for adult men 19–50, 18 mg/day for adult women 19–50, 8 mg/day for adults 51+, and 27 mg/day during pregnancy. Vitamin C-rich foods include citrus fruits, strawberries, sweet peppers, tomatoes, and broccoli; meat, poultry, and seafood also improve plant-iron absorption. Calcium might interfere with iron absorption, the adult upper limit is 45 mg/day from all sources (food, beverages, and supplements), and iron supplements can interact with some medicines. People with hereditary hemochromatosis should avoid iron supplements and vitamin C supplements. Food pairings are not a treatment for iron deficiency; ask a clinician about symptoms or supplements."
+  source_ids: [S-0069]
+  status: ready
+  verified_on: 2026-12-26
+  review_after: 2028-12-26
+  seen_count: 1
+  used_in: []
+  notes: "Supports I-0043. Nutrition/habit fact with 24-month clock; no deficiency-treatment claims."
+
+- id: F-0055
+  claim: "Health Bucks are $2 coupons usable at all New York City farmers markets and farm stands for locally grown fresh fruits and vegetables, and SNAP shoppers get $2 in Health Bucks for every $2 spent with SNAP/EBT at farmers markets and farm stands that accept EBT, up to $10 per day, year-round."
+  plain_tip: "Spend SNAP at a NYC farmers market that accepts EBT and ask for Health Bucks — $2 extra for every $2, up to $10 a day."
+  type: [market]
+  tags: [snap-health-bucks, farmers-market, budget]
+  scope:
+    borough: any
+    season: any
+  evidence_tier: A
+  caveats: "NYC DOH's citywide Health Bucks page describes $2 coupons usable at all NYC farmers markets and farm stands for locally grown fresh fruit and vegetables, with SNAP matching of $2 in Health Bucks per $2 spent on SNAP/EBT, up to $10 per day, available year-round at markets and farm stands that accept EBT. Rules can change by program year; confirm with the market tent and recheck the official page before relying on it. The Union Square-specific GrowNYC rule is tracked separately as F-0018. NYC DOH says the 2026 application for organizations to distribute Health Bucks is closed, with the 2027 application expected in spring 2027."
+  source_ids: [S-0070]
+  status: ready
+  verified_on: 2026-12-26
+  review_after: 2027-12-26
+  seen_count: 1
+  used_in: []
+  notes: "Supports I-0044. Citywide companion to Union Square F-0018; program-year clock, recheck 2027 application/page."
