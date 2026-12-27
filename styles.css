@@ -334,6 +334,28 @@ main {
   padding: 0 0.35em;
 }
 
+.site-footer__library {
+  margin-top: 0.5rem;
+  font-size: 0.72rem;
+  letter-spacing: 0.08em;
+}
+
+.site-footer__library a {
+  color: var(--terracotta-ink);
+  text-decoration: none;
+  border-bottom: 1px solid rgba(154, 69, 38, 0.4);
+  padding-bottom: 0.12em;
+}
+
+.site-footer__library a:hover {
+  border-bottom-color: currentColor;
+}
+
+.site-footer__library a:focus-visible {
+  outline: 3px solid var(--terracotta-ink);
+  outline-offset: 3px;
+}
+
 /* Entrance */
 @media (prefers-reduced-motion: no-preference) {
   .brand,
